@@ -58784,6 +58784,55 @@
   },
   {
     "type": "mob",
+    "id": "ELECTION_WORKER_CREED_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Creed"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_DUST_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Dust"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_FRANKIE_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Frankie"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_HARRIETTE_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Harriette"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_SOMA_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Soma"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_STAIN_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Stain"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ELECTION_WORKER_VIOLETTA_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Violetta"
+    }
+  },
+  {
+    "type": "mob",
     "id": "ELISE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Elise"
@@ -61497,6 +61546,13 @@
   },
   {
     "type": "mob",
+    "id": "OLD_ELECTION_BOX_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Old_Election_Box"
+    }
+  },
+  {
+    "type": "mob",
     "id": "OLD_ENDER_DRAGON_BOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ender_Dragon"
@@ -61813,6 +61869,55 @@
     "id": "PROTECTOR_ENDER_DRAGON_BOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ender_Dragon"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_CREED_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Creed"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_DUST_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Dust"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_FRANKIE_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Frankie"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_HARRIETTE_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Harriette"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_SOMA_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Soma"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_STAIN_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Stain"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PROTESTER_VIOLETTA_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Protester_Violetta"
     }
   },
   {
