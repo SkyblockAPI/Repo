@@ -62459,6 +62459,13 @@
   },
   {
     "type": "mob",
+    "id": "SCORPIUS_LAWYER_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Lawyer"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SCOUT_PLINIUS_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scout_Plinius"
@@ -62525,6 +62532,13 @@
     "id": "SECURITY_CLERK_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Security_Clerk"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "SECURITY_SLOTH_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Security_Sloth"
     }
   },
   {
