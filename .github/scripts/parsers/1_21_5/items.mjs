@@ -89,6 +89,7 @@ export const buildItemStack = (item) => {
     delete itemStack.components["minecraft:entity_data"];
     delete itemStack.components["minecraft:jukebox_playable"];
     delete itemStack.components["minecraft:map_id"];
+    delete itemStack.components["minecraft:tooltip_display"].split_lines;
 
     for (const [key, value] of Object.entries(itemStack.components ?? {})) {
         if (value == null) continue;

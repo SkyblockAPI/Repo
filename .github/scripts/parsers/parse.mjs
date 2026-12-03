@@ -3,15 +3,9 @@ import {decode as decodeLegacy} from "../utils/snbt_legacy.mjs";
 import {decode as decodeModern} from "../utils/snbt_modern.mjs";
 import {clone} from "./copier.mjs";
 import {Mc1215} from "./1_21_5/1215.mjs";
-import {Pets} from "./1_21_5/pets.mjs";
-import {Recipes} from "./1_21_5/recipes.mjs";
-import {Mobs} from "./1_21_5/mobs.mjs";
-import {Runes} from "./1_21_5/runes.mjs";
-import {Enchantments} from "./1_21_5/enchantments.mjs";
-import {Potions} from "./1_21_5/potions.mjs";
-import {Attributes} from "./1_21_5/attributes.mjs";
 import {fetchCollections} from "../utils/collection.mjs";
 import {sendAnnotations, warnSnbt} from "../utils/logger.mjs";
+import {Mc264} from "./26_4/264.mjs";
 
 const specialItems = JSON.parse(fs.readFileSync(".github/scripts/data/special_items.json", "utf-8"));
 const itemOverlayIndex = buildItemOverlayIndex();
@@ -60,29 +54,37 @@ async function run() {
         if (specialItems.items.includes(attributes?.id)) continue;
 
         post.push(() => {
-            Recipes.parse(data)
+            Mc1215.recipes.parse(data);
+            Mc264.recipes.parse(data);
         })
 
         if (isEntity(file)) {
             post.push(async () => {
-                Mobs.parseMob(data);
+                Mc1215.mobs.parseMob(data);
+                Mc264.mobs.parseMob(data);
             })
         } else {
             if (attributes.hasOwnProperty("attributes") && data.internalname.startsWith("ATTRIBUTE_SHARD_")) {
-                Attributes.parseAttribute(data)
+                Mc1215.attributes.parseAttribute(data);
+                Mc264.attributes.parseAttribute(data);
             } else if (attributes.hasOwnProperty("runes")) {
-                Runes.parseRune(data);
+                Mc1215.runes.parseRune(data);
+                Mc264.runes.parseRune(data);
             } else if (attributes.hasOwnProperty("petInfo")) {
                 data.pet = JSON.parse(attributes.petInfo);
-                Pets.parsePet(data);
+                Mc1215.pets.parsePet(data);
+                Mc264.pets.parsePet(data);
             } else if (data.displayname.match(/§.Enchanted Book/) && data.itemid === "minecraft:enchanted_book" && attributes.enchantments) {
-                Enchantments.parseEnchantments(data);
+                Mc1215.enchantments.parseEnchantments(data);
+                Mc264.enchantments.parseEnchantments(data);
             } else if (isPotion(data)) {
-                Potions.parsePotions(data);
+                Mc1215.potions.parsePotions(data);
+                Mc264.potions.parsePotions(data);
             } else if (data.internalname.includes(";")) {
                 //console.log(file + " is a variant");
             } else {
                 Mc1215.items.parseItem(data);
+                Mc264.items.parseItem(data);
             }
         }
     }
@@ -91,6 +93,7 @@ async function run() {
 
     fs.writeFileSync("cloudflare/shas.json", JSON.stringify({
         "1_21_5": Mc1215.shas(),
+        "26_4": Mc264.shas(),
         ...clone(),
     }, null, 4));
 
