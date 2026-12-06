@@ -17490,6 +17490,38 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_SAND",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_SUNFLOWER",
+        "count": 4
+      },
+      {
+        "id": "LEVER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "DAYSWITCH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENCHANTED_QUARTZ",
         "count": 1
       },
@@ -50087,6 +50119,34 @@
     ],
     "result": {
       "id": "MAGICAL_WATER_BUCKET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PAPER",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_RABBIT_HIDE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "result": {
+      "id": "MAGIC_FOR_PETS",
       "count": 1
     }
   },

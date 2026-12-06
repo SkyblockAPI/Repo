@@ -251,6 +251,15 @@
   {
     "type": "item",
     "id": "ABYSMAL_LASSO",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Vinesap I",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Abysmal_Lasso"
     }
@@ -258,6 +267,15 @@
   {
     "type": "item",
     "id": "ABYSSAL_BOOTS",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Sea Lumies VIII",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Abyssal_Boots"
     }
@@ -265,6 +283,15 @@
   {
     "type": "item",
     "id": "ABYSSAL_CHESTPLATE",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Sea Lumies VIII",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Abyssal_Chestplate"
     }
@@ -272,6 +299,15 @@
   {
     "type": "item",
     "id": "ABYSSAL_HELMET",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Sea Lumies VIII",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Abyssal_Helmet"
     }
@@ -279,6 +315,15 @@
   {
     "type": "item",
     "id": "ABYSSAL_LEGGINGS",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Sea Lumies VIII",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Abyssal_Leggings"
     }
@@ -928,6 +973,15 @@
   {
     "type": "item",
     "id": "ANCIENT_CLOAK",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Red Sand V",
+        "type": "collection",
+        "name": "Red Sand",
+        "id": "SAND:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ancient_Cloak"
     }
@@ -1128,6 +1182,15 @@
   {
     "type": "item",
     "id": "APEX_PRAEDATOR",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Vinesap VII",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Savage_Huntaxe_-_Praedator"
     }
@@ -2306,6 +2369,15 @@
   {
     "type": "item",
     "id": "BASIC_FISHING_NET",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Sea Lumies I",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Basic_Fishing_Net"
     }
@@ -3669,6 +3741,15 @@
   {
     "type": "item",
     "id": "BLAZE_BELT",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Blaze Rod IV",
+        "type": "collection",
+        "name": "Blaze Rod",
+        "id": "BLAZE_ROD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blaze_Belt"
     }
@@ -3678,8 +3759,8 @@
     "id": "BLAZE_BOOTS",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Blaze Rod VIII",
+        "level": 7,
+        "rawString": "Blaze Rod VII",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -3694,8 +3775,8 @@
     "id": "BLAZE_CHESTPLATE",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Blaze Rod VIII",
+        "level": 7,
+        "rawString": "Blaze Rod VII",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -3900,8 +3981,8 @@
     "id": "BLAZE_HELMET",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Blaze Rod VIII",
+        "level": 7,
+        "rawString": "Blaze Rod VII",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -3916,8 +3997,8 @@
     "id": "BLAZE_LEGGINGS",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Blaze Rod VIII",
+        "level": 7,
+        "rawString": "Blaze Rod VII",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -4241,8 +4322,8 @@
     "id": "BLUETOOTH_RING",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Living Metal Heart III",
+        "level": 4,
+        "rawString": "Living Metal Heart IV",
         "type": "collection",
         "name": "Living Metal Heart",
         "id": "METAL_HEART"
@@ -4775,6 +4856,15 @@
   {
     "type": "item",
     "id": "BUBBLES_OF_AIR",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Sea Lumies III",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bubbles_of_Air"
     }
@@ -6169,6 +6259,15 @@
   {
     "type": "item",
     "id": "CAPSAICIN_EYEDROPS",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Chili Pepper III",
+        "type": "collection",
+        "name": "Chili Pepper",
+        "id": "CHILI_PEPPER"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Capsaicin_Eyedrops"
     }
@@ -6321,6 +6420,15 @@
   {
     "type": "item",
     "id": "CARROT_BAIT",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Carrot III",
+        "type": "collection",
+        "name": "Carrot",
+        "id": "CARROT_ITEM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Carrot_Bait"
     }
@@ -8704,8 +8812,8 @@
     "id": "COMPACTED_WILD_ROSE",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Wild Rose III",
+        "level": 4,
+        "rawString": "Wild Rose IV",
         "type": "collection",
         "name": "Wild Rose",
         "id": "WILD_ROSE"
@@ -8790,6 +8898,15 @@
   {
     "type": "item",
     "id": "CONDENSED_WATER_LILY",
+    "requirements": [
+      {
+        "level": 10,
+        "rawString": "Lily Pad X",
+        "type": "collection",
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Condensed_Lily_Pad"
     }
@@ -9818,6 +9935,15 @@
   {
     "type": "item",
     "id": "CURSUS_FERAE",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Vinesap V",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Reinforced_Huntaxe_-_Cursus"
     }
@@ -11352,6 +11478,15 @@
   {
     "type": "item",
     "id": "DIVER_BOOTS",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Sea Lumies VI",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Diver%27s_Boots"
     }
@@ -11359,6 +11494,15 @@
   {
     "type": "item",
     "id": "DIVER_CHESTPLATE",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Sea Lumies VI",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Diver%27s_Shirt"
     }
@@ -11380,6 +11524,15 @@
   {
     "type": "item",
     "id": "DIVER_HELMET",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Sea Lumies VI",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Diver%27s_Mask"
     }
@@ -11387,6 +11540,15 @@
   {
     "type": "item",
     "id": "DIVER_LEGGINGS",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Sea Lumies VI",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Diver%27s_Trunks"
     }
@@ -13038,8 +13200,8 @@
     "id": "ENCHANTED_ACACIA_LOG",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Acacia Log VI",
+        "level": 3,
+        "rawString": "Acacia Log III",
         "type": "collection",
         "name": "Acacia Log",
         "id": "LOG_2"
@@ -13093,8 +13255,8 @@
     "id": "ENCHANTED_BLAZE_POWDER",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Blaze Rod IV",
+        "level": 3,
+        "rawString": "Blaze Rod III",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -13109,8 +13271,8 @@
     "id": "ENCHANTED_BLAZE_ROD",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Blaze Rod VII",
+        "level": 6,
+        "rawString": "Blaze Rod VI",
         "type": "collection",
         "name": "Blaze Rod",
         "id": "BLAZE_ROD"
@@ -13418,6 +13580,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_CLOWNFISH",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Tropical Fish IV",
+        "type": "collection",
+        "name": "Tropical Fish",
+        "id": "RAW_FISH:2"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Tropical_Fish"
     }
@@ -13457,6 +13628,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_COBBLESTONE",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Cobblestone IV",
+        "type": "collection",
+        "name": "Cobblestone",
+        "id": "COBBLESTONE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cobblestone"
     }
@@ -13565,6 +13745,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_DARK_OAK_LOG",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Dark Oak Log III",
+        "type": "collection",
+        "name": "Dark Oak Log",
+        "id": "LOG_2:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Dark_Oak_Log"
     }
@@ -13782,8 +13971,8 @@
     "id": "ENCHANTED_GHAST_TEAR",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Ghast Tear IV",
+        "level": 3,
+        "rawString": "Ghast Tear III",
         "type": "collection",
         "name": "Ghast Tear",
         "id": "GHAST_TEAR"
@@ -13830,8 +14019,8 @@
     "id": "ENCHANTED_GLOWSTONE",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Glowstone Dust VI",
+        "level": 5,
+        "rawString": "Glowstone Dust V",
         "type": "collection",
         "name": "Glowstone Dust",
         "id": "GLOWSTONE_DUST"
@@ -13846,8 +14035,8 @@
     "id": "ENCHANTED_GLOWSTONE_DUST",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Glowstone Dust IV",
+        "level": 3,
+        "rawString": "Glowstone Dust III",
         "type": "collection",
         "name": "Glowstone Dust",
         "id": "GLOWSTONE_DUST"
@@ -13862,8 +14051,8 @@
     "id": "ENCHANTED_GOLD",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Gold Ingot IV",
+        "level": 5,
+        "rawString": "Gold Ingot V",
         "type": "collection",
         "name": "Gold Ingot",
         "id": "GOLD_INGOT"
@@ -14157,8 +14346,8 @@
     "id": "ENCHANTED_JUNGLE_LOG",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Jungle Log VI",
+        "level": 3,
+        "rawString": "Jungle Log III",
         "type": "collection",
         "name": "Jungle Log",
         "id": "LOG:3"
@@ -14244,8 +14433,8 @@
     "id": "ENCHANTED_MAGMA_CREAM",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Magma Cream V",
+        "level": 3,
+        "rawString": "Magma Cream III",
         "type": "collection",
         "name": "Magma Cream",
         "id": "MAGMA_CREAM"
@@ -14258,6 +14447,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_MANGROVE_LOG",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Mangrove Log II",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Mangrove_Log"
     }
@@ -14299,8 +14497,8 @@
     "id": "ENCHANTED_MITHRIL",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Mithril III",
+        "level": 2,
+        "rawString": "Mithril II",
         "type": "collection",
         "name": "Mithril",
         "id": "MITHRIL_ORE"
@@ -14345,6 +14543,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_MYCELIUM",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Mycelium III",
+        "type": "collection",
+        "name": "Mycelium",
+        "id": "MYCEL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Mycelium"
     }
@@ -14409,8 +14616,8 @@
     "id": "ENCHANTED_OAK_LOG",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Oak Log VI",
+        "level": 3,
+        "rawString": "Oak Log III",
         "type": "collection",
         "name": "Oak Log",
         "id": "LOG"
@@ -14457,8 +14664,8 @@
     "id": "ENCHANTED_PAPER",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Sugar Cane V",
+        "level": 6,
+        "rawString": "Sugar Cane VI",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -14487,8 +14694,8 @@
     "id": "ENCHANTED_PORK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Raw Porkchop IV",
+        "level": 3,
+        "rawString": "Raw Porkchop III",
         "type": "collection",
         "name": "Raw Porkchop",
         "id": "PORK"
@@ -14750,8 +14957,8 @@
     "id": "ENCHANTED_REDSTONE_LAMP",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Glowstone Dust VII",
+        "level": 6,
+        "rawString": "Glowstone Dust VI",
         "type": "collection",
         "name": "Glowstone Dust",
         "id": "GLOWSTONE_DUST"
@@ -14780,6 +14987,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_RED_SAND",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Red Sand II",
+        "type": "collection",
+        "name": "Red Sand",
+        "id": "SAND:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Red_Sand"
     }
@@ -14787,6 +15003,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_RED_SAND_CUBE",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Red Sand IV",
+        "type": "collection",
+        "name": "Red Sand",
+        "id": "SAND:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Red_Sand_Cube"
     }
@@ -14842,6 +15067,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_SEA_LUMIES",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Sea Lumies II",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Sea_Lumies"
     }
@@ -14920,8 +15154,8 @@
     "id": "ENCHANTED_SPIDER_EYE",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Spider Eye IV",
+        "level": 3,
+        "rawString": "Spider Eye III",
         "type": "collection",
         "name": "Spider Eye",
         "id": "SPIDER_EYE"
@@ -14936,8 +15170,8 @@
     "id": "ENCHANTED_SPONGE",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Sponge III",
+        "level": 4,
+        "rawString": "Sponge IV",
         "type": "collection",
         "name": "Sponge",
         "id": "SPONGE"
@@ -14952,8 +15186,8 @@
     "id": "ENCHANTED_SPRUCE_LOG",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Spruce Log VI",
+        "level": 3,
+        "rawString": "Spruce Log III",
         "type": "collection",
         "name": "Spruce Log",
         "id": "LOG:1"
@@ -14984,8 +15218,8 @@
     "id": "ENCHANTED_SUGAR",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sugar Cane IV",
+        "level": 3,
+        "rawString": "Sugar Cane III",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -15062,6 +15296,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_TENDER_WOOD",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Tender Wood IV",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Tender_Wood"
     }
@@ -15138,6 +15381,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_VINESAP",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Vinesap IV",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Vinesap"
     }
@@ -15179,8 +15431,8 @@
     "id": "ENCHANTED_WHEAT",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Wheat V",
+        "level": 4,
+        "rawString": "Wheat IV",
         "type": "collection",
         "name": "Wheat",
         "id": "WHEAT"
@@ -15859,6 +16111,15 @@
   {
     "type": "item",
     "id": "ENTANGLER_LASSO",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Vinesap IV",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Entangler_Lasso"
     }
@@ -16223,6 +16484,15 @@
   {
     "type": "item",
     "id": "EVERSTRETCH_LASSO",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Vinesap VI",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Everstretch_Lasso"
     }
@@ -16230,6 +16500,15 @@
   {
     "type": "item",
     "id": "EXALTED_LUSHLILAC_BONBON",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Lushlilac V",
+        "type": "collection",
+        "name": "Lushlilac",
+        "id": "LUSHLILAC"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Exalted_Lushlilac_Bonbon"
     }
@@ -18006,6 +18285,15 @@
   {
     "type": "item",
     "id": "FINE_AQUAMARINE_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gemstone V",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18013,6 +18301,15 @@
   {
     "type": "item",
     "id": "FINE_CITRINE_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gemstone V",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18059,6 +18356,15 @@
   {
     "type": "item",
     "id": "FINE_ONYX_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gemstone V",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18066,6 +18372,15 @@
   {
     "type": "item",
     "id": "FINE_OPAL_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gemstone V",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18073,6 +18388,15 @@
   {
     "type": "item",
     "id": "FINE_PERIDOT_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gemstone V",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18717,6 +19041,15 @@
   {
     "type": "item",
     "id": "FLAWED_AQUAMARINE_GEM",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Gemstone II",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18724,6 +19057,15 @@
   {
     "type": "item",
     "id": "FLAWED_CITRINE_GEM",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Gemstone II",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18763,6 +19105,15 @@
   {
     "type": "item",
     "id": "FLAWED_ONYX_GEM",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Gemstone II",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18770,6 +19121,15 @@
   {
     "type": "item",
     "id": "FLAWED_OPAL_GEM",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Gemstone II",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18777,6 +19137,15 @@
   {
     "type": "item",
     "id": "FLAWED_PERIDOT_GEM",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Gemstone II",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18864,6 +19233,15 @@
   {
     "type": "item",
     "id": "FLAWLESS_AQUAMARINE_GEM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gemstone IX",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18871,6 +19249,15 @@
   {
     "type": "item",
     "id": "FLAWLESS_CITRINE_GEM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gemstone IX",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18910,6 +19297,15 @@
   {
     "type": "item",
     "id": "FLAWLESS_ONYX_GEM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gemstone IX",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18917,6 +19313,15 @@
   {
     "type": "item",
     "id": "FLAWLESS_OPAL_GEM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gemstone IX",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -18924,6 +19329,15 @@
   {
     "type": "item",
     "id": "FLAWLESS_PERIDOT_GEM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gemstone IX",
+        "type": "collection",
+        "name": "Gemstone",
+        "id": "GEMSTONE_COLLECTION"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gemstone"
     }
@@ -19747,6 +20161,15 @@
   {
     "type": "item",
     "id": "FROZEN_BLAZE_CHESTPLATE",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Ice IX",
+        "type": "collection",
+        "name": "Ice",
+        "id": "ICE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Frozen_Blaze_Chestplate"
     }
@@ -20391,6 +20814,15 @@
   {
     "type": "item",
     "id": "GHAST_CLOAK",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Ghast Tear IV",
+        "type": "collection",
+        "name": "Ghast Tear",
+        "id": "GHAST_TEAR"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghast_Cloak"
     }
@@ -20817,6 +21249,15 @@
   {
     "type": "item",
     "id": "GIGANTIC_FISHING_NET",
+    "requirements": [
+      {
+        "level": 10,
+        "rawString": "Sea Lumies X",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Gigantic_Fishing_Net"
     }
@@ -22390,6 +22831,15 @@
   {
     "type": "item",
     "id": "GOLEM_HAT",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Iron Ingot II",
+        "type": "collection",
+        "name": "Iron Ingot",
+        "id": "IRON_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Hat"
     }
@@ -23521,6 +23971,15 @@
   {
     "type": "item",
     "id": "HASTE_ARTIFACT",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Cobblestone IX",
+        "type": "collection",
+        "name": "Cobblestone",
+        "id": "COBBLESTONE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Haste_Artifact"
     }
@@ -23546,8 +24005,8 @@
     "id": "HASTE_RING",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Cobblestone IX",
+        "level": 7,
+        "rawString": "Cobblestone VII",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -24895,6 +25354,13 @@
     "id": "HUB_DA_TRAVEL_SCROLL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Dark_Auction"
+    }
+  },
+  {
+    "type": "item",
+    "id": "HUB_FISHING_CHALLENGE_FLYER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hub_Fishing_Challenge_Flyer"
     }
   },
   {
@@ -26657,6 +27123,15 @@
   {
     "type": "item",
     "id": "JUICY_NOZZLE",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Melon Slice IX",
+        "type": "collection",
+        "name": "Melon Slice",
+        "id": "MELON"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Juicy_Nozzle"
     }
@@ -26728,6 +27203,15 @@
   {
     "type": "item",
     "id": "JUNGLE_AXE",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Spruce Log II",
+        "type": "collection",
+        "name": "Spruce Log",
+        "id": "LOG:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spruce_Axe"
     }
@@ -27719,6 +28203,15 @@
   {
     "type": "item",
     "id": "LAPIS_PICKAXE",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lapis Lazuli III",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Pickaxe"
     }
@@ -27761,9 +28254,10 @@
     "requirements": [
       {
         "level": 7,
-        "rawString": "Raw Fish VII",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod VII",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
@@ -27803,6 +28297,15 @@
   {
     "type": "item",
     "id": "LARGE_DRAGON_SACK",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Ender Pearl IX",
+        "type": "collection",
+        "name": "Ender Pearl",
+        "id": "ENDER_PEARL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Dragon_Sack"
     }
@@ -27883,8 +28386,8 @@
     "id": "LARGE_ENCHANTED_FORAGING_SACK",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Birch Log X",
+        "level": 9,
+        "rawString": "Birch Log IX",
         "type": "collection",
         "name": "Birch Log",
         "id": "LOG:2"
@@ -27952,6 +28455,15 @@
   {
     "type": "item",
     "id": "LARGE_FISH_BOWL",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Tender Wood VI",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Fish_Bowl"
     }
@@ -28266,8 +28778,8 @@
     "id": "LAVA_TALISMAN",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Magma Cream VII",
+        "level": 6,
+        "rawString": "Magma Cream VI",
         "type": "collection",
         "name": "Magma Cream",
         "id": "MAGMA_CREAM"
@@ -28981,6 +29493,15 @@
   {
     "type": "item",
     "id": "LOTUS_SINKER",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Lotus V",
+        "type": "collection",
+        "name": "Lotus",
+        "id": "LOTUS"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lotus_Sinker"
     }
@@ -29128,6 +29649,15 @@
   {
     "type": "item",
     "id": "LUSHLILAC_BONBON",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Lushlilac I",
+        "type": "collection",
+        "name": "Lushlilac",
+        "id": "LUSHLILAC"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lushlilac_Bonbon"
     }
@@ -29244,6 +29774,15 @@
   {
     "type": "item",
     "id": "MAGIC_FOR_PETS",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Sugar Cane VII",
+        "type": "collection",
+        "name": "Sugar Cane",
+        "id": "SUGAR_CANE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Magic_For_Pets_In_A_Hurry"
     }
@@ -29648,6 +30187,15 @@
   {
     "type": "item",
     "id": "MAGMA_NECKLACE",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Magma Cream IV",
+        "type": "collection",
+        "name": "Magma Cream",
+        "id": "MAGMA_CREAM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Magma_Necklace"
     }
@@ -29765,6 +30313,15 @@
   {
     "type": "item",
     "id": "MANGCORE",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Mangrove Log VI",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mangcore"
     }
@@ -29772,6 +30329,15 @@
   {
     "type": "item",
     "id": "MANGROVE_GEM",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Mangrove Log V",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mangrove_Gem"
     }
@@ -29779,6 +30345,15 @@
   {
     "type": "item",
     "id": "MANGROVE_GRIPPERS",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Mangrove Log VIII",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mangrove_Grippers"
     }
@@ -29786,6 +30361,15 @@
   {
     "type": "item",
     "id": "MANGROVE_LOCKET",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Mangrove Log III",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mangrove_Locket"
     }
@@ -29800,6 +30384,15 @@
   {
     "type": "item",
     "id": "MANGROVE_VINE",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Mangrove Log IV",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Moonglade_Belt"
     }
@@ -30101,9 +30694,10 @@
     "requirements": [
       {
         "level": 5,
-        "rawString": "Raw Fish V",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod V",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
@@ -30147,8 +30741,8 @@
     "id": "MEDIUM_ENCHANTED_CHEST",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Oak Log VII",
+        "level": 6,
+        "rawString": "Oak Log VI",
         "type": "collection",
         "name": "Oak Log",
         "id": "LOG"
@@ -30161,6 +30755,15 @@
   {
     "type": "item",
     "id": "MEDIUM_FISHING_NET",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Sea Lumies V",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Fishing_Net"
     }
@@ -30184,6 +30787,15 @@
   {
     "type": "item",
     "id": "MEDIUM_FISH_BOWL",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Tender Wood IV",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Fish_Bowl"
     }
@@ -30834,6 +31446,15 @@
   {
     "type": "item",
     "id": "METEOR_SHARD",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Ghast Tear VI",
+        "type": "collection",
+        "name": "Ghast Tear",
+        "id": "GHAST_TEAR"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Meteor_Chunk"
     }
@@ -31006,6 +31627,15 @@
   {
     "type": "item",
     "id": "MINING_1_PORTAL",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Gold Ingot IV",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Gold_Mine"
     }
@@ -31852,6 +32482,15 @@
   {
     "type": "item",
     "id": "MURKWATER_TRAVEL_SCROLL",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Mangrove Log I",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Murkwater_Loch"
     }
@@ -31895,6 +32534,15 @@
   {
     "type": "item",
     "id": "MUSHROOM_BIOME_STICK",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Mycelium IV",
+        "type": "collection",
+        "name": "Mycelium",
+        "id": "MYCEL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mushroom_Biome_Stick"
     }
@@ -31904,8 +32552,8 @@
     "id": "MUSHROOM_BOOTS",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Mushroom III",
+        "level": 2,
+        "rawString": "Mushroom II",
         "type": "collection",
         "name": "Mushroom",
         "id": "MUSHROOM_COLLECTION"
@@ -31920,8 +32568,8 @@
     "id": "MUSHROOM_CHESTPLATE",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Mushroom III",
+        "level": 2,
+        "rawString": "Mushroom II",
         "type": "collection",
         "name": "Mushroom",
         "id": "MUSHROOM_COLLECTION"
@@ -32043,8 +32691,8 @@
     "id": "MUSHROOM_HELMET",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Mushroom III",
+        "level": 2,
+        "rawString": "Mushroom II",
         "type": "collection",
         "name": "Mushroom",
         "id": "MUSHROOM_COLLECTION"
@@ -32059,8 +32707,8 @@
     "id": "MUSHROOM_LEGGINGS",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Mushroom III",
+        "level": 2,
+        "rawString": "Mushroom II",
         "type": "collection",
         "name": "Mushroom",
         "id": "MUSHROOM_COLLECTION"
@@ -32585,8 +33233,8 @@
     "id": "NETHER_BIOME_STICK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Magma Cream IV",
+        "level": 3,
+        "rawString": "Magma Cream III",
         "type": "collection",
         "name": "Magma Cream",
         "id": "MAGMA_CREAM"
@@ -32790,6 +33438,15 @@
   {
     "type": "item",
     "id": "NEX_TITANUM",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Vinesap IX",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Prime_Huntaxe_-_Nex_Titanum"
     }
@@ -33351,6 +34008,15 @@
   {
     "type": "item",
     "id": "OCEANDY",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Lushlilac II",
+        "type": "collection",
+        "name": "Lushlilac",
+        "id": "LUSHLILAC"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Oceandy"
     }
@@ -34870,6 +35536,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_COMBAT_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Spider Eye IV",
+        "type": "collection",
+        "name": "Spider Eye",
+        "id": "SPIDER_EYE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Combat_Compactor_4000"
     }
@@ -34877,6 +35552,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_FARMING_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Carrot IV",
+        "type": "collection",
+        "name": "Carrot",
+        "id": "CARROT_ITEM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Farming_Compactor_4000"
     }
@@ -34884,6 +35568,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_FISHING_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Clay Ball IV",
+        "type": "collection",
+        "name": "Clay Ball",
+        "id": "CLAY_BALL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Fishing_Compactor_4000"
     }
@@ -34891,6 +35584,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_FORAGING_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Spruce Log IV",
+        "type": "collection",
+        "name": "Spruce Log",
+        "id": "LOG:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Foraging_Compactor_4000"
     }
@@ -34898,6 +35600,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_HUSBANDRY_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Leather IV",
+        "type": "collection",
+        "name": "Leather",
+        "id": "LEATHER"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Husbandry_Compactor_4000"
     }
@@ -34905,6 +35616,15 @@
   {
     "type": "item",
     "id": "PERSONAL_COMPACTOR_MINING_4000",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Redstone Dust IV",
+        "type": "collection",
+        "name": "Redstone Dust",
+        "id": "REDSTONE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Personal_Mining_Compactor_4000"
     }
@@ -35328,8 +36048,8 @@
     "id": "PET_ITEM_SADDLE",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Leather VII",
+        "level": 8,
+        "rawString": "Leather VIII",
         "type": "collection",
         "name": "Leather",
         "id": "LEATHER"
@@ -38343,6 +39063,15 @@
   {
     "type": "item",
     "id": "PLOT_ERASER",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Wild Rose III",
+        "type": "collection",
+        "name": "Wild Rose",
+        "id": "WILD_ROSE"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Plot_Eraser"
     }
@@ -38992,6 +39721,15 @@
   {
     "type": "item",
     "id": "PRESSURE_ARTIFACT",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Sea Lumies IX",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Artifact"
     }
@@ -38999,6 +39737,15 @@
   {
     "type": "item",
     "id": "PRESSURE_RING",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Sea Lumies VII",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Ring"
     }
@@ -39006,6 +39753,15 @@
   {
     "type": "item",
     "id": "PRESSURE_TALISMAN",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Sea Lumies V",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Pressure_Talisman"
     }
@@ -39073,6 +39829,15 @@
   {
     "type": "item",
     "id": "PRIME_LUSHLILAC_BONBON",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lushlilac III",
+        "type": "collection",
+        "name": "Lushlilac",
+        "id": "LUSHLILAC"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Prime_Lushlilac_Bonbon"
     }
@@ -39411,6 +40176,15 @@
   {
     "type": "item",
     "id": "PUFFERFISH_HAT_CELEBRATION",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Pufferfish III",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
     }
@@ -39772,6 +40546,15 @@
   {
     "type": "item",
     "id": "PURPLE_SMALL_BACKPACK",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Leather III",
+        "type": "collection",
+        "name": "Leather",
+        "id": "LEATHER"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Backpack"
     }
@@ -41541,8 +42324,8 @@
     "id": "REPELLING_CANDLE",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Acacia Log VI",
+        "level": 7,
+        "rawString": "Acacia Log VII",
         "type": "collection",
         "name": "Acacia Log",
         "id": "LOG_2"
@@ -41576,6 +42359,15 @@
   {
     "type": "item",
     "id": "RETIA_BASICA",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Tender Wood I",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Huntrap"
     }
@@ -41583,6 +42375,15 @@
   {
     "type": "item",
     "id": "RETIA_FORTA",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Tender Wood VII",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Greater_Huntrap"
     }
@@ -41590,6 +42391,15 @@
   {
     "type": "item",
     "id": "RETIA_MELIORA",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Tender Wood III",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Huntrap"
     }
@@ -41597,6 +42407,15 @@
   {
     "type": "item",
     "id": "RETIA_ROBUSTA",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Tender Wood V",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Huntrap"
     }
@@ -41604,6 +42423,15 @@
   {
     "type": "item",
     "id": "RETIA_SUPREMA",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Tender Wood IX",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Astral_Huntrap"
     }
@@ -42132,8 +42960,8 @@
     "id": "ROOFED_FOREST_BIOME_STICK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Dark Oak Log IV",
+        "level": 5,
+        "rawString": "Dark Oak Log V",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -42148,8 +42976,8 @@
     "id": "ROOFED_FOREST_ISLAND",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Dark Oak Log VI",
+        "level": 4,
+        "rawString": "Dark Oak Log IV",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -42544,7 +43372,16 @@
   {
     "type": "item",
     "id": "SADDLE",
-    "vanilla": true
+    "vanilla": true,
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Leather VIII",
+        "type": "collection",
+        "name": "Leather",
+        "id": "LEATHER"
+      }
+    ]
   },
   {
     "type": "item",
@@ -42653,6 +43490,15 @@
   {
     "type": "item",
     "id": "SALMON_HAT_CELEBRATION",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Raw Salmon I",
+        "type": "collection",
+        "name": "Raw Salmon",
+        "id": "RAW_FISH:1"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Hat"
     }
@@ -43028,8 +43874,8 @@
     "id": "SAVANA_BOW",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Acacia Log VII",
+        "level": 4,
+        "rawString": "Acacia Log IV",
         "type": "collection",
         "name": "Acacia Log",
         "id": "LOG_2"
@@ -43321,6 +44167,15 @@
   {
     "type": "item",
     "id": "SEARING_STONE",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Magma Cream VI",
+        "type": "collection",
+        "name": "Magma Cream",
+        "id": "MAGMA_CREAM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Searing_Stone"
     }
@@ -43369,8 +44224,8 @@
     "id": "SEA_CREATURE_TALISMAN",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sponge IV",
+        "level": 3,
+        "rawString": "Sponge III",
         "type": "collection",
         "name": "Sponge",
         "id": "SPONGE"
@@ -43416,6 +44271,15 @@
   {
     "type": "item",
     "id": "SEA_LANTERN_HAT",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Prismarine Crystals I",
+        "type": "collection",
+        "name": "Prismarine Crystals",
+        "id": "PRISMARINE_CRYSTALS"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sea_Lantern_Hat"
     }
@@ -43997,6 +44861,15 @@
   {
     "type": "item",
     "id": "SHINY_PRISM",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Glowstone Dust VI",
+        "type": "collection",
+        "name": "Glowstone Dust",
+        "id": "GLOWSTONE_DUST"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Shiny_Prism"
     }
@@ -44116,6 +44989,15 @@
   {
     "type": "item",
     "id": "SILENT_PEARL",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Ender Pearl I",
+        "type": "collection",
+        "name": "Ender Pearl",
+        "id": "ENDER_PEARL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Silent_Pearl"
     }
@@ -44158,6 +45040,15 @@
   {
     "type": "item",
     "id": "SILVA_DOMINUS",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Vinesap III",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sharpened_Huntaxe_-_Dominus"
     }
@@ -44994,8 +45885,8 @@
     "id": "SMALL_AGRONOMY_SACK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Wheat VII",
+        "level": 5,
+        "rawString": "Wheat V",
         "type": "collection",
         "name": "Wheat",
         "id": "WHEAT"
@@ -45010,8 +45901,8 @@
     "id": "SMALL_BACKPACK",
     "requirements": [
       {
-        "level": 2,
-        "rawString": "Leather II",
+        "level": 3,
+        "rawString": "Leather III",
         "type": "collection",
         "name": "Leather",
         "id": "LEATHER"
@@ -45027,9 +45918,10 @@
     "requirements": [
       {
         "level": 3,
-        "rawString": "Raw Fish III",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod III",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
@@ -45055,6 +45947,15 @@
   {
     "type": "item",
     "id": "SMALL_DRAGON_SACK",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Ender Pearl IV",
+        "type": "collection",
+        "name": "Ender Pearl",
+        "id": "ENDER_PEARL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Dragon_Sack"
     }
@@ -45094,6 +45995,15 @@
   {
     "type": "item",
     "id": "SMALL_FISH_BOWL",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Tender Wood II",
+        "type": "collection",
+        "name": "Tender Wood",
+        "id": "TENDER_WOOD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Fish_Bowl"
     }
@@ -46157,8 +47067,8 @@
     "id": "SPEEDSTER_BOOTS",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sugar Cane IV",
+        "level": 3,
+        "rawString": "Sugar Cane III",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -46173,8 +47083,8 @@
     "id": "SPEEDSTER_CHESTPLATE",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sugar Cane IV",
+        "level": 3,
+        "rawString": "Sugar Cane III",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -46189,8 +47099,8 @@
     "id": "SPEEDSTER_HELMET",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sugar Cane IV",
+        "level": 3,
+        "rawString": "Sugar Cane III",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -46205,8 +47115,8 @@
     "id": "SPEEDSTER_LEGGINGS",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sugar Cane IV",
+        "level": 3,
+        "rawString": "Sugar Cane III",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -46235,8 +47145,8 @@
     "id": "SPEED_ARTIFACT",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Sugar Cane VIII",
+        "level": 9,
+        "rawString": "Sugar Cane IX",
         "type": "collection",
         "name": "Sugar Cane",
         "id": "SUGAR_CANE"
@@ -46763,6 +47673,15 @@
   {
     "type": "item",
     "id": "SPOOKY_BAIT",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Pumpkin IV",
+        "type": "collection",
+        "name": "Pumpkin",
+        "id": "PUMPKIN"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spooky_Bait"
     }
@@ -48236,6 +49155,15 @@
   {
     "type": "item",
     "id": "SULPHURIC_COAL",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Chili Pepper II",
+        "type": "collection",
+        "name": "Chili Pepper",
+        "id": "CHILI_PEPPER"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sulphuric_Coal"
     }
@@ -48610,8 +49538,8 @@
     "id": "SUPERB_CARROT_CANDY",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Carrot VIII",
+        "level": 9,
+        "rawString": "Carrot IX",
         "type": "collection",
         "name": "Carrot",
         "id": "CARROT_ITEM"
@@ -48848,6 +49776,15 @@
   {
     "type": "item",
     "id": "SUSPICIOUS_STEW",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Mycelium II",
+        "type": "collection",
+        "name": "Mycelium",
+        "id": "MYCEL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Suspicious_Stew"
     }
@@ -48991,8 +49928,8 @@
     "id": "TAIGA_BIOME_STICK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Spruce Log IV",
+        "level": 5,
+        "rawString": "Spruce Log V",
         "type": "collection",
         "name": "Spruce Log",
         "id": "LOG:1"
@@ -50413,6 +51350,15 @@
   {
     "type": "item",
     "id": "TORRHUS_CANYON_PORTAL",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Helix Log IV",
+        "type": "collection",
+        "name": "Helix Log",
+        "id": "HELIX_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Torrhus_Canyon"
     }
@@ -50860,6 +51806,15 @@
   {
     "type": "item",
     "id": "TURBO_FISHING_NET",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Sea Lumies IX",
+        "type": "collection",
+        "name": "Sea Lumies",
+        "id": "SEA_LUMIES"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Turbo_Fishing_Net"
     }
@@ -51524,6 +52479,15 @@
   {
     "type": "item",
     "id": "VANQUISHED_BLAZE_BELT",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Blaze Rod VII",
+        "type": "collection",
+        "name": "Blaze Rod",
+        "id": "BLAZE_ROD"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Blaze_Belt"
     }
@@ -51531,6 +52495,15 @@
   {
     "type": "item",
     "id": "VANQUISHED_GHAST_CLOAK",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Ghast Tear VII",
+        "type": "collection",
+        "name": "Ghast Tear",
+        "id": "GHAST_TEAR"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Ghast_Cloak"
     }
@@ -51538,6 +52511,15 @@
   {
     "type": "item",
     "id": "VANQUISHED_GLOWSTONE_GAUNTLET",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Glowstone Dust VII",
+        "type": "collection",
+        "name": "Glowstone Dust",
+        "id": "GLOWSTONE_DUST"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Glowstone_Gauntlet"
     }
@@ -51545,6 +52527,15 @@
   {
     "type": "item",
     "id": "VANQUISHED_MAGMA_NECKLACE",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Magma Cream VII",
+        "type": "collection",
+        "name": "Magma Cream",
+        "id": "MAGMA_CREAM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vanquished_Magma_Necklace"
     }
@@ -51598,6 +52589,15 @@
   {
     "type": "item",
     "id": "VENATOR_GENESIS",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Vinesap I",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Worn_Huntaxe_-_Genesis"
     }
@@ -51708,6 +52708,15 @@
   {
     "type": "item",
     "id": "VINERIP_LASSO",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Vinesap II",
+        "type": "collection",
+        "name": "Vinesap",
+        "id": "VINESAP"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vinerip_Lasso"
     }
@@ -52759,6 +53768,15 @@
   {
     "type": "item",
     "id": "WHIPPED_MAGMA_CREAM",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Magma Cream VIII",
+        "type": "collection",
+        "name": "Magma Cream",
+        "id": "MAGMA_CREAM"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Whipped_Magma_Cream"
     }
@@ -53348,10 +54366,10 @@
     "requirements": [
       {
         "level": 7,
-        "rawString": "Birch Log VII",
+        "rawString": "Spruce Log VII",
         "type": "collection",
-        "name": "Birch Log",
-        "id": "LOG:2"
+        "name": "Spruce Log",
+        "id": "LOG:1"
       }
     ],
     "wiki": {
@@ -53461,8 +54479,8 @@
     "id": "WOOD_TALISMAN",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Oak Log VIII",
+        "level": 7,
+        "rawString": "Oak Log VII",
         "type": "collection",
         "name": "Oak Log",
         "id": "LOG"
@@ -72979,6 +73997,15 @@
   {
     "type": "attribute",
     "id": "ATTRIBUTE_SHARD_MANGROVE_COLLECTOR;1",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Mangrove Log VII",
+        "type": "collection",
+        "name": "Mangrove Log",
+        "id": "MANGROVE_LOG"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Seagull_Shard"
     }
