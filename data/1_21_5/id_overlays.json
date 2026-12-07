@@ -12744,6 +12744,13 @@
   },
   {
     "type": "item",
+    "id": "ELECTRIC_SORROW",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Electric_Sorrow_Helmet_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "ELECTRON_TRANSMITTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Electron_Transmitter"
@@ -24296,6 +24303,13 @@
   },
   {
     "type": "item",
+    "id": "HELIANTHUS_MUTATED",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mutated_Helianthus_Helmet_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "HELIANTHUS_RELIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Helianthus_Relic"
@@ -25866,6 +25880,13 @@
     "id": "ICE_HUNK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hunk_of_Ice"
+    }
+  },
+  {
+    "type": "item",
+    "id": "ICE_KNIGHT_PERSONALITY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ice_Knight_Minion_Skin"
     }
   },
   {
@@ -34740,9 +34761,44 @@
   },
   {
     "type": "item",
+    "id": "PENGUIN_BED",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Bed"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PENGUIN_CHAIR",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Chair"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PENGUIN_COFFEE_TABLE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Coffee_Table"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PENGUIN_DRESSER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Dresser"
+    }
+  },
+  {
+    "type": "item",
     "id": "PENGUIN_PERSONALITY",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Minion_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PENGUIN_PLUSHIE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penguin_Plushie"
     }
   },
   {
@@ -37204,6 +37260,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_HEDGEHOG_FAIRY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fairy_Hedgehog_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_HEDGEHOG_GLACIAL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Hedgehog_Skin"
@@ -37617,6 +37680,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_MOOSHROOM_COW_TUNDRA",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tundra_Mooshroom_Cow_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_MOOSHROOM_ZODIAC_OX",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Zodiac_Ox_Mooshroom_Cow_Skin"
@@ -37928,6 +37998,13 @@
     "id": "PET_SKIN_REINDEER_AURORA",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Aurora_Reindeer_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PET_SKIN_REINDEER_ELEMENTAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Elemental_Reindeer_Skin"
     }
   },
   {
@@ -54187,6 +54264,13 @@
     "id": "WITHER_GOGGLES_ECLIPSED_SPECTRE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Eclipsed_Spectre_Wither_Goggles_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WITHER_GOGGLES_KAUSON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Kauson_Wither_Goggles_Skin"
     }
   },
   {

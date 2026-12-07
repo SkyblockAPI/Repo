@@ -23441,6 +23441,30 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "PACKED_ICE",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_ICE",
+      "count": 9
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ICE",
         "count": 32
       }
