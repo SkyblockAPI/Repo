@@ -57767,6 +57767,30 @@
     }
   },
   {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "LOG:2",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "MOIL_LOG",
+      "count": 1
+    }
+  },
+  {
     "type": "forge",
     "inputs": [
       {

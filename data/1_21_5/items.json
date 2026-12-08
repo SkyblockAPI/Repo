@@ -137,7 +137,7 @@
           "text": ""
         },
         {
-          "text": "§4☠ §cRequires §5Wolf Slayer 3§c."
+          "text": "§4☠ §cRequires §5Zombie Slayer 3§c."
         },
         {
           "text": "§8§l* §8Co-op Soulbound §8§l*"
@@ -163,13 +163,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -5741,13 +5739,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -28965,7 +28961,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aMining Skill 25§c."
+          "text": "§4❣ §cRequires §aMining Skill 15§c."
         },
         {
           "text": ""
@@ -57862,7 +57858,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Damage: §c+40"
+          "text": "§7Damage: §c+60"
         },
         {
           "text": "§7Strength: §c+10"
@@ -79765,7 +79761,7 @@
           "text": "§7Damage: §c+30"
         },
         {
-          "text": "§7Mining Speed: §6+220"
+          "text": "§7Mining Speed: §6+100"
         },
         {
           "text": ""
@@ -79781,7 +79777,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -81041,7 +81037,7 @@
         "id": "DIRT_BOTTLE"
       },
       "minecraft:custom_name": {
-        "text": "§aDirt Bottle"
+        "text": "§aBottle of Sand"
       },
       "minecraft:lore": [
         {
@@ -81106,11 +81102,13 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
+          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
+          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -81182,7 +81180,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -86487,7 +86485,7 @@
           "text": "§7Bring to the §6Keeper of Diamond §7in"
         },
         {
-          "text": "§7the §2Mines of Divan§7."
+          "text": "§7the  §2Mines of Divan§7."
         },
         {
           "text": ""
@@ -86500,7 +86498,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -86537,7 +86535,7 @@
           "text": "§7Bring to the §6Keeper of Emerald §7in"
         },
         {
-          "text": "§7the §2Mines of Divan§7."
+          "text": "§7the  §2Mines of Divan§7."
         },
         {
           "text": ""
@@ -86550,7 +86548,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -86584,7 +86582,7 @@
           "text": ""
         },
         {
-          "text": "§7Bring to the §6Keeper of Gold §7in the"
+          "text": "§7Bring to the §6Keeper of Gold §7in the "
         },
         {
           "text": "§2Mines of Divan§7."
@@ -86600,7 +86598,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -86742,7 +86740,7 @@
           "text": "§7Bring to the §6Keeper of Lapis §7in the"
         },
         {
-          "text": "§2Mines of Divan§7."
+          "text": "§7 §2Mines of Divan§7."
         },
         {
           "text": ""
@@ -86755,7 +86753,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -95254,7 +95252,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "EMERALD_TALISMAN"
@@ -95288,27 +95286,18 @@
           "text": "§f§lCOMMON ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/emerald_talisman",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -127151,7 +127140,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -134378,7 +134367,7 @@
     }
   },
   {
-    "id": "minecraft:blaze_powder",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "FREE_WILL"
@@ -143078,7 +143067,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -186583,7 +186572,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aMining Skill 1§c."
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
         },
         {
           "text": ""
@@ -193324,6 +193313,12 @@
         },
         {
           "text": "§eRight-click to view rarity scaling!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
         },
         {
           "text": ""
@@ -216274,7 +216269,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTYxODk5OTIyNDk2OSwKICAicHJvZmlsZUlkIiA6ICI1NjY3NWIyMjMyZjA0ZWUwODkxNzllOWM5MjA2Y2ZlOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVJbmRyYSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NDIxM2RjNmRjNGIxNjQxZGVmZDMzM2Y0YTQ3MzJjYzcxNGRkNjc3NzE4ZmExMGYxNDBhNjkzOWMxMmFhMzJiIgogICAgfQogIH0KfQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjY4NjY0NTg4NiwKICAicHJvZmlsZUlkIiA6ICI1MDMyYTA2NWQ5MWQ0NTgyYjZmODM0MDRlMGYyOTA4MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYWNCb29rUHJvTTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RhN2ZmZWFjOWU1M2MzYTQyZTdkZmU0ZDgzMjBhYzU4ZWNhYTI3NGYxMGVlNTk2NGZjNzE2MmUxYzRiZGVhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -216282,7 +216277,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -216327,6 +216322,9 @@
         },
         {
           "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
         },
         {
           "text": "§9§lRARE TRAVEL SCROLL"
@@ -234591,6 +234589,12 @@
           "text": ""
         },
         {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
+        },
+        {
+          "text": ""
+        },
+        {
           "text": "§f§lCOMMON REFORGE STONE"
         }
       ],
@@ -235163,7 +235167,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "ORE_LASER"
@@ -235221,14 +235225,7 @@
           "text": "§a§lUNCOMMON PET ITEM"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/ore_laser",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -235715,7 +235712,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aMining Skill 3§c."
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
         },
         {
           "text": ""
@@ -235866,11 +235863,13 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
+          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
+          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -236260,6 +236259,12 @@
         },
         {
           "text": "§eRight-click to view rarity scaling!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
         },
         {
           "text": ""
@@ -246541,7 +246546,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+5 Pet Growth§7."
+          "text": "§7Grants §d+10 Pet Growth§7."
         },
         {
           "text": ""
@@ -247211,13 +247216,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -247357,7 +247360,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§5Farming Exp Boost"
+        "text": "§5Epic Farming Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247385,7 +247388,10 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+50% §7pet exp for §aFarming§7."
+          "text": "§7Grants §d+60 Pet Growth§7 from"
+        },
+        {
+          "text": "§aFarming§7."
         },
         {
           "text": ""
@@ -247431,7 +247437,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§9Farming Exp Boost"
+        "text": "§9Rare Farming Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247459,7 +247465,10 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+40% §7pet exp for §aFarming§7."
+          "text": "§7Grants §d+45 Pet Growth§7 from"
+        },
+        {
+          "text": "§aFarming§7."
         },
         {
           "text": ""
@@ -247505,7 +247514,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§aFarming Exp Boost"
+        "text": "§aUncommon Farming Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247533,7 +247542,10 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+30% §7pet exp for §aFarming§7."
+          "text": "§7Grants §d+30 Pet Growth§7 from"
+        },
+        {
+          "text": "§aFarming§7."
         },
         {
           "text": ""
@@ -247645,14 +247657,15 @@
     }
   },
   {
-    "id": "minecraft:cod",
+    "id": "minecraft:fishing_rod",
     "components": {
       "minecraft:custom_data": {
         "id": "PET_ITEM_FISHING_SKILL_BOOST_EPIC"
       },
+      "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§5Fishing Exp Boost"
+        "text": "§5Epic Fishing Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247680,7 +247693,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+50% §7pet exp for §aFishing§7."
+          "text": "§7Grants §d+60 Pet Growth§7 from §bFishing§7."
         },
         {
           "text": ""
@@ -247718,14 +247731,15 @@
     }
   },
   {
-    "id": "minecraft:cod",
+    "id": "minecraft:fishing_rod",
     "components": {
       "minecraft:custom_data": {
         "id": "PET_ITEM_FISHING_SKILL_BOOST_RARE"
       },
+      "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§9Fishing Exp Boost"
+        "text": "§9Rare Fishing Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247753,7 +247767,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+40% §7pet exp for §aFishing§7."
+          "text": "§7Grants §d+45 Pet Growth§7 from §bFishing§7."
         },
         {
           "text": ""
@@ -247791,14 +247805,15 @@
     }
   },
   {
-    "id": "minecraft:cod",
+    "id": "minecraft:fishing_rod",
     "components": {
       "minecraft:custom_data": {
         "id": "PET_ITEM_FISHING_SKILL_BOOST_UNCOMMON"
       },
+      "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§aFishing Exp Boost"
+        "text": "§aUncommon Fishing Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247826,7 +247841,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+30% §7pet exp for §aFishing§7."
+          "text": "§7Grants §d+30 Pet Growth§7 from §bFishing§7."
         },
         {
           "text": ""
@@ -247967,7 +247982,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+10 Pet Growth§7 from"
+          "text": "§7Grants §d+15 Pet Growth§7 from"
         },
         {
           "text": "§2Foraging§7."
@@ -248016,7 +248031,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§5Foraging Exp Boost"
+        "text": "§5Epic Foraging Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -248044,7 +248059,10 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+50% §7pet exp for §aForaging§7."
+          "text": "§7Grants §d+60 Pet Growth§7 from"
+        },
+        {
+          "text": "§2Foraging§7."
         },
         {
           "text": ""
@@ -248118,7 +248136,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+30 Pet Growth§7 from"
+          "text": "§7Grants §d+45 Pet Growth§7 from"
         },
         {
           "text": "§2Foraging§7."
@@ -248167,7 +248185,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§aForaging Exp Boost"
+        "text": "§aUncommon Foraging Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -248195,7 +248213,10 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+30% §7pet exp for §aForaging§7."
+          "text": "§7Grants §d+30 Pet Growth§7 from"
+        },
+        {
+          "text": "§2Foraging§7."
         },
         {
           "text": ""
@@ -248539,7 +248560,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+10 Pet Growth§7 from §6Mining§7."
+          "text": "§7Grants §d+15 Pet Growth§7 from §6Mining§7."
         },
         {
           "text": ""
@@ -248585,7 +248606,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§9Mining Exp Boost"
+        "text": "§9Rare Mining Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -248613,7 +248634,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+40% §7pet exp for §aMining§7."
+          "text": "§7Grants §d+45 Pet Growth§7 from §6Mining§7."
         },
         {
           "text": ""
@@ -248687,7 +248708,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+20 Pet Growth§7 from §6Mining§7."
+          "text": "§7Grants §d+30 Pet Growth§7 from §6Mining§7."
         },
         {
           "text": ""
@@ -290883,14 +290904,11 @@
       },
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§fPufferfish Hat"
+        "text": "§aPufferfish Mask"
       },
       "minecraft:lore": [
         {
-          "text": "§7Health: §c+20"
-        },
-        {
-          "text": "§7Strength: §c+10"
+          "text": "§7Health: §c+1"
         },
         {
           "text": ""
@@ -290908,16 +290926,13 @@
           "text": ""
         },
         {
-          "text": "§6Ability: Spiky"
+          "text": "§6Ability: Schooled"
         },
         {
-          "text": "§7While wearing, your attacks have a"
+          "text": "§7Grants a §a+1% §7chance to not consume"
         },
         {
-          "text": "§7chance to deal §a10 damage plus 20%"
-        },
-        {
-          "text": "§7of your Strength to nearby enemies!"
+          "text": "§6Fishing Bait§7."
         },
         {
           "text": ""
@@ -290926,14 +290941,14 @@
           "text": "§8This item can be reforged!"
         },
         {
-          "text": "§f§lCOMMON HELMET"
+          "text": "§a§lUNCOMMON CARNIVAL MASK"
         }
       ],
       "minecraft:profile": {
         "properties": [
           {
             "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTU5MjA5OTYyMDY3MCwKICAicHJvZmlsZUlkIiA6ICIzZmM3ZmRmOTM5NjM0YzQxOTExOTliYTNmN2NjM2ZlZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZZWxlaGEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDRmN2YyMjAzZTNhODUwYjZjODNkY2U0N2ZkNjcxNGE2MmU0ZDc2NDhjMTZlZDFmZDlkYzgxNjhhYjNjNDg0ZiIKICAgIH0KICB9Cn0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NTUwNDIzMTIwMCwKICAicHJvZmlsZUlkIiA6ICJlMzZlMWFlNzY1NGE0NTdhYjMxMTBjMDY1OWMxNjlkMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJjbG9tcCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yM2RkYjNhNTkyNzczNzVmN2VjZmZmYWE3ZGZkMjYwNDQ5ZTNmM2Q5ZGI1NDY1OWQ3MzhmODcwNGZjZmY3NjEzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -290953,7 +290968,7 @@
           "minecraft:written_book_content"
         ]
       },
-      "minecraft:tooltip_style": "hypixel_skyblock:common"
+      "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
     }
   },
   {
@@ -296844,11 +296859,13 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
+          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
+          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -301747,7 +301764,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "REDSTONE_REPULSOR"
@@ -301817,14 +301834,7 @@
           "text": "§9§lRARE PET ITEM"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/redstone_laser",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -304194,7 +304204,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aMining Skill 25§c."
+          "text": "§4❣ §cRequires §aMining Skill 15§c."
         },
         {
           "text": ""
@@ -311021,7 +311031,7 @@
           "text": ""
         },
         {
-          "text": "§7Mining Speed: §6+50"
+          "text": "§7Mining Speed: §6+25"
         },
         {
           "text": ""
@@ -382435,7 +382445,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aMining Skill 25§c."
+          "text": "§4❣ §cRequires §aMining Skill 15§c."
         },
         {
           "text": ""

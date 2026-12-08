@@ -27,9 +27,14 @@
     "requirements": [
       {
         "level": 3,
-        "rawString": "Wolf Slayer 3",
+        "rawString": "Zombie Slayer 3",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Zombie"
+      },
+      {
+        "type": "slayer",
+        "name": "Wolf",
+        "level": 3
       }
     ],
     "wiki": {
@@ -2020,9 +2025,10 @@
     "requirements": [
       {
         "level": 9,
-        "rawString": "Raw Fish IX",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod IX",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ]
   },
@@ -2048,9 +2054,10 @@
     "requirements": [
       {
         "level": 6,
-        "rawString": "Raw Fish VI",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod VI",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ]
   },
@@ -4698,6 +4705,19 @@
   },
   {
     "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_CARROT",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Carrot IV",
+        "type": "collection",
+        "name": "Carrot",
+        "id": "CARROT_ITEM"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "BOX_OF_FISHING_BAIT_FISH",
     "requirements": [
       {
@@ -4706,6 +4726,32 @@
         "type": "collection",
         "name": "Raw Salmon",
         "id": "RAW_FISH:1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_ICE",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Ice IV",
+        "type": "collection",
+        "name": "Ice",
+        "id": "ICE"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_SPOOKY",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Pumpkin IV",
+        "type": "collection",
+        "name": "Pumpkin",
+        "id": "PUMPKIN"
       }
     ]
   },
@@ -13734,6 +13780,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_CLOCK",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Gold Ingot IX",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clock"
     }
@@ -13856,6 +13911,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cooked_Mutton"
     }
+  },
+  {
+    "type": "item",
+    "id": "ENCHANTED_COOKED_PUFFERFISH",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Pufferfish VII",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ]
   },
   {
     "type": "item",
@@ -14374,6 +14442,15 @@
   {
     "type": "item",
     "id": "ENCHANTED_HAY_BLOCK",
+    "requirements": [
+      {
+        "level": 11,
+        "rawString": "Wheat XI",
+        "type": "collection",
+        "name": "Wheat",
+        "id": "WHEAT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Hay_Bale"
     }
@@ -15000,8 +15077,8 @@
     "id": "ENCHANTED_PUMPKIN",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Pumpkin III",
+        "level": 4,
+        "rawString": "Pumpkin IV",
         "type": "collection",
         "name": "Pumpkin",
         "id": "PUMPKIN"
@@ -15396,8 +15473,8 @@
     "id": "ENCHANTED_SPONGE",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sponge IV",
+        "level": 3,
+        "rawString": "Sponge III",
         "type": "collection",
         "name": "Sponge",
         "id": "SPONGE"
@@ -23134,8 +23211,8 @@
     "id": "GOLEM_SWORD",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Iron Ingot VIII",
+        "level": 7,
+        "rawString": "Iron Ingot VII",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -23699,8 +23776,8 @@
     "id": "GROWTH_BOOTS",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Dark Oak Log IX",
+        "level": 6,
+        "rawString": "Dark Oak Log VI",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -23715,8 +23792,8 @@
     "id": "GROWTH_CHESTPLATE",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Dark Oak Log IX",
+        "level": 6,
+        "rawString": "Dark Oak Log VI",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -23731,8 +23808,8 @@
     "id": "GROWTH_HELMET",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Dark Oak Log IX",
+        "level": 6,
+        "rawString": "Dark Oak Log VI",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -23747,8 +23824,8 @@
     "id": "GROWTH_LEGGINGS",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Dark Oak Log IX",
+        "level": 6,
+        "rawString": "Dark Oak Log VI",
         "type": "collection",
         "name": "Dark Oak Log",
         "id": "LOG_2:1"
@@ -28593,9 +28670,10 @@
     "requirements": [
       {
         "level": 6,
-        "rawString": "Raw Fish VI",
-        "type": "unknown",
-        "name": "Raw Fish"
+        "rawString": "Raw Cod VI",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
@@ -28756,8 +28834,8 @@
     "id": "LARGE_ENCHANTED_MINING_SACK",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Coal X",
+        "level": 9,
+        "rawString": "Coal IX",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -32580,6 +32658,15 @@
   {
     "type": "item",
     "id": "MOIL_LOG",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Birch Log III",
+        "type": "collection",
+        "name": "Birch Log",
+        "id": "LOG:2"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Moil_Log"
     }
@@ -39738,11 +39825,11 @@
     "id": "POND_ISLAND",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Pufferfish III",
+        "level": 2,
+        "rawString": "Ink Sac II",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Ink Sac",
+        "id": "INK_SACK"
       }
     ],
     "wiki": {
@@ -42215,10 +42302,9 @@
     "id": "RED_CLAW_RING",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Wolf Slayer 5",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 5
       }
     ],
     "wiki": {
@@ -44787,8 +44873,8 @@
     "id": "SEA_CREATURE_TALISMAN",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Sponge III",
+        "level": 4,
+        "rawString": "Sponge IV",
         "type": "collection",
         "name": "Sponge",
         "id": "SPONGE"
@@ -48364,8 +48450,8 @@
     "id": "SPOOKY_BAIT",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Pumpkin IV",
+        "level": 3,
+        "rawString": "Pumpkin III",
         "type": "collection",
         "name": "Pumpkin",
         "id": "PUMPKIN"
