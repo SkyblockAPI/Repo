@@ -2302,7 +2302,7 @@
   {
     "id": "BATTLE_EXPERIENCE",
     "lore": [
-      "§7Pets gain §a+1%§7 more EXP from Combat.",
+      "§7Grants §d+1  Pet Growth§7 from §cCombat§7.",
       "",
       "§7You can Syphon this shard from",
       "§7your §aHunting Box§7.",
@@ -2335,7 +2335,7 @@
             "text": "§6Battle Experience I"
           },
           {
-            "text": "§7Pets gain §a+1%§7 more EXP from Combat."
+            "text": "§7Grants §d+1  Pet Growth§7 from §cCombat§7."
           },
           {
             "text": ""
@@ -13776,6 +13776,128 @@
     }
   },
   {
+    "id": "FRAGMENT_EXTRACT",
+    "lore": [
+      "§7Grants a §a+0.25% §7chance for §4Slayer",
+      "§4Minibosses §7to drop their respective",
+      "§dFragment§7.",
+      "",
+      "§7Each §4Slayer Miniboss §7drops a",
+      "§dFragment §7unique to its slayer, which",
+      "§7can be used to upgrade the stats of",
+      "§7its strongest items.",
+      "",
+      "§7You can Syphon this shard from",
+      "§7your §aHunting Box§7.",
+      "",
+      "§4❣ §cRequires §aHunting Skill 20§c.",
+      "§6§lLEGENDARY COMBAT SHARD"
+    ],
+    "attribute_id": "L51",
+    "shard_name": "Packmaster Shard",
+    "shard_id": "SHARD_PACKMASTER",
+    "name": "Fragment Extract",
+    "item": "minecraft:player_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5NDMxODA1MTAwMywKICAicHJvZmlsZUlkIiA6ICJmYjZkM2E5Zjk3MWY0ZTdlYmQ0MjE2Yjk0MjE5NDA3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb2xkZW5BcHBsZUdIRyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lNDAwZGJhY2RhODkzZDRkY2Q2YTFlNzRmZjBkY2Q2MWIwOTE2M2RmMjY0NjlkYjBhOWY4NDY3MzIzMTlkYWMwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+    "rarity": "LEGENDARY",
+    "max": 24,
+    "itemStack": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "attributes": {
+            "fragment_extract": 1
+          },
+          "id": "ATTRIBUTE_SHARD"
+        },
+        "minecraft:custom_name": {
+          "text": "§6Packmaster Shard"
+        },
+        "minecraft:lore": [
+          {
+            "text": "§6Fragment Extract I"
+          },
+          {
+            "text": "§7Grants a §a+0.25% §7chance for §4Slayer"
+          },
+          {
+            "text": "§4Minibosses §7to drop their respective"
+          },
+          {
+            "text": "§dFragment§7."
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "§7Each §4Slayer Miniboss §7drops a"
+          },
+          {
+            "text": "§dFragment §7unique to its slayer, which"
+          },
+          {
+            "text": "§7can be used to upgrade the stats of"
+          },
+          {
+            "text": "§7its strongest items."
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "§7You can Syphon this shard from"
+          },
+          {
+            "text": "§7your §aHunting Box§7."
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "§eRight-click to send to Hunting Box!"
+          },
+          {
+            "text": "§eShift Right-click to move all!"
+          },
+          {
+            "text": ""
+          },
+          {
+            "text": "§4❣ §cRequires §aHunting Skill 20§c."
+          },
+          {
+            "text": "§6§lLEGENDARY COMBAT SHARD §8(ID L51)"
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NDMxODA1MTAwMywKICAicHJvZmlsZUlkIiA6ICJmYjZkM2E5Zjk3MWY0ZTdlYmQ0MjE2Yjk0MjE5NDA3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb2xkZW5BcHBsZUdIRyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lNDAwZGJhY2RhODkzZDRkY2Q2YTFlNzRmZjBkY2Q2MWIwOTE2M2RmMjY0NjlkYjBhOWY4NDY3MzIzMTlkYWMwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+            }
+          ]
+        },
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:attribute_modifiers",
+            "minecraft:banner_patterns",
+            "minecraft:charged_projectiles",
+            "minecraft:dyed_color",
+            "minecraft:fireworks",
+            "minecraft:jukebox_playable",
+            "minecraft:map_id",
+            "minecraft:painting/variant",
+            "minecraft:potion_contents",
+            "minecraft:trim",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content"
+          ]
+        },
+        "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+      }
+    }
+  },
+  {
     "id": "FREEZING_SPREAD",
     "lore": [
       "§7Grants §e+0.5  Gemstone Spread §7for",
@@ -22783,7 +22905,7 @@
   {
     "id": "PRETTY_CLOTHES",
     "lore": [
-      "§7Gain §a+1%§7 more §cCopper §7from §aGarden",
+      "§7Gain §a+1%§7 more §cBrass §7from §aGarden",
       "§aVisitors§7.",
       "",
       "§7You can Syphon this shard from",
@@ -22817,7 +22939,7 @@
             "text": "§6Visitor Copper I"
           },
           {
-            "text": "§7Gain §a+1%§7 more §cCopper §7from §aGarden"
+            "text": "§7Gain §a+1%§7 more §cBrass §7from §aGarden"
           },
           {
             "text": "§aVisitors§7."

@@ -1115,6 +1115,19 @@
   },
   {
     "type": "item",
+    "id": "ANOMALY_DETECTOR",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Iron Ingot VI",
+        "type": "collection",
+        "name": "Iron Ingot",
+        "id": "IRON_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ANTIQUE_REMEDIES",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Antique_Remedies"
@@ -1796,6 +1809,19 @@
   },
   {
     "type": "item",
+    "id": "AUTOSTEP_TALISMAN",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Copper Ingot IV",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "AUTO_RECOMBOBULATOR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator"
@@ -1806,8 +1832,8 @@
     "id": "AUTO_SMELTER",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Cobblestone III",
+        "level": 2,
+        "rawString": "Cobblestone II",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -1990,19 +2016,43 @@
   },
   {
     "type": "item",
+    "id": "BAIT_ARTIFACT",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Raw Fish IX",
+        "type": "unknown",
+        "name": "Raw Fish"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "BAIT_RING",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Ink Sac VIII",
+        "level": 7,
+        "rawString": "Raw Cod VII",
         "type": "collection",
-        "name": "Ink Sac",
-        "id": "INK_SACK"
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bait_Ring"
     }
+  },
+  {
+    "type": "item",
+    "id": "BAIT_TALISMAN",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Raw Fish VI",
+        "type": "unknown",
+        "name": "Raw Fish"
+      }
+    ]
   },
   {
     "type": "item",
@@ -2918,11 +2968,11 @@
     "id": "BEGINNER_FISHING_SACK",
     "requirements": [
       {
-        "level": 2,
-        "rawString": "Pufferfish II",
+        "level": 1,
+        "rawString": "Raw Cod I",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
       }
     ],
     "wiki": {
@@ -4635,6 +4685,32 @@
   },
   {
     "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_BASIC",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Raw Cod IV",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_FISH",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Raw Salmon VII",
+        "type": "collection",
+        "name": "Raw Salmon",
+        "id": "RAW_FISH:1"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "BOX_OF_JUNK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Junk"
@@ -4902,11 +4978,11 @@
     "id": "BUDGET_HOPPER",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Iron Ingot V",
+        "level": 4,
+        "rawString": "Gold Ingot IV",
         "type": "collection",
-        "name": "Iron Ingot",
-        "id": "IRON_INGOT"
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
       }
     ],
     "wiki": {
@@ -7152,8 +7228,8 @@
     "id": "CHAMP_ROD",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Lily Pad VII",
+        "level": 6,
+        "rawString": "Lily Pad VI",
         "type": "collection",
         "name": "Lily Pad",
         "id": "WATER_LILY"
@@ -8651,6 +8727,32 @@
   },
   {
     "type": "item",
+    "id": "COD_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Raw Cod I",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "COD_SINKER",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Raw Cod V",
+        "type": "collection",
+        "name": "Raw Cod",
+        "id": "RAW_FISH"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "COFFEE_TABLE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Coffee_Table"
@@ -8764,8 +8866,8 @@
     "id": "COMMON_HOOK",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Lily Pad V",
+        "level": 3,
+        "rawString": "Lily Pad III",
         "type": "collection",
         "name": "Lily Pad",
         "id": "WATER_LILY"
@@ -8900,8 +9002,8 @@
     "id": "CONDENSED_WATER_LILY",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Lily Pad X",
+        "level": 9,
+        "rawString": "Lily Pad IX",
         "type": "collection",
         "name": "Lily Pad",
         "id": "WATER_LILY"
@@ -8987,6 +9089,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact"
     }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Copper Ingot I",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -9660,6 +9775,19 @@
   },
   {
     "type": "item",
+    "id": "CROSSGUARD_POLISH",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Diamond VI",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "CROWN_OF_AVARICE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Crown_of_Avarice"
@@ -10103,15 +10231,6 @@
   {
     "type": "item",
     "id": "DARK_BAIT",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Ink Sac II",
-        "type": "collection",
-        "name": "Ink Sac",
-        "id": "INK_SACK"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Dark_Bait"
     }
@@ -10644,8 +10763,8 @@
     "id": "DESERT_BIOME_STICK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Sand IV",
+        "level": 5,
+        "rawString": "Sand V",
         "type": "collection",
         "name": "Sand",
         "id": "SAND"
@@ -10822,6 +10941,19 @@
     "type": "item",
     "id": "DIAMOND_CHESTPLATE",
     "vanilla": true
+  },
+  {
+    "type": "item",
+    "id": "DIAMOND_FLESH",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Diamond VIII",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
   },
   {
     "type": "item",
@@ -11144,8 +11276,8 @@
     "id": "DIAMOND_SPREADING",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Diamond VI",
+        "level": 3,
+        "rawString": "Diamond III",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -11280,6 +11412,15 @@
   {
     "type": "item",
     "id": "DIRT_BOTTLE",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Sand IX",
+        "type": "collection",
+        "name": "Sand",
+        "id": "SAND"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Dirt_Bottle"
     }
@@ -13130,8 +13271,8 @@
     "id": "EMERALD_RING",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Emerald V",
+        "level": 7,
+        "rawString": "Emerald VII",
         "type": "collection",
         "name": "Emerald",
         "id": "EMERALD"
@@ -13140,6 +13281,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Ring"
     }
+  },
+  {
+    "type": "item",
+    "id": "EMERALD_TALISMAN",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Emerald V",
+        "type": "collection",
+        "name": "Emerald",
+        "id": "EMERALD"
+      }
+    ]
   },
   {
     "type": "item",
@@ -13637,8 +13791,8 @@
     "id": "ENCHANTED_COBBLESTONE",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Cobblestone IV",
+        "level": 3,
+        "rawString": "Cobblestone III",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -13728,6 +13882,19 @@
   },
   {
     "type": "item",
+    "id": "ENCHANTED_COOKED_TROPICAL_FISH",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Tropical Fish VII",
+        "type": "collection",
+        "name": "Tropical Fish",
+        "id": "RAW_FISH:2"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ENCHANTED_COOKIE",
     "requirements": [
       {
@@ -13741,6 +13908,32 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cookie"
     }
+  },
+  {
+    "type": "item",
+    "id": "ENCHANTED_COPPER_BLOCK",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Copper Ingot VII",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "ENCHANTED_COPPER_INGOT",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Copper Ingot III",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -13770,8 +13963,8 @@
     "id": "ENCHANTED_DIAMOND",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Diamond IV",
+        "level": 3,
+        "rawString": "Diamond III",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -13786,8 +13979,8 @@
     "id": "ENCHANTED_DIAMOND_BLOCK",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Diamond VIII",
+        "level": 7,
+        "rawString": "Diamond VII",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -13818,8 +14011,8 @@
     "id": "ENCHANTED_EMERALD",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Emerald IV",
+        "level": 3,
+        "rawString": "Emerald III",
         "type": "collection",
         "name": "Emerald",
         "id": "EMERALD"
@@ -14007,6 +14200,19 @@
   },
   {
     "type": "item",
+    "id": "ENCHANTED_GLASS",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Sand VII",
+        "type": "collection",
+        "name": "Sand",
+        "id": "SAND"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ENCHANTED_GLISTERING_MELON",
     "requirements": [
       {
@@ -14058,8 +14264,8 @@
     "id": "ENCHANTED_GOLD",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Gold Ingot V",
+        "level": 3,
+        "rawString": "Gold Ingot III",
         "type": "collection",
         "name": "Gold Ingot",
         "id": "GOLD_INGOT"
@@ -14225,11 +14431,11 @@
     "id": "ENCHANTED_HOPPER",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Iron Ingot IX",
+        "level": 8,
+        "rawString": "Gold Ingot VIII",
         "type": "collection",
-        "name": "Iron Ingot",
-        "id": "IRON_INGOT"
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
       }
     ],
     "wiki": {
@@ -14286,6 +14492,19 @@
   },
   {
     "type": "item",
+    "id": "ENCHANTED_INK_PUDDLE",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Ink Sac VII",
+        "type": "collection",
+        "name": "Ink Sac",
+        "id": "INK_SACK"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ENCHANTED_INK_SACK",
     "requirements": [
       {
@@ -14305,8 +14524,8 @@
     "id": "ENCHANTED_IRON",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Iron Ingot IV",
+        "level": 3,
+        "rawString": "Iron Ingot III",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -14369,8 +14588,8 @@
     "id": "ENCHANTED_LAPIS_LAZULI",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Lapis Lazuli IV",
+        "level": 2,
+        "rawString": "Lapis Lazuli II",
         "type": "collection",
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
@@ -14401,8 +14620,8 @@
     "id": "ENCHANTED_LAVA_BUCKET",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Coal VIII",
+        "level": 7,
+        "rawString": "Coal VII",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -14765,8 +14984,8 @@
     "id": "ENCHANTED_PUFFERFISH",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Pufferfish IV",
+        "level": 3,
+        "rawString": "Pufferfish III",
         "type": "collection",
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
@@ -14900,8 +15119,8 @@
     "id": "ENCHANTED_RAW_FISH",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Raw Cod VI",
+        "level": 4,
+        "rawString": "Raw Cod IV",
         "type": "collection",
         "name": "Raw Cod",
         "id": "RAW_FISH"
@@ -14948,8 +15167,8 @@
     "id": "ENCHANTED_REDSTONE_BLOCK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Redstone Dust VII",
+        "level": 5,
+        "rawString": "Redstone Dust V",
         "type": "collection",
         "name": "Redstone Dust",
         "id": "REDSTONE"
@@ -15060,8 +15279,8 @@
     "id": "ENCHANTED_SAND",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Sand V",
+        "level": 3,
+        "rawString": "Sand III",
         "type": "collection",
         "name": "Sand",
         "id": "SAND"
@@ -15321,8 +15540,8 @@
     "id": "ENCHANTED_TIME_CLOCK",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Gold Ingot X",
+        "level": 9,
+        "rawString": "Gold Ingot IX",
         "type": "collection",
         "name": "Gold Ingot",
         "id": "GOLD_INGOT"
@@ -15965,6 +16184,19 @@
   },
   {
     "type": "item",
+    "id": "ENDLESS_BUSHEL",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Gold Ingot VII",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ENDSTONE_CHEST",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/End_Stone_Chest+"
@@ -16176,6 +16408,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ephemeral_Gratitude"
     }
+  },
+  {
+    "type": "item",
+    "id": "EPIC_HOOK",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Lily Pad IX",
+        "type": "collection",
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
+      }
+    ]
   },
   {
     "type": "item",
@@ -16546,8 +16791,8 @@
     "id": "EXPERIENCE_ARTIFACT",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Lapis Lazuli IX",
+        "level": 7,
+        "rawString": "Lapis Lazuli VII",
         "type": "collection",
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
@@ -16556,6 +16801,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_Artifact"
     }
+  },
+  {
+    "type": "item",
+    "id": "EXPERIENCE_RING",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Lapis Lazuli V",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ]
   },
   {
     "type": "item",
@@ -16657,6 +16915,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Exportable_Carrots"
     }
+  },
+  {
+    "type": "item",
+    "id": "EXPOSED_POCKET_LIGHTNING_ROD",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Copper Ingot VII",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -17237,6 +17508,15 @@
   {
     "type": "item",
     "id": "FANCY_SWORD",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Gold Ingot III",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fancy_Sword"
     }
@@ -22776,8 +23056,8 @@
     "id": "GOLEM_ARMOR_BOOTS",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Iron Ingot VI",
+        "level": 4,
+        "rawString": "Iron Ingot IV",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -22792,8 +23072,8 @@
     "id": "GOLEM_ARMOR_CHESTPLATE",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Iron Ingot VI",
+        "level": 4,
+        "rawString": "Iron Ingot IV",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -22808,8 +23088,8 @@
     "id": "GOLEM_ARMOR_HELMET",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Iron Ingot VI",
+        "level": 4,
+        "rawString": "Iron Ingot IV",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -22824,8 +23104,8 @@
     "id": "GOLEM_ARMOR_LEGGINGS",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Iron Ingot VI",
+        "level": 4,
+        "rawString": "Iron Ingot IV",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -22838,15 +23118,6 @@
   {
     "type": "item",
     "id": "GOLEM_HAT",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Iron Ingot II",
-        "type": "collection",
-        "name": "Iron Ingot",
-        "id": "IRON_INGOT"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Hat"
     }
@@ -22900,8 +23171,8 @@
     "id": "GRAND_EXP_BOTTLE",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Lapis Lazuli V",
+        "level": 4,
+        "rawString": "Lapis Lazuli IV",
         "type": "collection",
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
@@ -23663,8 +23934,8 @@
     "id": "HARDENED_DIAMOND_BOOTS",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Diamond VII",
+        "level": 5,
+        "rawString": "Diamond V",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -23679,8 +23950,8 @@
     "id": "HARDENED_DIAMOND_CHESTPLATE",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Diamond VII",
+        "level": 5,
+        "rawString": "Diamond V",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -23695,8 +23966,8 @@
     "id": "HARDENED_DIAMOND_HELMET",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Diamond VII",
+        "level": 5,
+        "rawString": "Diamond V",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -23711,8 +23982,8 @@
     "id": "HARDENED_DIAMOND_LEGGINGS",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Diamond VII",
+        "level": 5,
+        "rawString": "Diamond V",
         "type": "collection",
         "name": "Diamond",
         "id": "DIAMOND"
@@ -23739,8 +24010,8 @@
     "id": "HARD_GLASS",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Sand VII",
+        "level": 4,
+        "rawString": "Sand IV",
         "type": "collection",
         "name": "Sand",
         "id": "SAND"
@@ -23980,8 +24251,8 @@
     "id": "HASTE_ARTIFACT",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Cobblestone IX",
+        "level": 8,
+        "rawString": "Cobblestone VIII",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -24012,8 +24283,8 @@
     "id": "HASTE_RING",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Cobblestone VII",
+        "level": 6,
+        "rawString": "Cobblestone VI",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -24022,6 +24293,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Haste_Ring"
     }
+  },
+  {
+    "type": "item",
+    "id": "HASTE_TALISMAN",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Cobblestone IV",
+        "type": "collection",
+        "name": "Cobblestone",
+        "id": "COBBLESTONE"
+      }
+    ]
   },
   {
     "type": "item",
@@ -24075,11 +24359,10 @@
     "id": "HEALING_RING",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Lily Pad VIII",
-        "type": "collection",
-        "name": "Lily Pad",
-        "id": "WATER_LILY"
+        "level": 6,
+        "rawString": "Zombie Slayer 6",
+        "type": "slayer",
+        "name": "Zombie"
       }
     ],
     "wiki": {
@@ -24092,10 +24375,9 @@
     "requirements": [
       {
         "level": 3,
-        "rawString": "Lily Pad III",
-        "type": "collection",
-        "name": "Lily Pad",
-        "id": "WATER_LILY"
+        "rawString": "Zombie Slayer 3",
+        "type": "slayer",
+        "name": "Zombie"
       }
     ],
     "wiki": {
@@ -25586,8 +25868,8 @@
     "id": "HYPER_FURNACE",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Cobblestone VIII",
+        "level": 7,
+        "rawString": "Cobblestone VII",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -27989,6 +28271,15 @@
   {
     "type": "item",
     "id": "LAPIS_ARMOR_BOOTS",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lapis Lazuli III",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Boots"
     }
@@ -27996,6 +28287,15 @@
   {
     "type": "item",
     "id": "LAPIS_ARMOR_CHESTPLATE",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lapis Lazuli III",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Chestplate"
     }
@@ -28003,6 +28303,15 @@
   {
     "type": "item",
     "id": "LAPIS_ARMOR_HELMET",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lapis Lazuli III",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Helmet"
     }
@@ -28010,6 +28319,15 @@
   {
     "type": "item",
     "id": "LAPIS_ARMOR_LEGGINGS",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Lapis Lazuli III",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Leggings"
     }
@@ -28226,11 +28544,11 @@
     "id": "LAPIS_PICKAXE",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Lapis Lazuli III",
+        "level": 2,
+        "rawString": "Gold Ingot II",
         "type": "collection",
-        "name": "Lapis Lazuli",
-        "id": "INK_SACK:4"
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
       }
     ],
     "wiki": {
@@ -28274,11 +28592,10 @@
     "id": "LARGE_BAIT_SACK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Raw Cod VII",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
+        "level": 6,
+        "rawString": "Raw Fish VI",
+        "type": "unknown",
+        "name": "Raw Fish"
       }
     ],
     "wiki": {
@@ -28391,11 +28708,11 @@
     "id": "LARGE_ENCHANTED_FISHING_SACK",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Pufferfish X",
+        "level": 9,
+        "rawString": "Lily Pad IX",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
       }
     ],
     "wiki": {
@@ -28462,11 +28779,11 @@
     "id": "LARGE_FISHING_SACK",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Pufferfish IX",
+        "level": 8,
+        "rawString": "Lily Pad VIII",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
       }
     ],
     "wiki": {
@@ -28572,8 +28889,8 @@
     "id": "LARGE_MINING_SACK",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Coal IX",
+        "level": 8,
+        "rawString": "Coal VIII",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -28819,6 +29136,19 @@
   },
   {
     "type": "item",
+    "id": "LAZULIAN_BRAIN",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Lapis Lazuli VI",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "LEAFLET_BOOTS",
     "requirements": [
       {
@@ -29039,8 +29369,8 @@
     "id": "LEGEND_ROD",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Lily Pad IX",
+        "level": 8,
+        "rawString": "Lily Pad VIII",
         "type": "collection",
         "name": "Lily Pad",
         "id": "WATER_LILY"
@@ -29131,15 +29461,6 @@
   {
     "type": "item",
     "id": "LIGHT_BAIT",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Prismarine Crystals II",
-        "type": "collection",
-        "name": "Prismarine Crystals",
-        "id": "PRISMARINE_CRYSTALS"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Light_Bait"
     }
@@ -29147,6 +29468,15 @@
   {
     "type": "item",
     "id": "LILY_PAD_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Lily Pad I",
+        "type": "collection",
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lily_Pad_Minion"
     }
@@ -29244,6 +29574,19 @@
   },
   {
     "type": "item",
+    "id": "LIQUID_TUNING",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Redstone Dust IX",
+        "type": "collection",
+        "name": "Redstone Dust",
+        "id": "REDSTONE"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "LITTLEFOOT_FLUFF",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Littlefoot_Fluff"
@@ -29277,6 +29620,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Livid_Fragment"
     }
+  },
+  {
+    "type": "item",
+    "id": "LIVING_ALLOY",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Gold Ingot VI",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -30256,11 +30612,11 @@
     "id": "MAGNETIC_TALISMAN",
     "requirements": [
       {
-        "level": 3,
-        "rawString": "Emerald III",
+        "level": 8,
+        "rawString": "Redstone Dust VIII",
         "type": "collection",
-        "name": "Emerald",
-        "id": "EMERALD"
+        "name": "Redstone Dust",
+        "id": "REDSTONE"
       }
     ],
     "wiki": {
@@ -30286,8 +30642,8 @@
     "id": "MANA_FLUX_POWER_ORB",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Wolf Slayer 6",
+        "level": 4,
+        "rawString": "Wolf Slayer 4",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -30794,11 +31150,11 @@
     "id": "MEDIUM_FISHING_SACK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Pufferfish VII",
+        "level": 6,
+        "rawString": "Lily Pad VI",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
       }
     ],
     "wiki": {
@@ -30904,8 +31260,8 @@
     "id": "MEDIUM_MINING_SACK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Coal VII",
+        "level": 6,
+        "rawString": "Coal VI",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -31634,6 +31990,15 @@
   {
     "type": "item",
     "id": "MINE_TALISMAN",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Coal III",
+        "type": "collection",
+        "name": "Coal",
+        "id": "COAL"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mine_Affinity_Talisman"
     }
@@ -31664,15 +32029,6 @@
   {
     "type": "item",
     "id": "MINING_1_TRAVEL_SCROLL",
-    "requirements": [
-      {
-        "level": 6,
-        "rawString": "Coal VI",
-        "type": "collection",
-        "name": "Coal",
-        "id": "COAL"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Gold_Mine"
     }
@@ -31793,8 +32149,8 @@
     "id": "MINNOW_BAIT",
     "requirements": [
       {
-        "level": 1,
-        "rawString": "Raw Cod I",
+        "level": 2,
+        "rawString": "Raw Cod II",
         "type": "collection",
         "name": "Raw Cod",
         "id": "RAW_FISH"
@@ -34253,6 +34609,19 @@
   },
   {
     "type": "item",
+    "id": "ORE_LASER",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Emerald III",
+        "type": "collection",
+        "name": "Emerald",
+        "id": "EMERALD"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "ORGAN_DONOR_ARTIFACT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Organ_Donor_Artifact"
@@ -34312,8 +34681,8 @@
     "id": "OVERFLUX_POWER_ORB",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Wolf Slayer 7",
+        "level": 6,
+        "rawString": "Wolf Slayer 6",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -34349,6 +34718,32 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Oxford_Shoes"
     }
+  },
+  {
+    "type": "item",
+    "id": "OXIDIZED_POCKET_LIGHTNING_ROD",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Copper Ingot IX",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "OXIDIZING_SUBSTANCE",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Copper Ingot V",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -35674,8 +36069,8 @@
     "id": "PERSONAL_COMPACTOR_MINING_4000",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Redstone Dust IV",
+        "level": 2,
+        "rawString": "Redstone Dust II",
         "type": "collection",
         "name": "Redstone Dust",
         "id": "REDSTONE"
@@ -35690,8 +36085,8 @@
     "id": "PERSONAL_DELETOR_4000",
     "requirements": [
       {
-        "level": 9,
-        "rawString": "Iron Ingot IX",
+        "level": 3,
+        "rawString": "Iron Ingot III",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -35706,8 +36101,8 @@
     "id": "PERSONAL_DELETOR_5000",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Iron Ingot X",
+        "level": 5,
+        "rawString": "Iron Ingot V",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -35722,8 +36117,8 @@
     "id": "PERSONAL_DELETOR_6000",
     "requirements": [
       {
-        "level": 11,
-        "rawString": "Iron Ingot XI",
+        "level": 8,
+        "rawString": "Iron Ingot VIII",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -35738,8 +36133,8 @@
     "id": "PERSONAL_DELETOR_7000",
     "requirements": [
       {
-        "level": 12,
-        "rawString": "Iron Ingot XII",
+        "level": 9,
+        "rawString": "Iron Ingot IX",
         "type": "collection",
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
@@ -36039,6 +36434,15 @@
   {
     "type": "item",
     "id": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Diamond IV",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hardened_Scales"
     }
@@ -36134,8 +36538,8 @@
     "id": "PET_ITEM_TEXTBOOK",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Lapis Lazuli X",
+        "level": 9,
+        "rawString": "Lapis Lazuli IX",
         "type": "collection",
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
@@ -39106,8 +39510,8 @@
     "id": "PLASMAFLUX_POWER_ORB",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Wolf Slayer 8",
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -39180,6 +39584,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Pocket_Iceberg"
     }
+  },
+  {
+    "type": "item",
+    "id": "POCKET_LIGHTNING_ROD",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Copper Ingot VI",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
   },
   {
     "type": "item",
@@ -39321,11 +39738,11 @@
     "id": "POND_ISLAND",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Raw Cod IV",
+        "level": 3,
+        "rawString": "Pufferfish III",
         "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
       }
     ],
     "wiki": {
@@ -40233,6 +40650,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Puffercloud"
     }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Pufferfish I",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ]
   },
   {
     "type": "item",
@@ -41232,6 +41662,19 @@
   },
   {
     "type": "item",
+    "id": "RARE_HOOK",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Lily Pad VII",
+        "type": "collection",
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "RARE_KUUDRA_CHUNK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Meaty_Kuudra_Chunk"
@@ -41712,6 +42155,19 @@
     "type": "item",
     "id": "REDSTONE_ORE",
     "vanilla": true
+  },
+  {
+    "type": "item",
+    "id": "REDSTONE_REPULSOR",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Redstone Dust VI",
+        "type": "collection",
+        "name": "Redstone Dust",
+        "id": "REDSTONE"
+      }
+    ]
   },
   {
     "type": "item",
@@ -43088,6 +43544,15 @@
   {
     "type": "item",
     "id": "ROOKIE_PICKAXE",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Copper Ingot II",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
     }
@@ -43547,6 +44012,18 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Chestplate"
     }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Salmon I",
+        "type": "unknown",
+        "name": "Salmon"
+      }
+    ]
   },
   {
     "type": "item",
@@ -44065,6 +44542,15 @@
   {
     "type": "item",
     "id": "SCAVENGER_TALISMAN",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Gold Ingot V",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Talisman"
     }
@@ -45789,6 +46275,19 @@
   },
   {
     "type": "item",
+    "id": "SLIMERALD",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Emerald IV",
+        "type": "collection",
+        "name": "Emerald",
+        "id": "EMERALD"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "SLIME_BALL",
     "vanilla": true
   },
@@ -46058,11 +46557,11 @@
     "id": "SMALL_FISHING_SACK",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Pufferfish V",
+        "level": 2,
+        "rawString": "Lily Pad II",
         "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
       }
     ],
     "wiki": {
@@ -46168,8 +46667,8 @@
     "id": "SMALL_MINING_SACK",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Coal V",
+        "level": 4,
+        "rawString": "Coal IV",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -46280,6 +46779,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Holiday_Tree"
     }
+  },
+  {
+    "type": "item",
+    "id": "SMELTING_TALISMAN",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Coal I",
+        "type": "collection",
+        "name": "Coal",
+        "id": "COAL"
+      }
+    ]
   },
   {
     "type": "item",
@@ -47122,8 +47634,60 @@
   },
   {
     "type": "item",
+    "id": "SPECKLED_BELT",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Diamond II",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "SPECKLED_CLOAK",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Diamond II",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "SPECKLED_GAUNTLET",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Diamond II",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "SPECKLED_MELON",
     "vanilla": true
+  },
+  {
+    "type": "item",
+    "id": "SPECKLED_NECKLACE",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Diamond II",
+        "type": "collection",
+        "name": "Diamond",
+        "id": "DIAMOND"
+      }
+    ]
   },
   {
     "type": "item",
@@ -47546,6 +48110,15 @@
   {
     "type": "item",
     "id": "SPIKED_ATROCITY",
+    "requirements": [
+      {
+        "level": 9,
+        "rawString": "Pufferfish IX",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Atrocity"
     }
@@ -47555,8 +48128,8 @@
     "id": "SPIKED_BAIT",
     "requirements": [
       {
-        "level": 1,
-        "rawString": "Pufferfish I",
+        "level": 2,
+        "rawString": "Pufferfish II",
         "type": "collection",
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
@@ -47565,6 +48138,32 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Bait"
     }
+  },
+  {
+    "type": "item",
+    "id": "SPIKED_RING",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Pufferfish VI",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "SPIKED_TALISMAN",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Pufferfish IV",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ]
   },
   {
     "type": "item",
@@ -47691,6 +48290,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Chestplate"
     }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Sponge I",
+        "type": "collection",
+        "name": "Sponge",
+        "id": "SPONGE"
+      }
+    ]
   },
   {
     "type": "item",
@@ -48060,11 +48672,24 @@
   },
   {
     "type": "item",
-    "id": "SQUID_HAT",
+    "id": "SQUID_GENERATOR_1",
     "requirements": [
       {
         "level": 1,
         "rawString": "Ink Sac I",
+        "type": "collection",
+        "name": "Ink Sac",
+        "id": "INK_SACK"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "SQUID_HAT",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Ink Sac II",
         "type": "collection",
         "name": "Ink Sac",
         "id": "INK_SACK"
@@ -49701,8 +50326,8 @@
     "id": "SUPER_COMPACTOR_3000",
     "requirements": [
       {
-        "level": 10,
-        "rawString": "Cobblestone X",
+        "level": 9,
+        "rawString": "Cobblestone IX",
         "type": "collection",
         "name": "Cobblestone",
         "id": "COBBLESTONE"
@@ -51560,6 +52185,19 @@
   },
   {
     "type": "item",
+    "id": "TRADE_TOKEN",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Emerald VI",
+        "type": "collection",
+        "name": "Emerald",
+        "id": "EMERALD"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "TRADING_POST_BARN_SKIN",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Trading_Post_Barn_Skin"
@@ -51774,6 +52412,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blue_Gold_Tropical_Bird_Minion_Skin"
     }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Tropical Fish I",
+        "type": "collection",
+        "name": "Tropical Fish",
+        "id": "RAW_FISH:2"
+      }
+    ]
   },
   {
     "type": "item",
@@ -52072,6 +52723,19 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Unalloyed_Speed"
     }
+  },
+  {
+    "type": "item",
+    "id": "UNCOMMON_HOOK",
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Lily Pad V",
+        "type": "collection",
+        "name": "Lily Pad",
+        "id": "WATER_LILY"
+      }
+    ]
   },
   {
     "type": "item",
@@ -53465,6 +54129,19 @@
   },
   {
     "type": "item",
+    "id": "WEATHERED_POCKET_LIGHTNING_ROD",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Copper Ingot VIII",
+        "type": "collection",
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "item",
     "id": "WEATHER_NODE",
     "requirements": [
       {
@@ -53484,11 +54161,11 @@
     "id": "WEATHER_STICK",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Redstone Dust IV",
+        "level": 3,
+        "rawString": "Copper Ingot III",
         "type": "collection",
-        "name": "Redstone Dust",
-        "id": "REDSTONE"
+        "name": "Copper Ingot",
+        "id": "COPPER_INGOT"
       }
     ],
     "wiki": {
@@ -56616,6 +57293,14 @@
   {
     "type": "pet",
     "id": "HOUND",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "HOUND",
     "tier": "EPIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
@@ -58074,8 +58759,8 @@
     "tier": "COMMON",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Coal IV",
+        "level": 5,
+        "rawString": "Coal V",
         "type": "collection",
         "name": "Coal",
         "id": "COAL"
@@ -58728,6 +59413,13 @@
   },
   {
     "type": "mob",
+    "id": "BAHA_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Captain_Baha"
+    }
+  },
+  {
+    "type": "mob",
     "id": "BAKER_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Baker"
@@ -59017,13 +59709,6 @@
   },
   {
     "type": "mob",
-    "id": "BOBBY_JOE_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bobby_Joe"
-    }
-  },
-  {
-    "type": "mob",
     "id": "BOGGED_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bogged"
@@ -59190,13 +59875,6 @@
     "id": "CALVIN_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Calvin"
-    }
-  },
-  {
-    "type": "mob",
-    "id": "CAPTAIN_BAHA_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Captain_Baha"
     }
   },
   {
@@ -59650,13 +60328,6 @@
     "abiphone_callnames": [
       "dean"
     ]
-  },
-  {
-    "type": "mob",
-    "id": "DEEP_SEA_PROTECTOR_SC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Deep_Sea_Protector"
-    }
   },
   {
     "type": "mob",
@@ -60169,13 +60840,6 @@
   },
   {
     "type": "mob",
-    "id": "FARMER_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farmer"
-    }
-  },
-  {
-    "type": "mob",
     "id": "FARMER_RIGBY_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Farmer_Rigby"
@@ -60312,13 +60976,6 @@
   },
   {
     "type": "mob",
-    "id": "FISHERMAN_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fisherman"
-    }
-  },
-  {
-    "type": "mob",
     "id": "FISHERWOMAN_ENID_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fisherwoman_Enid"
@@ -60385,6 +61042,13 @@
     "id": "FLY_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fly"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "FOLLOWER_SOUL_MINIBOSS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Follower_Soul"
     }
   },
   {
@@ -60593,13 +61257,6 @@
       "gemstone",
       "geo"
     ]
-  },
-  {
-    "type": "mob",
-    "id": "GERALD_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Gerald"
-    }
   },
   {
     "type": "mob",
@@ -60925,13 +61582,6 @@
   },
   {
     "type": "mob",
-    "id": "GUARDIAN_DEFENDER_SC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Guardian_Defender"
-    }
-  },
-  {
-    "type": "mob",
     "id": "GUARD_GORNUM_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Guard_Gornum"
@@ -61169,6 +61819,13 @@
     "id": "HOWLING_SPIRIT_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Howling_Spirit"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "HUB_GUARDIAN_SC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hub_Guardian"
     }
   },
   {
@@ -61489,13 +62146,6 @@
     "id": "JIMMY_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Jimmy"
-    }
-  },
-  {
-    "type": "mob",
-    "id": "JIM_BOB_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Jim_Bob"
     }
   },
   {
@@ -62312,13 +62962,6 @@
   },
   {
     "type": "mob",
-    "id": "MINIKLOON_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Minikloon"
-    }
-  },
-  {
-    "type": "mob",
     "id": "MINOS_CHAMPION_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Minos_Champion"
@@ -62384,6 +63027,13 @@
     "id": "MOCHIBEAR_PANDA_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mochibear"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "MOLBERT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Molbert"
     }
   },
   {
@@ -62703,6 +63353,13 @@
   },
   {
     "type": "mob",
+    "id": "OUTPOST_PROTECTOR_SC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Outpost_Protector"
+    }
+  },
+  {
+    "type": "mob",
     "id": "OZANNE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ozanne"
@@ -62887,6 +63544,13 @@
   },
   {
     "type": "mob",
+    "id": "POOCHTERGEIST_MONSTER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Poochtergeist"
+    }
+  },
+  {
+    "type": "mob",
     "id": "PORC_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Porc"
@@ -62925,6 +63589,13 @@
     "id": "PRIE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Prie"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PRIMAL_SOUL_MINIBOSS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primal_Soul"
     }
   },
   {
@@ -63208,6 +63879,13 @@
     "id": "RESEARCHER_TINA_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Researcher_Tina"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "RESTLESS_SPIRIT_MONSTER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Restless_Spirit"
     }
   },
   {
@@ -64247,6 +64925,13 @@
   },
   {
     "type": "mob",
+    "id": "SVEN_PACKMASTER_5_BOSS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Packmaster"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SWOOP_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Swoop"
@@ -64959,6 +65644,13 @@
     "id": "WIKI_TIKI_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wiki_Tiki"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "WILD_SPIRIT_MONSTER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wild_Spirit"
     }
   },
   {
@@ -70056,14 +70748,6 @@
   },
   {
     "type": "enchantment",
-    "id": "SMELTING_TOUCH",
-    "level": 1,
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Smelting_Touch"
-    }
-  },
-  {
-    "type": "enchantment",
     "id": "SMITE",
     "level": 1,
     "wiki": {
@@ -70242,6 +70926,15 @@
     "type": "enchantment",
     "id": "SPIKED_HOOK",
     "level": 6,
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Pufferfish V",
+        "type": "collection",
+        "name": "Pufferfish",
+        "id": "RAW_FISH:3"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Hook"
     }

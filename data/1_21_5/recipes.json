@@ -966,41 +966,11 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 2500
-      }
-    ],
-    "result": {
-      "id": "MINE_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
         "count": 10000
       }
     ],
     "result": {
       "id": "INTIMIDATION_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10000
-      }
-    ],
-    "result": {
-      "id": "SCAVENGER_TALISMAN",
       "count": 1
     }
   },
@@ -2514,6 +2484,98 @@
     }
   },
   {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 5000
+      }
+    ],
+    "result": {
+      "type": "pet",
+      "pet": "DOLPHIN",
+      "tier": "COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 10000
+      }
+    ],
+    "result": {
+      "id": "SMALL_DOLPHIN_CHARM",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 25000
+      }
+    ],
+    "result": {
+      "id": "MEDIUM_DOLPHIN_CHARM",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 50000
+      }
+    ],
+    "result": {
+      "id": "LARGE_DOLPHIN_CHARM",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 100000
+      }
+    ],
+    "result": {
+      "id": "GIANT_DOLPHIN_CHARM",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ANGLER_MARVIN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 250000
+      }
+    ],
+    "result": {
+      "id": "MASSIVE_DOLPHIN_CHARM",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -3016,6 +3078,34 @@
     ],
     "result": {
       "id": "ANNIHILATION_CLOAK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 8
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "ANOMALY_DETECTOR",
       "count": 1
     }
   },
@@ -4430,6 +4520,30 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0
+    ],
+    "result": {
+      "id": "AUTOSTEP_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "COBBLESTONE",
         "count": 8
       },
@@ -4633,8 +4747,64 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_INK_SACK",
-        "count": 32
+        "id": "ENCHANTED_COOKED_FISH",
+        "count": 1
+      },
+      {
+        "id": "BAIT_RING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "BAIT_ARTIFACT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 16
+      },
+      {
+        "id": "BAIT_TALISMAN",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "BAIT_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 8
       }
     ],
     "pattern": [
@@ -4649,7 +4819,7 @@
       0
     ],
     "result": {
-      "id": "BAIT_RING",
+      "id": "BAIT_TALISMAN",
       "count": 1
     }
   },
@@ -4685,11 +4855,11 @@
     "items": [
       {
         "id": "YOGGIE",
-        "count": 100
+        "count": 256
       }
     ],
-    "time": 864000,
-    "coins": 2000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -5426,6 +5596,25 @@
     ],
     "result": {
       "id": "GENERATOR_UPGRADE_STONE_TARANTULA_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "BARTENDER_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 2000000
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      }
+    ],
+    "result": {
+      "id": "GENERATOR_UPGRADE_STONE_SVEN_12",
       "count": 1
     }
   },
@@ -8336,6 +8525,38 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "GOLD_INGOT",
+        "count": 9
+      },
+      {
+        "id": "RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "PRISMARINE_CRYSTALS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BLESSED_BAIT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "GOLD_BLOCK",
         "count": 1
       },
@@ -8569,6 +8790,42 @@
     ],
     "result": {
       "id": "BLOOD_GOD_SIGIL",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LEATHER",
+        "count": 32
+      },
+      {
+        "id": "EVER_REGENERATING_HEART",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 32
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      2,
+      -1,
+      2,
+      0,
+      3,
+      0
+    ],
+    "result": {
+      "id": "BLOOD_INJECTOR",
       "count": 1
     }
   },
@@ -9042,24 +9299,28 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "GOLDEN_TOOTH",
-        "count": 1
+        "id": "WOLF_TOOTH",
+        "count": 32
       },
       {
         "id": "ENCHANTED_MUTTON",
-        "count": 32
+        "count": 16
+      },
+      {
+        "id": "GROWTH_BOOTS",
+        "count": 1
       }
     ],
     "pattern": [
-      -1,
-      -1,
-      -1,
-      0,
-      -1,
       0,
       1,
-      -1,
-      1
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
     ],
     "result": {
       "id": "BOOTS_OF_THE_PACK",
@@ -9144,6 +9405,342 @@
     "result": {
       "id": "BOWL",
       "count": 4
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_BASIC",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_CARROT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_CARROT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "WALKER_SCUTE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "ENDSTONE_ROSE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_EPIC",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_FISH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_ICE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_ICE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "GLISTENING_SCALE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_LEGENDARY",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "HYDRA_HEART",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_MYTHIC",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "LEECH_SUCKER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_RARE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_PUMPKIN",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_SPOOKY",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "SOGGY_SKULL",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_UNCOMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GLISTENING_SCALE",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "HYDRA_HEART",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "BOX_OF_FISHING_BAIT_WHALE",
+      "count": 1
     }
   },
   {
@@ -9721,7 +10318,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_IRON",
+        "id": "ENCHANTED_GOLD",
         "count": 1
       },
       {
@@ -12573,7 +13170,7 @@
     "keys": [
       {
         "id": "ENCHANTED_WATER_LILY",
-        "count": 1
+        "count": 8
       },
       {
         "id": "CHALLENGE_ROD",
@@ -12624,24 +13221,28 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_MUTTON",
+        "id": "WOLF_TOOTH",
         "count": 32
       },
       {
-        "id": "GOLDEN_TOOTH",
+        "id": "ENCHANTED_MUTTON",
+        "count": 16
+      },
+      {
+        "id": "GROWTH_CHESTPLATE",
         "count": 1
       }
     ],
     "pattern": [
       0,
-      -1,
-      0,
-      0,
       1,
       0,
       1,
+      2,
       1,
-      1
+      0,
+      1,
+      0
     ],
     "result": {
       "id": "CHESTPLATE_OF_THE_PACK",
@@ -14788,12 +15389,368 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "EMERALD",
-        "count": 5
+        "id": "RAW_FISH",
+        "count": 8
       },
       {
-        "id": "GOLD_INGOT",
-        "count": 5
+        "id": "FISHING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 64
+      },
+      {
+        "id": "COD_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COOKED_FISH",
+        "count": 1
+      },
+      {
+        "id": "COD_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COD_GENERATOR_11",
+        "count": 1
+      },
+      {
+        "id": "GENERATOR_UPGRADE_STONE_FISHING_12",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "COD_GENERATOR_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH",
+        "count": 16
+      },
+      {
+        "id": "COD_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH",
+        "count": 32
+      },
+      {
+        "id": "COD_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH",
+        "count": 64
+      },
+      {
+        "id": "COD_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "COD_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 3
+      },
+      {
+        "id": "COD_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 8
+      },
+      {
+        "id": "COD_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 16
+      },
+      {
+        "id": "COD_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 32
+      },
+      {
+        "id": "COD_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COD_GENERATOR_9",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "COD_SINKER",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "EMERALD",
+        "count": 32
       }
     ],
     "pattern": [
@@ -14801,7 +15758,7 @@
       0,
       -1,
       0,
-      1,
+      -1,
       0,
       -1,
       0,
@@ -14844,11 +15801,11 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_WATER_LILY",
-        "count": 1
+        "id": "WATER_LILY",
+        "count": 64
       },
       {
-        "id": "ENCHANTED_RAW_FISH",
+        "id": "RUSTY_COIN",
         "count": 1
       }
     ],
@@ -15160,6 +16117,638 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_AXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_BLOCK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 10
+      },
+      {
+        "id": "WOOD_PICKAXE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 64
+      },
+      {
+        "id": "COPPER_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "COPPER_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 20
+      },
+      {
+        "id": "COPPER_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 40
+      },
+      {
+        "id": "COPPER_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 64
+      },
+      {
+        "id": "COPPER_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "COPPER_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 3
+      },
+      {
+        "id": "COPPER_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 8
+      },
+      {
+        "id": "COPPER_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 16
+      },
+      {
+        "id": "COPPER_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 32
+      },
+      {
+        "id": "COPPER_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_9",
+      "count": 1
+    }
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "SMALL_COPPER_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 300,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "MEDIUM_COPPER_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 600,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "LARGE_COPPER_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 900,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "LEGENDARY",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GIANT_COPPER_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 1800,
+    "coins": 0
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_HOE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_BLOCK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_INGOT",
+      "count": 9
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      0
+    ],
+    "result": {
+      "id": "COPPER_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_SPADE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "COPPER_SWORD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "CORNUCOPIA",
         "count": 8
       },
@@ -15209,7 +16798,7 @@
     ],
     "result": {
       "id": "CORRUPTED_BAIT",
-      "count": 1
+      "count": 16
     }
   },
   {
@@ -16134,6 +17723,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_DIAMOND",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_SLIME_BALL",
+        "count": 4
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "CROSSGUARD_POLISH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENCHANTED_MOONFLOWER",
         "count": 8
       },
@@ -16704,6 +18321,51 @@
     }
   },
   {
+    "type": "shop",
+    "npc": "CULTIST_CALLUM_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "INK_SACK:4",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "CULTIST_CALLUM_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 30
+      }
+    ],
+    "result": {
+      "id": "EXP_BOTTLE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "CULTIST_CALLUM_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 256
+      }
+    ],
+    "result": {
+      "id": "ENCHANTMENT_TABLE",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -16988,34 +18650,6 @@
     ],
     "result": {
       "id": "DANGER_3_TRAVEL_SCROLL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "INK_SACK",
-        "count": 1
-      },
-      {
-        "id": "RAW_FISH",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      -1,
-      -1,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "result": {
-      "id": "DARK_BAIT",
       "count": 1
     }
   },
@@ -18085,6 +19719,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_DIAMOND_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_ROTTEN_FLESH",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "DIAMOND_FLESH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "DIAMOND",
         "count": 10
       },
@@ -18818,6 +20480,34 @@
     "result": {
       "id": "DIRT:1",
       "count": 4
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_GLASS",
+        "count": 1
+      },
+      {
+        "id": "SAND",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "DIRT_BOTTLE",
+      "count": 1
     }
   },
   {
@@ -19796,8 +21486,8 @@
         "count": 9
       },
       {
-        "id": "GOLDEN_TOOTH",
-        "count": 18
+        "id": "WOLF_TOOTH",
+        "count": 32
       }
     ],
     "pattern": [
@@ -21522,7 +23212,11 @@
     "keys": [
       {
         "id": "ENCHANTED_EMERALD",
-        "count": 4
+        "count": 8
+      },
+      {
+        "id": "EMERALD_TALISMAN",
+        "count": 1
       }
     ],
     "pattern": [
@@ -21530,7 +23224,7 @@
       0,
       0,
       0,
-      -1,
+      1,
       0,
       0,
       0,
@@ -21538,6 +23232,30 @@
     ],
     "result": {
       "id": "EMERALD_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_EMERALD",
+        "count": 2
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "EMERALD_TALISMAN",
       "count": 1
     }
   },
@@ -22505,6 +24223,30 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_COOKED_PUFFERFISH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENCHANTED_RABBIT",
         "count": 32
       }
@@ -22553,6 +24295,30 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_COOKED_TROPICAL_FISH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENCHANTED_COCOA",
         "count": 32
       }
@@ -22570,6 +24336,54 @@
     ],
     "result": {
       "id": "ENCHANTED_COOKIE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_COPPER_BLOCK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_COPPER_INGOT",
       "count": 1
     }
   },
@@ -23049,6 +24863,30 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_SAND",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_GLASS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SPECKLED_MELON",
         "count": 32
       }
@@ -23385,7 +25223,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_IRON_BLOCK",
+        "id": "ENCHANTED_GOLD_BLOCK",
         "count": 1
       },
       {
@@ -23502,6 +25340,30 @@
     ],
     "result": {
       "id": "ENCHANTED_ICE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "ENCHANTED_INK_PUDDLE",
       "count": 1
     }
   },
@@ -25010,7 +26872,7 @@
     "keys": [
       {
         "id": "SPONGE",
-        "count": 8
+        "count": 32
       }
     ],
     "pattern": [
@@ -25426,7 +27288,7 @@
     "keys": [
       {
         "id": "ENCHANTED_SPONGE",
-        "count": 8
+        "count": 32
       }
     ],
     "pattern": [
@@ -25563,9 +27425,14 @@
       "tier": "UNCOMMON",
       "count": 1
     },
-    "items": [],
-    "time": 86400,
-    "coins": 1000
+    "items": [
+      {
+        "id": "ENCHANTED_ENDER_PEARL",
+        "count": 16
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
   },
   {
     "type": "kat",
@@ -25581,9 +27448,14 @@
       "tier": "RARE",
       "count": 1
     },
-    "items": [],
-    "time": 172800,
-    "coins": 5000
+    "items": [
+      {
+        "id": "ENCHANTED_ENDER_PEARL",
+        "count": 32
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
   },
   {
     "type": "kat",
@@ -25599,9 +27471,14 @@
       "tier": "EPIC",
       "count": 1
     },
-    "items": [],
-    "time": 518400,
-    "coins": 10000
+    "items": [
+      {
+        "id": "ABSOLUTE_ENDER_PEARL",
+        "count": 8
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",
@@ -25619,12 +27496,12 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_EYE_OF_ENDER",
-        "count": 8
+        "id": "ABSOLUTE_ENDER_PEARL",
+        "count": 64
       }
     ],
-    "time": 1036800,
-    "coins": 40000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "kat",
@@ -26541,6 +28418,38 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_GOLD",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_APPLE",
+        "count": 64
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      2,
+      -1
+    ],
+    "result": {
+      "id": "ENDLESS_BUSHEL",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENDER_STONE",
         "count": 64
       },
@@ -26717,6 +28626,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "CONDENSED_WATER_LILY",
+        "count": 1
+      },
+      {
+        "id": "ALLIGATOR_SKIN",
+        "count": 16
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "EPIC_HOOK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SOUL_FRAGMENT",
         "count": 1
       },
@@ -26766,6 +28703,38 @@
     ],
     "result": {
       "id": "ETHERWARP_CONDUIT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      },
+      {
+        "id": "EVER_REGENERATING_HEART",
+        "count": 1
+      },
+      {
+        "id": "HUNTER_RING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "ETHOLOGIST_ARTIFACT",
       "count": 1
     }
   },
@@ -26871,6 +28840,34 @@
       {
         "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
         "count": 1
+      },
+      {
+        "id": "EXPERIENCE_RING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "EXPERIENCE_ARTIFACT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 8
       }
     ],
     "pattern": [
@@ -26885,7 +28882,7 @@
       0
     ],
     "result": {
-      "id": "EXPERIENCE_ARTIFACT",
+      "id": "EXPERIENCE_RING",
       "count": 1
     }
   },
@@ -27035,6 +29032,34 @@
     "result": {
       "id": "EXPORTABLE_CARROTS",
       "count": 48
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "POCKET_LIGHTNING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "EXPOSED_POCKET_LIGHTNING_ROD",
+      "count": 1
     }
   },
   {
@@ -27207,6 +29232,38 @@
     "result": {
       "id": "FAMILY_SIZED_POT_OF_HONEYCOMB",
       "count": 8
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_GOLD",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      2,
+      -1
+    ],
+    "result": {
+      "id": "FANCY_SWORD",
+      "count": 1
     }
   },
   {
@@ -30455,6 +32512,162 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 4
+      },
+      {
+        "id": "LEECH_SUCKER",
+        "count": 2
+      },
+      {
+        "id": "FISH_AFFINITY_RING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "FISH_AFFINITY_ARTIFACT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 16
+      },
+      {
+        "id": "GLISTENING_SCALE",
+        "count": 8
+      },
+      {
+        "id": "FISH_AFFINITY_RELIC",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "FISH_AFFINITY_HEIRLOOM",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 8
+      },
+      {
+        "id": "ENDSTONE_ROSE",
+        "count": 4
+      },
+      {
+        "id": "FISH_AFFINITY_ARTIFACT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "FISH_AFFINITY_RELIC",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 2
+      },
+      {
+        "id": "SOGGY_SKULL",
+        "count": 1
+      },
+      {
+        "id": "FISH_AFFINITY_TALISMAN",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "FISH_AFFINITY_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 1
+      },
+      {
+        "id": "WALKER_SCUTE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "FISH_AFFINITY_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "RAW_FISH:1",
         "count": 1
       },
@@ -31697,8 +33910,13 @@
       "tier": "EPIC",
       "count": 1
     },
-    "items": [],
-    "time": 432000,
+    "items": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 32
+      }
+    ],
+    "time": 86400,
     "coins": 250000
   },
   {
@@ -31721,8 +33939,8 @@
         "count": 64
       }
     ],
-    "time": 864000,
-    "coins": 1000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "kat",
@@ -33508,12 +35726,12 @@
     },
     "items": [
       {
-        "id": "REVENANT_FLESH",
-        "count": 512
+        "id": "GOLDEN_POWDER",
+        "count": 8
       }
     ],
-    "time": 864000,
-    "coins": 5000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -35813,6 +38031,75 @@
     "input": {
       "type": "pet",
       "pet": "GOLEM",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "SMALL_IRON_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 300,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "MEDIUM_IRON_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 600,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "LARGE_IRON_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 900,
+    "coins": 0
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GOLEM",
       "tier": "EPIC",
       "count": 1
     },
@@ -35824,19 +38111,285 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_IRON_BLOCK",
+        "id": "GIANT_IRON_ENGINE",
+        "count": 1
+      }
+    ],
+    "time": 1800,
+    "coins": 0
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLEMHEART_CHAMBER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "GOLEMHEART",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART_CHAMBER",
+        "count": 9
+      }
+    ],
+    "result": {
+      "id": "GOLEMHEART",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART_CHAMBER",
+        "count": 1
+      },
+      {
+        "id": "COPPER_INGOT",
+        "count": 64
+      }
+    ],
+    "result": {
+      "type": "pet",
+      "pet": "COPPER_GOLEM",
+      "tier": "COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 2
+      },
+      {
+        "id": "COPPER_INGOT",
+        "count": 256
+      }
+    ],
+    "result": {
+      "id": "SMALL_COPPER_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
         "count": 8
       }
     ],
-    "time": 1728000,
-    "coins": 10000000
+    "result": {
+      "id": "MEDIUM_COPPER_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 16
+      }
+    ],
+    "result": {
+      "id": "LARGE_COPPER_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 16
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 32
+      }
+    ],
+    "result": {
+      "id": "GIANT_COPPER_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 64
+      }
+    ],
+    "result": {
+      "id": "LANTERN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 5
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 5
+      },
+      {
+        "id": "ENCHANTED_GOLD",
+        "count": 5
+      }
+    ],
+    "result": {
+      "id": "GOLEM_HAT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART_CHAMBER",
+        "count": 1
+      },
+      {
+        "id": "IRON_INGOT",
+        "count": 64
+      }
+    ],
+    "result": {
+      "type": "pet",
+      "pet": "GOLEM",
+      "tier": "COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 2
+      },
+      {
+        "id": "IRON_INGOT",
+        "count": 256
+      }
+    ],
+    "result": {
+      "id": "SMALL_IRON_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 8
+      }
+    ],
+    "result": {
+      "id": "MEDIUM_IRON_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 16
+      }
+    ],
+    "result": {
+      "id": "LARGE_IRON_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 16
+      },
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 32
+      }
+    ],
+    "result": {
+      "id": "GIANT_IRON_ENGINE",
+      "count": 1
+    }
   },
   {
     "type": "crafting",
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 10
+        "count": 1
       }
     ],
     "pattern": [
@@ -35860,7 +38413,7 @@
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 10
+        "count": 1
       }
     ],
     "pattern": [
@@ -35884,7 +38437,7 @@
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 10
+        "count": 1
       }
     ],
     "pattern": [
@@ -35908,7 +38461,7 @@
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 10
+        "count": 1
       }
     ],
     "pattern": [
@@ -35924,30 +38477,6 @@
     ],
     "result": {
       "id": "GOLEM_ARMOR_LEGGINGS",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "IRON_BLOCK",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      0,
-      -1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "result": {
-      "id": "GOLEM_HAT",
       "count": 1
     }
   },
@@ -37356,7 +39885,7 @@
     ],
     "result": {
       "id": "HARD_GLASS",
-      "count": 1
+      "count": 8
     }
   },
   {
@@ -37761,6 +40290,34 @@
       {
         "id": "ENCHANTED_COBBLESTONE",
         "count": 16
+      },
+      {
+        "id": "HASTE_TALISMAN",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "HASTE_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COBBLESTONE",
+        "count": 1
       }
     ],
     "pattern": [
@@ -37775,7 +40332,7 @@
       0
     ],
     "result": {
-      "id": "HASTE_RING",
+      "id": "HASTE_TALISMAN",
       "count": 1
     }
   },
@@ -37831,8 +40388,12 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_WATER_LILY",
+        "id": "REVENANT_CATALYST",
         "count": 1
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 4
       },
       {
         "id": "HEALING_TALISMAN",
@@ -37843,9 +40404,9 @@
       -1,
       0,
       -1,
-      0,
       1,
-      0,
+      2,
+      1,
       -1,
       0,
       -1
@@ -37859,20 +40420,24 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "WATER_LILY",
-        "count": 16
+        "id": "REVENANT_VISCERA",
+        "count": 1
+      },
+      {
+        "id": "UNDEAD_CATALYST",
+        "count": 1
       }
     ],
     "pattern": [
+      -1,
       0,
+      -1,
       0,
+      1,
       0,
+      -1,
       0,
-      0,
-      0,
-      0,
-      0,
-      0
+      -1
     ],
     "result": {
       "id": "HEALING_TALISMAN",
@@ -38503,24 +41068,28 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "GOLDEN_TOOTH",
-        "count": 1
+        "id": "WOLF_TOOTH",
+        "count": 32
       },
       {
         "id": "ENCHANTED_MUTTON",
-        "count": 32
+        "count": 16
+      },
+      {
+        "id": "GROWTH_HELMET",
+        "count": 1
       }
     ],
     "pattern": [
       0,
+      1,
       0,
+      1,
+      2,
+      1,
       0,
       1,
-      -1,
-      1,
-      1,
-      -1,
-      1
+      0
     ],
     "result": {
       "id": "HELMET_OF_THE_PACK",
@@ -39762,8 +42331,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "HALF_EATEN_MUSHROOM",
-        "count": 16
+        "id": "ENCHANTED_INK_SACK",
+        "count": 1
       },
       {
         "id": "INK_SPLAT",
@@ -39867,7 +42436,7 @@
     ],
     "result": {
       "id": "HOT_BAIT",
-      "count": 1
+      "count": 16
     }
   },
   {
@@ -39933,12 +42502,12 @@
     },
     "items": [
       {
-        "id": "WOLF_TOOTH",
-        "count": 512
+        "id": "WEAK_WOLF_CATALYST",
+        "count": 8
       }
     ],
-    "time": 864000,
-    "coins": 5000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -45694,6 +48263,118 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 1
+      },
+      {
+        "id": "MINER_OUTFIT_BOOTS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "LAPIS_ARMOR_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 1
+      },
+      {
+        "id": "MINER_OUTFIT_CHESTPLATE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "LAPIS_ARMOR_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 1
+      },
+      {
+        "id": "MINER_OUTFIT_HELMET",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "LAPIS_ARMOR_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 1
+      },
+      {
+        "id": "MINER_OUTFIT_LEGGINGS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "LAPIS_ARMOR_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "INK_SACK:4",
         "count": 1
       }
@@ -46026,24 +48707,28 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "INK_SACK:4",
+        "id": "GOLD_INGOT",
         "count": 64
       },
       {
-        "id": "IRON_PICKAXE",
+        "id": "ROOKIE_PICKAXE",
+        "count": 1
+      },
+      {
+        "id": "STICK",
         "count": 1
       }
     ],
     "pattern": [
       0,
-      0,
+      -1,
       0,
       0,
       1,
       0,
-      0,
-      0,
-      0
+      -1,
+      2,
+      -1
     ],
     "result": {
       "id": "LAPIS_PICKAXE",
@@ -46978,6 +49663,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 32
+      },
+      {
+        "id": "ENCHANTED_ROTTEN_FLESH",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "LAZULIAN_BRAIN",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "LOG",
         "count": 1
       }
@@ -47370,11 +50083,15 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_MUTTON",
+        "id": "WOLF_TOOTH",
         "count": 32
       },
       {
-        "id": "GOLDEN_TOOTH",
+        "id": "ENCHANTED_MUTTON",
+        "count": 16
+      },
+      {
+        "id": "GROWTH_LEGGINGS",
         "count": 1
       }
     ],
@@ -47382,11 +50099,11 @@
       0,
       1,
       0,
+      1,
+      2,
+      1,
       0,
-      -1,
-      0,
-      0,
-      -1,
+      1,
       0
     ],
     "result": {
@@ -47475,6 +50192,21 @@
     ],
     "result": {
       "id": "LEVER",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "LIBRARIAN_LYNN_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 12
+      }
+    ],
+    "result": {
+      "id": "EMERALD",
       "count": 1
     }
   },
@@ -47671,34 +50403,6 @@
       "type": "enchantment",
       "id": "LIFE_STEAL",
       "level": 2,
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "PRISMARINE_CRYSTALS",
-        "count": 2
-      },
-      {
-        "id": "RAW_FISH",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      -1,
-      -1,
-      -1,
-      0,
-      1,
-      -1,
-      -1,
-      -1,
-      -1
-    ],
-    "result": {
-      "id": "LIGHT_BAIT",
       "count": 1
     }
   },
@@ -48119,6 +50823,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_REDSTONE_BLOCK",
+        "count": 64
+      },
+      {
+        "id": "ENCHANTED_GLASS",
+        "count": 16
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "LIQUID_TUNING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "METAL_HEART",
         "count": 32
       },
@@ -48148,6 +50880,38 @@
     ],
     "result": {
       "id": "LIVELY_SEPULTURE_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_GOLD",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 4
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      2,
+      2,
+      1
+    ],
+    "result": {
+      "id": "LIVING_ALLOY",
       "count": 1
     }
   },
@@ -48413,10 +51177,14 @@
       {
         "id": "LOTUS_DIAMOND",
         "count": 1
+      },
+      {
+        "id": "CONDENSED_WATER_LILY",
+        "count": 8
       }
     ],
     "result": {
-      "id": "GENERATOR_UPGRADE_STONE_LILY_PAD_12",
+      "id": "BUCKET_OF_FROGSPAWN",
       "count": 1
     }
   },
@@ -50304,9 +53072,14 @@
       "tier": "UNCOMMON",
       "count": 1
     },
-    "items": [],
-    "time": 7200,
-    "coins": 2500
+    "items": [
+      {
+        "id": "ENCHANTED_MAGMA_CREAM",
+        "count": 8
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
   },
   {
     "type": "kat",
@@ -50322,9 +53095,14 @@
       "tier": "RARE",
       "count": 1
     },
-    "items": [],
-    "time": 72000,
-    "coins": 5000
+    "items": [
+      {
+        "id": "ENCHANTED_MAGMA_CREAM",
+        "count": 16
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
   },
   {
     "type": "kat",
@@ -50340,9 +53118,14 @@
       "tier": "EPIC",
       "count": 1
     },
-    "items": [],
-    "time": 432000,
-    "coins": 100000
+    "items": [
+      {
+        "id": "ENCHANTED_MAGMA_CREAM",
+        "count": 32
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",
@@ -50361,10 +53144,10 @@
     "items": [
       {
         "id": "ENCHANTED_MAGMA_CREAM",
-        "count": 16
+        "count": 64
       }
     ],
-    "time": 864000,
+    "time": 604800,
     "coins": 500000
   },
   {
@@ -50951,24 +53734,24 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "EMERALD",
-        "count": 32
+        "id": "ENCHANTED_REDSTONE_BLOCK",
+        "count": 1
       },
       {
-        "id": "REDSTONE",
-        "count": 32
+        "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
+        "count": 1
       }
     ],
     "pattern": [
-      -1,
       0,
-      -1,
       0,
       1,
       0,
       -1,
+      1,
       0,
-      -1
+      -1,
+      1
     ],
     "result": {
       "id": "MAGNETIC_TALISMAN",
@@ -51062,6 +53845,38 @@
       {
         "id": "GOLDEN_TOOTH",
         "count": 8
+      },
+      {
+        "id": "RADIANT_POWER_ORB",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "MANA_FLUX_POWER_ORB",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 4
       },
       {
         "id": "RADIANT_POWER_ORB",
@@ -51676,10 +54491,14 @@
       },
       {
         "id": "ENCHANTED_DIAMOND",
-        "count": 16
+        "count": 32
       },
       {
-        "id": "GROWTH_BOOTS",
+        "id": "ENCHANTED_FIG_LOG",
+        "count": 32
+      },
+      {
+        "id": "BOOTS_OF_THE_PACK",
         "count": 1
       }
     ],
@@ -51687,9 +54506,9 @@
       0,
       1,
       0,
-      1,
       2,
-      1,
+      3,
+      2,
       0,
       1,
       0
@@ -51708,10 +54527,14 @@
       },
       {
         "id": "ENCHANTED_GOLD",
-        "count": 16
+        "count": 32
       },
       {
-        "id": "GROWTH_CHESTPLATE",
+        "id": "ENCHANTED_FIG_LOG",
+        "count": 32
+      },
+      {
+        "id": "CHESTPLATE_OF_THE_PACK",
         "count": 1
       }
     ],
@@ -51719,9 +54542,9 @@
       0,
       1,
       0,
-      1,
       2,
-      1,
+      3,
+      2,
       0,
       1,
       0
@@ -51740,10 +54563,14 @@
       },
       {
         "id": "ENCHANTED_GOLD",
-        "count": 16
+        "count": 32
       },
       {
-        "id": "GROWTH_HELMET",
+        "id": "ENCHANTED_FIG_LOG",
+        "count": 32
+      },
+      {
+        "id": "HELMET_OF_THE_PACK",
         "count": 1
       }
     ],
@@ -51751,9 +54578,9 @@
       0,
       1,
       0,
-      1,
       2,
-      1,
+      3,
+      2,
       0,
       1,
       0
@@ -51772,10 +54599,14 @@
       },
       {
         "id": "ENCHANTED_DIAMOND",
-        "count": 16
+        "count": 32
       },
       {
-        "id": "GROWTH_LEGGINGS",
+        "id": "ENCHANTED_FIG_LOG",
+        "count": 32
+      },
+      {
+        "id": "LEGGINGS_OF_THE_PACK",
         "count": 1
       }
     ],
@@ -51783,9 +54614,9 @@
       0,
       1,
       0,
-      1,
       2,
-      1,
+      3,
+      2,
       0,
       1,
       0
@@ -52515,9 +55346,14 @@
       "tier": "LEGENDARY",
       "count": 1
     },
-    "items": [],
-    "time": 1728000,
-    "coins": 10000000
+    "items": [
+      {
+        "id": "GREAT_WHITE_SHARK_TOOTH",
+        "count": 8
+      }
+    ],
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -53406,56 +56242,11 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 8
+        "count": 1
       }
     ],
     "result": {
-      "id": "COAL",
-      "count": 2
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 22
-      }
-    ],
-    "result": {
-      "id": "IRON_INGOT",
-      "count": 4
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 12
-      }
-    ],
-    "result": {
-      "id": "GOLD_INGOT",
-      "count": 2
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 12
-      }
-    ],
-    "result": {
-      "id": "ROOKIE_PICKAXE",
+      "id": "SPARE_WOOD_PICKAXE",
       "count": 1
     }
   },
@@ -53466,25 +56257,11 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 35
+        "count": 15
       }
     ],
     "result": {
-      "id": "PROMISING_PICKAXE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "id": "GOLD_INGOT",
-        "count": 3
-      }
-    ],
-    "result": {
-      "id": "GOLD_PICKAXE",
+      "id": "STONE_PICKAXE",
       "count": 1
     }
   },
@@ -53495,27 +56272,12 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 16
+        "count": 250
       }
     ],
     "result": {
-      "id": "TORCH",
-      "count": 32
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 12
-      }
-    ],
-    "result": {
-      "id": "GRAVEL",
-      "count": 2
+      "id": "BEGINNER_MINING_SACK",
+      "count": 1
     }
   },
   {
@@ -53540,26 +56302,11 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 4
+        "count": 2
       }
     ],
     "result": {
       "id": "STONE",
-      "count": 2
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 100
-      }
-    ],
-    "result": {
-      "id": "ONYX",
       "count": 1
     }
   },
@@ -53570,11 +56317,54 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 250
+        "count": 4
       }
     ],
     "result": {
-      "id": "BEGINNER_MINING_SACK",
+      "id": "COAL",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINE_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "STICK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COAL",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_COBBLESTONE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      -1
+    ],
+    "result": {
+      "id": "MINE_TALISMAN",
       "count": 1
     }
   },
@@ -53607,38 +56397,6 @@
     ],
     "result": {
       "id": "MINING_1_PORTAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "ENCHANTED_IRON",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_GOLD",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_ENDER_PEARL",
-        "count": 16
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      1,
-      1,
-      1
-    ],
-    "result": {
-      "id": "MINING_1_TRAVEL_SCROLL",
       "count": 1
     }
   },
@@ -59467,6 +62225,83 @@
   },
   {
     "type": "shop",
+    "npc": "OLD_MAN_DUKE_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 5000
+      }
+    ],
+    "result": {
+      "id": "SMALL_ANDESITE_CHUNK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "OLD_MAN_DUKE_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 50000
+      }
+    ],
+    "result": {
+      "id": "MEDIUM_ANDESITE_CHUNK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "OLD_MAN_DUKE_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 500000
+      }
+    ],
+    "result": {
+      "id": "LARGE_ANDESITE_CHUNK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "OLD_MAN_DUKE_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 5000000
+      }
+    ],
+    "result": {
+      "id": "GIANT_ANDESITE_CHUNK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "OLD_MAN_LIMESTONE_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 500
+      }
+    ],
+    "result": {
+      "type": "pet",
+      "pet": "ROCK",
+      "tier": "COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
     "npc": "OLD_SHAMAN_NYKO_NPC",
     "inputs": [
       {
@@ -60264,6 +63099,38 @@
     "coins": 2500000
   },
   {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COBBLESTONE",
+        "count": 64
+      },
+      {
+        "id": "ENCHANTED_EMERALD",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_REDSTONE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "ORE_LASER",
+      "count": 1
+    }
+  },
+  {
     "type": "shop",
     "npc": "ORINGO_NPC",
     "inputs": [
@@ -60990,6 +63857,62 @@
     ],
     "result": {
       "id": "OVERPRICED_DRINK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 8
+      },
+      {
+        "id": "WEATHERED_POCKET_LIGHTNING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "OXIDIZED_POCKET_LIGHTNING_ROD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "WATER_BUCKET",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "OXIDIZING_SUBSTANCE",
       "count": 1
     }
   },
@@ -63057,15 +65980,15 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_IRON",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_LAVA_BUCKET",
+        "id": "ENCHANTED_COBBLESTONE",
         "count": 1
       },
       {
-        "id": "ENCHANTED_REDSTONE_BLOCK",
+        "id": "LAVA_BUCKET",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_IRON",
         "count": 1
       }
     ],
@@ -63090,7 +66013,7 @@
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 32
+        "count": 2
       },
       {
         "id": "PERSONAL_DELETOR_4000",
@@ -63102,10 +66025,10 @@
       0,
       0,
       0,
-      -1,
-      0,
-      0,
       1,
+      0,
+      0,
+      0,
       0
     ],
     "result": {
@@ -63118,7 +66041,7 @@
     "keys": [
       {
         "id": "ENCHANTED_IRON",
-        "count": 64
+        "count": 8
       },
       {
         "id": "PERSONAL_DELETOR_5000",
@@ -63130,10 +66053,10 @@
       0,
       0,
       0,
-      -1,
-      0,
-      0,
       1,
+      0,
+      0,
+      0,
       0
     ],
     "result": {
@@ -63145,8 +66068,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_IRON_BLOCK",
-        "count": 1
+        "id": "ENCHANTED_IRON",
+        "count": 32
       },
       {
         "id": "PERSONAL_DELETOR_6000",
@@ -63158,10 +66081,10 @@
       0,
       0,
       0,
-      -1,
-      0,
-      0,
       1,
+      0,
+      0,
+      0,
       0
     ],
     "result": {
@@ -63536,6 +66459,34 @@
     ],
     "result": {
       "id": "PET_ITEM_EXP_SHARE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_DIAMOND",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_IRON",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
       "count": 1
     }
   },
@@ -64539,8 +67490,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_OBSIDIAN",
-        "count": 64
+        "id": "HELIXIS",
+        "count": 32
       },
       {
         "id": "PLASMA_NUCLEUS",
@@ -64548,10 +67499,14 @@
       },
       {
         "id": "GOLDEN_TOOTH",
-        "count": 24
+        "count": 64
       },
       {
         "id": "OVERFLUX_POWER_ORB",
+        "count": 1
+      },
+      {
+        "id": "OVERFLUX_CAPACITOR",
         "count": 1
       }
     ],
@@ -64563,7 +67518,7 @@
       3,
       2,
       0,
-      2,
+      4,
       0
     ],
     "result": {
@@ -64699,6 +67654,34 @@
     "time": 21600,
     "result": {
       "id": "POCKET_ICEBERG",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_COPPER_INGOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "POCKET_LIGHTNING_ROD",
       "count": 1
     }
   },
@@ -64902,11 +67885,11 @@
       },
       {
         "id": "SAND",
-        "count": 5
+        "count": 8
       },
       {
-        "id": "PRISMARINE_CRYSTALS",
-        "count": 20
+        "id": "INK_SACK",
+        "count": 16
       }
     ],
     "pattern": [
@@ -64930,7 +67913,15 @@
     "keys": [
       {
         "id": "GOLDEN_TOOTH",
-        "count": 24
+        "count": 64
+      },
+      {
+        "id": "FIGSTONE",
+        "count": 32
+      },
+      {
+        "id": "GRIZZLY_BAIT",
+        "count": 1
       },
       {
         "id": "SHAMAN_SWORD",
@@ -64942,11 +67933,11 @@
       0,
       -1,
       -1,
-      0,
-      -1,
-      -1,
       1,
-      -1
+      -1,
+      2,
+      3,
+      2
     ],
     "result": {
       "id": "POOCH_SWORD",
@@ -66605,6 +69596,10 @@
     "keys": [
       {
         "id": "RAW_FISH:3",
+        "count": 8
+      },
+      {
+        "id": "FISHING_ROD",
         "count": 1
       }
     ],
@@ -66613,14 +69608,294 @@
       0,
       0,
       0,
-      -1,
+      1,
       0,
       0,
       0,
       0
     ],
     "result": {
-      "id": "PUFFERFISH_HAT",
+      "id": "PUFFERFISH_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 64
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COOKED_PUFFERFISH",
+        "count": 1
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:3",
+        "count": 16
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:3",
+        "count": 32
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:3",
+        "count": 64
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 1
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 4
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 8
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 16
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 32
+      },
+      {
+        "id": "PUFFERFISH_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "PUFFERFISH_GENERATOR_9",
       "count": 1
     }
   },
@@ -68471,6 +71746,34 @@
     }
   },
   {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_WATER_LILY",
+        "count": 32
+      },
+      {
+        "id": "OLD_LEATHER_BOOT",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "RARE_HOOK",
+      "count": 1
+    }
+  },
+  {
     "type": "kat",
     "input": {
       "type": "pet",
@@ -69198,6 +72501,38 @@
     ],
     "result": {
       "id": "REDSTONE_LAMP_OFF",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_REDSTONE",
+        "count": 48
+      },
+      {
+        "id": "ENCHANTED_LAPIS_LAZULI",
+        "count": 48
+      },
+      {
+        "id": "ENCHANTED_ROTTEN_FLESH",
+        "count": 4
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "result": {
+      "id": "REDSTONE_REPULSOR",
       "count": 1
     }
   },
@@ -71470,6 +74805,34 @@
     }
   },
   {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "COPPER_INGOT",
+        "count": 1
+      },
+      {
+        "id": "STICK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "ROOKIE_PICKAXE",
+      "count": 1
+    }
+  },
+  {
     "type": "shop",
     "npc": "ROSEMARY_NPC",
     "inputs": [
@@ -72153,6 +75516,21 @@
     }
   },
   {
+    "type": "shop",
+    "npc": "RUSTY_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 500
+      }
+    ],
+    "result": {
+      "id": "RUSTYS_MINECART",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -72197,6 +75575,314 @@
     ],
     "result": {
       "id": "SALMON_CHESTPLATE_NEW",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:1",
+        "count": 8
+      },
+      {
+        "id": "FISHING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 64
+      },
+      {
+        "id": "SALMON_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COOKED_SALMON",
+        "count": 1
+      },
+      {
+        "id": "SALMON_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:1",
+        "count": 16
+      },
+      {
+        "id": "SALMON_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:1",
+        "count": 32
+      },
+      {
+        "id": "SALMON_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:1",
+        "count": 64
+      },
+      {
+        "id": "SALMON_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 1
+      },
+      {
+        "id": "SALMON_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 4
+      },
+      {
+        "id": "SALMON_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 8
+      },
+      {
+        "id": "SALMON_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 16
+      },
+      {
+        "id": "SALMON_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_RAW_SALMON",
+        "count": 32
+      },
+      {
+        "id": "SALMON_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SALMON_GENERATOR_9",
       "count": 1
     }
   },
@@ -73057,12 +76743,12 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_HARD_STONE",
-        "count": 64
+        "id": "GEMSTONE_MIXTURE",
+        "count": 16
       }
     ],
-    "time": 604800,
-    "coins": 125000000
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",
@@ -73080,12 +76766,12 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_HARD_STONE",
-        "count": 256
+        "id": "GEMSTONE_MIXTURE",
+        "count": 32
       }
     ],
-    "time": 1209600,
-    "coins": 250000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -73148,6 +76834,34 @@
     ],
     "result": {
       "id": "SCAVENGER_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_GOLD",
+        "count": 2
+      },
+      {
+        "id": "GOLD_SWORD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SCAVENGER_TALISMAN",
       "count": 1
     }
   },
@@ -73955,11 +77669,11 @@
       },
       {
         "id": "ENCHANTED_IRON",
-        "count": 8
+        "count": 64
       },
       {
-        "id": "ENCHANTED_BONE",
-        "count": 4
+        "id": "EDIBLE_MACE",
+        "count": 1
       }
     ],
     "pattern": [
@@ -73999,7 +77713,7 @@
     ],
     "result": {
       "id": "SHARK_BAIT",
-      "count": 1
+      "count": 16
     }
   },
   {
@@ -77236,6 +80950,66 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_COOKED_MUTTON",
+        "count": 8
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 16
+      },
+      {
+        "id": "ENCHANTED_PAPER",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "SLAYER_PROMOTION",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_EMERALD",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_SLIME_BALL",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SLIMERALD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SLIME_BLOCK",
         "count": 1
       }
@@ -77749,11 +81523,11 @@
     "items": [
       {
         "id": "ENCHANTED_COMPOST",
-        "count": 1
+        "count": 4
       }
     ],
     "time": 604800,
-    "coins": 10000000
+    "coins": 500000
   },
   {
     "type": "crafting",
@@ -78204,17 +81978,26 @@
     }
   },
   {
-    "type": "shop",
-    "npc": "SMITHMONGER_NPC",
-    "inputs": [
+    "type": "crafting",
+    "keys": [
       {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 50000
+        "id": "COAL",
+        "count": 4
       }
     ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
     "result": {
-      "id": "MOIL_LOG",
+      "id": "SMELTING_TALISMAN",
       "count": 1
     }
   },
@@ -78223,24 +82006,8 @@
     "npc": "SMITHMONGER_NPC",
     "inputs": [
       {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 100000
-      }
-    ],
-    "result": {
-      "id": "DIRT_BOTTLE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "SMITHMONGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1000000
+        "id": "TRADE_TOKEN",
+        "count": 16
       }
     ],
     "result": {
@@ -78253,9 +82020,8 @@
     "npc": "SMITHMONGER_NPC",
     "inputs": [
       {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1000000
+        "id": "TRADE_TOKEN",
+        "count": 16
       }
     ],
     "result": {
@@ -78268,13 +82034,54 @@
     "npc": "SMITHMONGER_NPC",
     "inputs": [
       {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1000000
+        "id": "TRADE_TOKEN",
+        "count": 16
       }
     ],
     "result": {
       "id": "BLESSED_FRUIT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "SMITHMONGER_NPC",
+    "inputs": [
+      {
+        "id": "TRADE_TOKEN",
+        "count": 16
+      }
+    ],
+    "result": {
+      "id": "WATERMENS_ENCYCLOPEDIA",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "SMITHMONGER_NPC",
+    "inputs": [
+      {
+        "id": "TRADE_TOKEN",
+        "count": 64
+      }
+    ],
+    "result": {
+      "id": "GORDIAN_KNOT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "SMITHMONGER_NPC",
+    "inputs": [
+      {
+        "id": "TRADE_TOKEN",
+        "count": 64
+      }
+    ],
+    "result": {
+      "id": "BLADE_OIL",
       "count": 1
     }
   },
@@ -79395,6 +83202,90 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "EMERALD",
+        "count": 32
+      },
+      {
+        "id": "DIAMOND",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "SPECKLED_BELT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "DIAMOND",
+        "count": 32
+      },
+      {
+        "id": "EMERALD",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "result": {
+      "id": "SPECKLED_CLOAK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "EMERALD",
+        "count": 32
+      },
+      {
+        "id": "DIAMOND",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "result": {
+      "id": "SPECKLED_GAUNTLET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "GOLD_NUGGET",
         "count": 1
       },
@@ -79416,6 +83307,34 @@
     ],
     "result": {
       "id": "SPECKLED_MELON",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "EMERALD",
+        "count": 32
+      },
+      {
+        "id": "DIAMOND",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "SPECKLED_NECKLACE",
       "count": 1
     }
   },
@@ -80402,28 +84321,24 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_INK_SACK",
-        "count": 32
+        "id": "ENCHANTED_COOKED_PUFFERFISH",
+        "count": 1
       },
       {
-        "id": "SPIKED_BAIT",
-        "count": 32
-      },
-      {
-        "id": "BAIT_RING",
+        "id": "SPIKED_RING",
         "count": 1
       }
     ],
     "pattern": [
+      -1,
+      0,
+      -1,
       0,
       1,
       0,
-      1,
-      2,
-      1,
+      -1,
       0,
-      1,
-      0
+      -1
     ],
     "result": {
       "id": "SPIKED_ATROCITY",
@@ -80455,6 +84370,88 @@
     ],
     "result": {
       "id": "SPIKED_BAIT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PAPER",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 16
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "result": {
+      "type": "enchantment",
+      "id": "SPIKED_HOOK",
+      "level": 6,
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 4
+      },
+      {
+        "id": "SPIKED_TALISMAN",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPIKED_RING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_PUFFERFISH",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPIKED_TALISMAN",
       "count": 1
     }
   },
@@ -80506,24 +84503,20 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "SPONGE",
-        "count": 16
-      },
-      {
         "id": "ENCHANTED_SPONGE",
-        "count": 2
+        "count": 1
       }
     ],
     "pattern": [
+      -1,
+      -1,
+      -1,
       0,
       -1,
       0,
       0,
-      -1,
       0,
-      1,
-      1,
-      1
+      0
     ],
     "result": {
       "id": "SPONGE_BELT",
@@ -80575,6 +84568,314 @@
     ],
     "result": {
       "id": "SPONGE_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SPONGE",
+        "count": 8
+      },
+      {
+        "id": "FISHING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 64
+      },
+      {
+        "id": "SPONGE_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_WET_SPONGE",
+        "count": 1
+      },
+      {
+        "id": "SPONGE_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SPONGE",
+        "count": 16
+      },
+      {
+        "id": "SPONGE_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SPONGE",
+        "count": 32
+      },
+      {
+        "id": "SPONGE_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SPONGE",
+        "count": 64
+      },
+      {
+        "id": "SPONGE_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 1
+      },
+      {
+        "id": "SPONGE_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 4
+      },
+      {
+        "id": "SPONGE_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 8
+      },
+      {
+        "id": "SPONGE_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 16
+      },
+      {
+        "id": "SPONGE_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_SPONGE",
+        "count": 32
+      },
+      {
+        "id": "SPONGE_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SPONGE_GENERATOR_9",
       "count": 1
     }
   },
@@ -81438,6 +85739,314 @@
     ],
     "time": 432000,
     "coins": 3000000
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "INK_SACK",
+        "count": 8
+      },
+      {
+        "id": "FISHING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 64
+      },
+      {
+        "id": "SQUID_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_PUDDLE",
+        "count": 1
+      },
+      {
+        "id": "SQUID_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "INK_SACK",
+        "count": 16
+      },
+      {
+        "id": "SQUID_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "INK_SACK",
+        "count": 32
+      },
+      {
+        "id": "SQUID_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "INK_SACK",
+        "count": 64
+      },
+      {
+        "id": "SQUID_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 1
+      },
+      {
+        "id": "SQUID_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 4
+      },
+      {
+        "id": "SQUID_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 8
+      },
+      {
+        "id": "SQUID_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 16
+      },
+      {
+        "id": "SQUID_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 32
+      },
+      {
+        "id": "SQUID_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SQUID_GENERATOR_9",
+      "count": 1
+    }
   },
   {
     "type": "crafting",
@@ -82906,6 +87515,110 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_SULPHUR_CUBE",
+        "count": 4
+      },
+      {
+        "id": "ANNIHILATION_CLOAK",
+        "count": 1
+      },
+      {
+        "id": "INFERNO_FRAGMENT",
+        "count": 4
+      },
+      {
+        "id": "INFERNO_VERTEX",
+        "count": 4
+      },
+      {
+        "id": "MOLTEN_POWDER",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      2,
+      3,
+      2,
+      2,
+      4,
+      2
+    ],
+    "result": {
+      "id": "STARRED_ANNIHILATION_CLOAK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 32
+      },
+      {
+        "id": "ATOMSPLIT_KATANA",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      2,
+      1
+    ],
+    "result": {
+      "id": "STARRED_ATOMSPLIT_KATANA",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 64
+      },
+      {
+        "id": "AXE_OF_THE_SHREDDED",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      2,
+      1
+    ],
+    "result": {
+      "id": "STARRED_AXE_OF_THE_SHREDDED",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "THORN_FRAGMENT",
         "count": 1
       },
@@ -83102,6 +87815,134 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 1
+      },
+      {
+        "id": "FINAL_DESTINATION_BOOTS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_FINAL_DESTINATION_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 1
+      },
+      {
+        "id": "FINAL_DESTINATION_CHESTPLATE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_FINAL_DESTINATION_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 1
+      },
+      {
+        "id": "FINAL_DESTINATION_HELMET",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_FINAL_DESTINATION_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 1
+      },
+      {
+        "id": "FINAL_DESTINATION_LEGGINGS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_FINAL_DESTINATION_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "WINTER_FRAGMENT",
         "count": 1
       },
@@ -83123,6 +87964,78 @@
     ],
     "result": {
       "id": "STARRED_GLACIAL_SCYTHE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "MOLTEN_POWDER",
+        "count": 32
+      },
+      {
+        "id": "INFERNO_VERTEX",
+        "count": 8
+      },
+      {
+        "id": "INFERNO_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "HEARTFIRE_DAGGER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      2,
+      3,
+      2
+    ],
+    "result": {
+      "id": "STARRED_HEARTFIRE_DAGGER",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "MOLTEN_POWDER",
+        "count": 32
+      },
+      {
+        "id": "INFERNO_VERTEX",
+        "count": 8
+      },
+      {
+        "id": "INFERNO_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "HEARTMAW_DAGGER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1,
+      2,
+      3,
+      2
+    ],
+    "result": {
+      "id": "STARRED_HEARTMAW_DAGGER",
       "count": 1
     }
   },
@@ -83263,6 +88176,326 @@
     ],
     "result": {
       "id": "STARRED_MIDAS_SWORD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 6
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 32
+      },
+      {
+        "id": "MOSQUITO_BOW",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      2,
+      -1,
+      0,
+      1
+    ],
+    "result": {
+      "id": "STARRED_MOSQUITO_BOW",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 12
+      },
+      {
+        "id": "POOCH_SWORD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      2,
+      1
+    ],
+    "result": {
+      "id": "STARRED_POOCH_SWORD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 16
+      },
+      {
+        "id": "PRIMORDIAL_BOOTS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_PRIMORDIAL_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 16
+      },
+      {
+        "id": "PRIMORDIAL_CHESTPLATE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_PRIMORDIAL_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 16
+      },
+      {
+        "id": "PRIMORDIAL_HELMET",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_PRIMORDIAL_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 16
+      },
+      {
+        "id": "PRIMORDIAL_LEGGINGS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_PRIMORDIAL_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 32
+      },
+      {
+        "id": "REAPER_BOOTS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_REAPER_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 32
+      },
+      {
+        "id": "REAPER_CHESTPLATE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_REAPER_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 32
+      },
+      {
+        "id": "REAPER_LEGGINGS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_REAPER_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "REVENANT_VISCERA",
+        "count": 32
+      },
+      {
+        "id": "REAPER_MASK",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_REAPER_MASK",
       "count": 1
     }
   },
@@ -83502,6 +88735,38 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "TARANTULA_SILK",
+        "count": 32
+      },
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 4
+      },
+      {
+        "id": "STING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_STING",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SCARF_FRAGMENT",
         "count": 1
       },
@@ -83530,6 +88795,70 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "VOIDGLOOM_FRAGMENT",
+        "count": 6
+      },
+      {
+        "id": "NULL_OVOID",
+        "count": 48
+      },
+      {
+        "id": "TERMINATOR",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      1,
+      0,
+      -1,
+      2,
+      -1,
+      0,
+      1
+    ],
+    "result": {
+      "id": "STARRED_TERMINATOR",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "TARANTULA_FRAGMENT",
+        "count": 4
+      },
+      {
+        "id": "TARANTULA_SILK",
+        "count": 32
+      },
+      {
+        "id": "THE_PRIMORDIAL",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "STARRED_THE_PRIMORDIAL",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "THORN_FRAGMENT",
         "count": 1
       },
@@ -83551,6 +88880,38 @@
     ],
     "result": {
       "id": "STARRED_THORNS_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 32
+      },
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 8
+      },
+      {
+        "id": "VENGEFUL_MONARCH_GLOVES",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      1,
+      2,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "STARRED_VENGEFUL_MONARCH_GLOVES",
       "count": 1
     }
   },
@@ -83587,6 +88948,166 @@
     ],
     "result": {
       "id": "STARRED_VENOMS_TOUCH",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "REVENANT_FRAGMENT",
+        "count": 10
+      },
+      {
+        "id": "WARDEN_HELMET",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_IRON_BLOCK",
+        "count": 32
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      2,
+      -1,
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "result": {
+      "id": "STARRED_WARDEN_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "FIGSTONE",
+        "count": 4
+      },
+      {
+        "id": "WOLFHOUND_BOOTS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_WOLFHOUND_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "FIGSTONE",
+        "count": 4
+      },
+      {
+        "id": "WOLFHOUND_CHESTPLATE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_WOLFHOUND_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "FIGSTONE",
+        "count": 4
+      },
+      {
+        "id": "WOLFHOUND_HELMET",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_WOLFHOUND_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_FRAGMENT",
+        "count": 2
+      },
+      {
+        "id": "FIGSTONE",
+        "count": 4
+      },
+      {
+        "id": "WOLFHOUND_LEGGINGS",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "STARRED_WOLFHOUND_LEGGINGS",
       "count": 1
     }
   },
@@ -84778,8 +90299,40 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "CHILI_PEPPER",
+        "count": 1
+      },
+      {
         "id": "ENCHANTED_COAL",
-        "count": 4
+        "count": 3
+      },
+      {
+        "id": "ENCHANTED_SULPHUR",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "result": {
+      "id": "SULPHURIC_COAL",
+      "count": 12
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COAL",
+        "count": 3
       },
       {
         "id": "ENCHANTED_SULPHUR",
@@ -85721,6 +91274,382 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "WOLF_TOOTH",
+        "count": 10
+      },
+      {
+        "id": "ENCHANTED_LEATHER",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 32
+      },
+      {
+        "id": "SVEN_GENERATOR_9",
+        "count": 1
+      },
+      {
+        "id": "GOLD_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      },
+      {
+        "id": "SVEN_GENERATOR_10",
+        "count": 1
+      },
+      {
+        "id": "SHEEP_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "SVEN_GENERATOR_11",
+        "count": 1
+      },
+      {
+        "id": "GENERATOR_UPGRADE_STONE_SVEN_12",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "WOLF_TOOTH",
+        "count": 20
+      },
+      {
+        "id": "SVEN_GENERATOR_1",
+        "count": 1
+      },
+      {
+        "id": "GOLD_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "WOLF_TOOTH",
+        "count": 40
+      },
+      {
+        "id": "SVEN_GENERATOR_2",
+        "count": 1
+      },
+      {
+        "id": "SHEEP_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "WOLF_TOOTH",
+        "count": 64
+      },
+      {
+        "id": "SVEN_GENERATOR_3",
+        "count": 1
+      },
+      {
+        "id": "GOLD_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 1
+      },
+      {
+        "id": "SVEN_GENERATOR_4",
+        "count": 1
+      },
+      {
+        "id": "SHEEP_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 2
+      },
+      {
+        "id": "SVEN_GENERATOR_5",
+        "count": 1
+      },
+      {
+        "id": "GOLD_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 4
+      },
+      {
+        "id": "SVEN_GENERATOR_6",
+        "count": 1
+      },
+      {
+        "id": "SHEEP_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 8
+      },
+      {
+        "id": "SVEN_GENERATOR_7",
+        "count": 1
+      },
+      {
+        "id": "GOLD_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 16
+      },
+      {
+        "id": "SVEN_GENERATOR_8",
+        "count": 1
+      },
+      {
+        "id": "SHEEP_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "SVEN_GENERATOR_9",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "GRIFFIN_FEATHER",
         "count": 2
       },
@@ -86186,12 +92115,12 @@
     },
     "items": [
       {
-        "id": "TARANTULA_WEB",
-        "count": 512
+        "id": "DARK_QUEENS_SOUL_DROP",
+        "count": 8
       }
     ],
-    "time": 864000,
-    "coins": 5000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "kat",
@@ -87657,6 +93586,186 @@
     }
   },
   {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "SPARE_WOOD_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 15
+      }
+    ],
+    "result": {
+      "id": "STONE_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 20
+      }
+    ],
+    "result": {
+      "id": "COPPER_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 25
+      }
+    ],
+    "result": {
+      "id": "IRON_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 250
+      }
+    ],
+    "result": {
+      "id": "BEGINNER_MINING_SACK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 100
+      }
+    ],
+    "result": {
+      "id": "ONYX",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 10000
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "COPPER_INGOT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 5
+      }
+    ],
+    "result": {
+      "id": "IRON_INGOT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 6
+      }
+    ],
+    "result": {
+      "id": "GOLD_INGOT",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "STICK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "THOMAS_PICKSON_JR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 50
+      }
+    ],
+    "result": {
+      "id": "GOLDEN_APPLE",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -89061,6 +95170,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_EMERALD",
+        "count": 4
+      },
+      {
+        "id": "ENCHANTED_GOLD",
+        "count": 4
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TRADE_TOKEN",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SPONGE",
         "count": 32
       },
@@ -89334,6 +95471,314 @@
     ],
     "result": {
       "id": "TROPHY_LINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:2",
+        "count": 8
+      },
+      {
+        "id": "FISHING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_1",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 64
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_9",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_10",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_COOKED_TROPICAL_FISH",
+        "count": 1
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_10",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_11",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:2",
+        "count": 16
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_1",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_2",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:2",
+        "count": 32
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_2",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_3",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "RAW_FISH:2",
+        "count": 64
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_3",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_4",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 1
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_4",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_5",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 4
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_5",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_6",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 8
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_6",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_7",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 16
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_7",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_8",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_CLOWNFISH",
+        "count": 32
+      },
+      {
+        "id": "TROPICAL_FISH_GENERATOR_8",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "TROPICAL_FISH_GENERATOR_9",
       "count": 1
     }
   },
@@ -90572,6 +97017,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_WATER_LILY",
+        "count": 1
+      },
+      {
+        "id": "BUSTED_BELT_BUCKLE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "result": {
+      "id": "UNCOMMON_HOOK",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "UNSTABLE_FRAGMENT",
         "count": 10
       }
@@ -91560,6 +98033,42 @@
     ],
     "result": {
       "id": "VENATOR_GENESIS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 64
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      },
+      {
+        "id": "SOUL_OF_THE_OMEGA",
+        "count": 1
+      },
+      {
+        "id": "EVER_REGENERATING_HEART",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      -1,
+      0,
+      1,
+      2,
+      1,
+      3,
+      1,
+      3
+    ],
+    "result": {
+      "id": "VENGEFUL_MONARCH_GLOVES",
       "count": 1
     }
   },
@@ -92815,6 +99324,34 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 2
+      },
+      {
+        "id": "EXPOSED_POCKET_LIGHTNING_ROD",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "WEATHERED_POCKET_LIGHTNING_ROD",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "ENCHANTED_REDSTONE",
         "count": 1
       },
@@ -92843,11 +99380,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_REDSTONE",
-        "count": 1
-      },
-      {
-        "id": "STICK",
+        "id": "ENCHANTED_COPPER_INGOT",
         "count": 1
       }
     ],
@@ -92859,7 +99392,7 @@
       0,
       -1,
       -1,
-      1,
+      0,
       -1
     ],
     "result": {
@@ -93044,74 +99577,6 @@
     ],
     "result": {
       "id": "WEREWOLF_LEGGINGS",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "FISH_BAIT",
-        "count": 1
-      },
-      {
-        "id": "LIGHT_BAIT",
-        "count": 1
-      },
-      {
-        "id": "DARK_BAIT",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      -1,
-      -1,
-      -1,
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      -1
-    ],
-    "result": {
-      "id": "WHALE_BAIT",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "RAW_FISH",
-        "count": 4
-      },
-      {
-        "id": "INK_SACK",
-        "count": 1
-      },
-      {
-        "id": "RAW_FISH:1",
-        "count": 1
-      },
-      {
-        "id": "PRISMARINE_CRYSTALS",
-        "count": 2
-      }
-    ],
-    "pattern": [
-      -1,
-      -1,
-      0,
-      1,
-      2,
-      -1,
-      -1,
-      3,
-      -1
-    ],
-    "result": {
-      "id": "WHALE_BAIT",
       "count": 1
     }
   },
@@ -94379,6 +100844,258 @@
     ],
     "time": 1800,
     "coins": 50000
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "FIGSTONE",
+        "count": 32
+      },
+      {
+        "id": "RED_CLAW_EGG",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 16
+      },
+      {
+        "id": "MASTIFF_BOOTS",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      5,
+      0
+    ],
+    "result": {
+      "id": "WOLFHOUND_BOOTS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "FIGSTONE",
+        "count": 32
+      },
+      {
+        "id": "RED_CLAW_EGG",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 16
+      },
+      {
+        "id": "MASTIFF_CHESTPLATE",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      5,
+      0
+    ],
+    "result": {
+      "id": "WOLFHOUND_CHESTPLATE",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "FIGSTONE",
+        "count": 32
+      },
+      {
+        "id": "RED_CLAW_EGG",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 16
+      },
+      {
+        "id": "MASTIFF_HELMET",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      5,
+      0
+    ],
+    "result": {
+      "id": "WOLFHOUND_HELMET",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "FIGSTONE",
+        "count": 32
+      },
+      {
+        "id": "RED_CLAW_EGG",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 8
+      },
+      {
+        "id": "ENCHANTED_GOLD_BLOCK",
+        "count": 16
+      },
+      {
+        "id": "MASTIFF_LEGGINGS",
+        "count": 1
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 64
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      5,
+      0
+    ],
+    "result": {
+      "id": "WOLFHOUND_LEGGINGS",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "ENCHANTED_BONE_BLOCK",
+        "count": 1
+      },
+      {
+        "id": "STRONG_WOLF_CATALYST",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 1
+      },
+      {
+        "id": "WOLF_RING",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      0,
+      2,
+      3,
+      2,
+      0,
+      2,
+      0
+    ],
+    "result": {
+      "id": "WOLF_ARTIFACT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "FIGSTONE",
+        "count": 4
+      },
+      {
+        "id": "GOLDEN_TOOTH",
+        "count": 16
+      },
+      {
+        "id": "INK_SACK:3",
+        "count": 1
+      },
+      {
+        "id": "ENCHANTED_IRON_BLOCK",
+        "count": 4
+      },
+      {
+        "id": "RED_CLAW_EGG",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      0,
+      -1,
+      1,
+      2,
+      1,
+      3,
+      4,
+      3
+    ],
+    "result": {
+      "id": "WOLF_REPELLENT",
+      "count": 1
+    }
   },
   {
     "type": "crafting",
@@ -96926,82 +103643,7 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 50000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_FARMING_SKILL_BOOST_COMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_FISHING_SKILL_BOOST_COMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_MINING_SKILL_BOOST_COMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60000
+        "count": 1000
       }
     ],
     "result": {
@@ -97020,7 +103662,7 @@
       }
     ],
     "result": {
-      "id": "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON",
+      "id": "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON",
       "count": 1
     }
   },
@@ -97031,11 +103673,11 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 500000
+        "count": 1000
       }
     ],
     "result": {
-      "id": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
+      "id": "PET_ITEM_FARMING_SKILL_BOOST_COMMON",
       "count": 1
     }
   },
@@ -97046,7 +103688,67 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 750000
+        "count": 1000
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_FISHING_SKILL_BOOST_COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ZOG_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1000
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_MINING_SKILL_BOOST_COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ZOG_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1000
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ZOG_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1000
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_ALL_SKILLS_BOOST_COMMON",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "ZOG_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 100000
       }
     ],
     "result": {
@@ -97061,7 +103763,7 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 750000
+        "count": 100000
       }
     ],
     "result": {
@@ -97076,22 +103778,7 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 1000000
-      }
-    ],
-    "result": {
-      "id": "PET_ITEM_HARDENED_SCALES_UNCOMMON",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ZOG_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1000000
+        "count": 100000
       }
     ],
     "result": {
@@ -97106,7 +103793,7 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 5000000
+        "count": 1000000
       }
     ],
     "result": {
