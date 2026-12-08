@@ -62203,13 +62203,6 @@
   },
   {
     "type": "mob",
-    "id": "MASTER_TACTICIAN_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Master_Tactician"
-    }
-  },
-  {
-    "type": "mob",
     "id": "MASTER_TAO_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Master_Tao"
@@ -63564,6 +63557,13 @@
     "id": "SCORPIUS_LAWYER_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Lawyer"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "SCORPIUS_SPECIAL_MAYOR",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scorpius"
     }
   },
   {

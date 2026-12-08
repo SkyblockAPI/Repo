@@ -4401,6 +4401,14 @@
             "maxAmount": 1
           },
           {
+            "type": "enchantment",
+            "id": "VICIOUS",
+            "level": 3,
+            "chance": 0.005,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
             "id": "DYE_CYCLAMEN",
             "chance": 0.000004,
             "minAmount": 1,
@@ -15630,6 +15638,14 @@
             "maxAmount": 1
           },
           {
+            "type": "enchantment",
+            "id": "PROTECTION",
+            "level": 7,
+            "chance": 0.002,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
             "id": "PET_ITEM_TIER_BOOST_DROP",
             "chance": 0.002,
             "minAmount": 1,
@@ -24155,11 +24171,11 @@
   "GUSTAVE_NPC": {
     "island": "foraging_1",
     "position": {
-      "x": -385,
-      "y": 90,
-      "z": 56
+      "x": -364,
+      "y": 89,
+      "z": 44
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NmYWZlNmY1MDE0YzUyYzBlOTczNTkyOTg0OTA2YWUxZDE5ZTgxMDVlMmRjZmQ3ZWFjYmUwMWVmODdjZTMyMGMifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZmU2ZjUwMTRjNTJjMGU5NzM1OTI5ODQ5MDZhZTFkMTllODEwNWUyZGNmZDdlYWNiZTAxZWY4N2NlMzIwYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjA2YWZmNzZmYjkyYWNhYmI0ZWU0NDU4NGMyODMxNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjQzODA2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -24179,7 +24195,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NmYWZlNmY1MDE0YzUyYzBlOTczNTkyOTg0OTA2YWUxZDE5ZTgxMDVlMmRjZmQ3ZWFjYmUwMWVmODdjZTMyMGMifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZhZmU2ZjUwMTRjNTJjMGU5NzM1OTI5ODQ5MDZhZTFkMTllODEwNWUyZGNmZDdlYWNiZTAxZWY4N2NlMzIwYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjA2YWZmNzZmYjkyYWNhYmI0ZWU0NDU4NGMyODMxNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjQzODA2fQ=="
             }
           ]
         }
@@ -27602,6 +27618,14 @@
             "maxAmount": 1
           },
           {
+            "type": "enchantment",
+            "id": "SHARPNESS",
+            "level": 7,
+            "chance": 0.0005,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
             "id": "DYE_FLAME",
             "chance": 0.000004,
             "minAmount": 1,
@@ -28717,11 +28741,11 @@
   "JOYFUL_VIKING_NPC": {
     "island": "foraging_1",
     "position": {
-      "x": -359,
-      "y": 93,
-      "z": 76
+      "x": -336,
+      "y": 92,
+      "z": 73
     },
-    "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDk2N2IyNzRkZGNmZGQyYWNmNmQ2ZmZkNGZkMjMyYjgyMGY3YmEyMzQzNjNiODk0NjBjMmMxNDExMjU2MjcifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzRkOGZiNGQ0NmIyMmE0ODhiNTBmZjcyMTc5MWRmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjI4OTI2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -28741,13 +28765,8 @@
           "properties": [
             {
               "name": "textures",
-              "value": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDk2N2IyNzRkZGNmZGQyYWNmNmQ2ZmZkNGZkMjMyYjgyMGY3YmEyMzQzNjNiODk0NjBjMmMxNDExMjU2MjcifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzRkOGZiNGQ0NmIyMmE0ODhiNTBmZjcyMTc5MWRmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjI4OTI2fQ=="
             }
-          ]
-        },
-        "minecraft:tooltip_display": {
-          "hidden_components": [
-            "minecraft:dyed_color"
           ]
         }
       }
@@ -33148,6 +33167,14 @@
             "chance": 0.000004,
             "minAmount": 1,
             "maxAmount": 1
+          },
+          {
+            "type": "enchantment",
+            "id": "COUNTER_STRIKE",
+            "level": 5,
+            "chance": 0.005,
+            "minAmount": 1,
+            "maxAmount": 1
           }
         ]
       }
@@ -34365,7 +34392,7 @@
       "y": 110,
       "z": 29
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0M2JlZTdkMDA2MzUyMDk0YmUzYjhkMzMzNmU0YjMzNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjcxOTM5fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0NGJmODIyN2U5YTAyYTkyYmNmMTc5OGNjMzY1ZDcyMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzE4OTczfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -34385,54 +34412,13 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0M2JlZTdkMDA2MzUyMDk0YmUzYjhkMzMzNmU0YjMzNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjcxOTM5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0NGJmODIyN2U5YTAyYTkyYmNmMTc5OGNjMzY1ZDcyMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzE4OTczfQ=="
             }
           ]
         }
       }
     },
     "name": "Master Tactician Funk",
-    "type": "NPC"
-  },
-  "MASTER_TACTICIAN_NPC": {
-    "island": "foraging_1",
-    "position": {
-      "x": -463,
-      "y": 112,
-      "z": -16
-    },
-    "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSJ9fX0=",
-    "itemId": "minecraft:player_head",
-    "item": {
-      "id": "minecraft:player_head",
-      "components": {
-        "minecraft:custom_data": {
-          "id": "MASTER_TACTICIAN_NPC"
-        },
-        "minecraft:custom_name": {
-          "text": "§9Master Tactician (NPC)"
-        },
-        "minecraft:lore": [
-          {
-            "text": ""
-          }
-        ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJiN2FjYmZhOTMwOGEyMmU3NTA2YTM2YmNjYWZkMDE2MGFmYTBkNTAwODE4ZWZlZTlmYTk4MzUyMTRjMTRmYSJ9fX0="
-            }
-          ]
-        },
-        "minecraft:tooltip_display": {
-          "hidden_components": [
-            "minecraft:dyed_color"
-          ]
-        }
-      }
-    },
-    "name": "Master Tactician",
     "type": "NPC"
   },
   "MASTER_TAO_NPC": {
@@ -34767,7 +34753,7 @@
       "y": 92,
       "z": 73
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNGUzYTI5NmQ2MjQyOTUxOTk1ZmZiMDk5YmNjZjcxYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjMwMjUyfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNjE2ODg4NDhkZTIyMmQ3ODM3OGY0MjdiNTQyNWU4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0NjMxNDg4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -34787,7 +34773,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNGUzYTI5NmQ2MjQyOTUxOTk1ZmZiMDk5YmNjZjcxYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MjMwMjUyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q1MTA0M2Q2YTE4ZmMwMTRmMjY0YjFlN2Q3ZmMxODMzYWZhOGNmNmNhMjlmMmI4ZjY5MWZkZjU0ZGFmZWZkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNjE2ODg4NDhkZTIyMmQ3ODM3OGY0MjdiNTQyNWU4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0NjMxNDg4fQ=="
             }
           ]
         }
@@ -36930,6 +36916,42 @@
         ]
       }
     ]
+  },
+  "MOLBERT_NPC": {
+    "island": "foraging_1",
+    "position": {
+      "x": -448,
+      "y": 120,
+      "z": -64
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjIwNzgzZTI3NDNiODk3NmIwMGY4MjdlZTI4MzY3NWQ3OTExMTQwYzk4Mjg0MjM5ZjZiYzFjOGRkMWQyN2M4MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1ZTFjNTE5ZGYzZWYyYmQ4OWNkOTRjMGZjMTZmNzU0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzgwMzgzfQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "MOLBERT_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Molbert (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjIwNzgzZTI3NDNiODk3NmIwMGY4MjdlZTI4MzY3NWQ3OTExMTQwYzk4Mjg0MjM5ZjZiYzFjOGRkMWQyN2M4MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1ZTFjNTE5ZGYzZWYyYmQ4OWNkOTRjMGZjMTZmNzU0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MzgwMzgzfQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Molbert",
+    "type": "NPC"
   },
   "MOLE_RIFT_NPC": {
     "island": "rift",
@@ -48195,7 +48217,7 @@
       "y": 45,
       "z": -105
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1Y2Q2NTllODI1ZmU4NzZjMjViMzAwMWQ3ZDA3MzQ4Njg5OTE5ODc5ODc3MjY4ZGIwODdlMzhiOGIwNTFkOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNDk5OTI3OTgwN2YyYTRlOTA1MDc5M2Y5NDhkYjdmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MDgxNjIyODE0fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1Y2Q2NTllODI1ZmU4NzZjMjViMzAwMWQ3ZDA3MzQ4Njg5OTE5ODc5ODc3MjY4ZGIwODdlMzhiOGIwNTFkOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0YjkxMDMzNWM3N2IyZjUyYWNmY2ZjZjFhNTBhMjg3MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg4NTExMTQyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -48204,24 +48226,24 @@
           "id": "SCORPIUS_LAWYER_NPC"
         },
         "minecraft:custom_name": {
-          "text": "§9Scorpius' Lawyer (NPC)"
+          "text": "§9Scorpius' Ex-Lawyer (NPC)"
         },
         "minecraft:lore": [
           {
-            "text": ""
+            "text": "§8Disgraced Lawyer."
           }
         ],
         "minecraft:profile": {
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1Y2Q2NTllODI1ZmU4NzZjMjViMzAwMWQ3ZDA3MzQ4Njg5OTE5ODc5ODc3MjY4ZGIwODdlMzhiOGIwNTFkOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNDk5OTI3OTgwN2YyYTRlOTA1MDc5M2Y5NDhkYjdmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2MDgxNjIyODE0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk1Y2Q2NTllODI1ZmU4NzZjMjViMzAwMWQ3ZDA3MzQ4Njg5OTE5ODc5ODc3MjY4ZGIwODdlMzhiOGIwNTFkOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0YjkxMDMzNWM3N2IyZjUyYWNmY2ZjZjFhNTBhMjg3MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg4NTExMTQyfQ=="
             }
           ]
         }
       }
     },
-    "name": "Scorpius' Lawyer",
+    "name": "Scorpius' Ex-Lawyer",
     "type": "NPC"
   },
   "SCORPIUS_SPECIAL_MAYOR": {
@@ -48244,34 +48266,7 @@
         },
         "minecraft:lore": [
           {
-            "text": "§7Currently on trial for:"
-          },
-          {
-            "text": "§8- §7Bribery of §aPublic Officials"
-          },
-          {
-            "text": "§8- §7Bribery of §bPlayers"
-          },
-          {
-            "text": "§8- §7Bribery of §6Pets"
-          },
-          {
-            "text": "§8- §7Embezzlement of §bCommunity Center§7 Funds"
-          },
-          {
-            "text": "§8- §7Excessive Distribution of §bContact Details"
-          },
-          {
-            "text": "§8- §7Voter Fraud"
-          },
-          {
-            "text": "§8- §7Operation of §dIllegal Auctions"
-          },
-          {
-            "text": "§8- §7Unnecessary Withholding of §oVarious §7Assets"
-          },
-          {
-            "text": "§8- §7General Untidiness of the §bColosseum§7, now removed."
+            "text": "§8Found §c§lGUILTY §8by §bThe People of SkyBlock§8."
           }
         ],
         "minecraft:profile": {
@@ -55240,6 +55235,14 @@
             "maxAmount": 1
           },
           {
+            "type": "enchantment",
+            "id": "POWER",
+            "level": 7,
+            "chance": 0.01,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
             "id": "ASPECT_OF_THE_DRAGON",
             "chance": 0.03,
             "minAmount": 1,
@@ -60830,11 +60833,11 @@
   "VANESSA_NPC": {
     "island": "foraging_1",
     "position": {
-      "x": -312,
-      "y": 84,
-      "z": -70
+      "x": -305,
+      "y": 76,
+      "z": -80
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ5ZTI5NzljOGUyYzU4ODk4YzI3NzRiMzY2OWVhNGExYjI5NzY3ZmNkYzJkZDU5MzdlYzBjZjBkYTNhOGZiNjcifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDllMjk3OWM4ZTJjNTg4OThjMjc3NGIzNjY5ZWE0YTFiMjk3NjdmY2RjMmRkNTkzN2VjMGNmMGRhM2E4ZmI2NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTNmZGM4YmQxMzgyMDc3YjNiM2UyMzNiY2Q2ODEzYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjU4NTMwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -60854,7 +60857,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ5ZTI5NzljOGUyYzU4ODk4YzI3NzRiMzY2OWVhNGExYjI5NzY3ZmNkYzJkZDU5MzdlYzBjZjBkYTNhOGZiNjcifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDllMjk3OWM4ZTJjNTg4OThjMjc3NGIzNjY5ZWE0YTFiMjk3NjdmY2RjMmRkNTkzN2VjMGNmMGRhM2E4ZmI2NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTNmZGM4YmQxMzgyMDc3YjNiM2UyMzNiY2Q2ODEzYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2Njg0MjU4NTMwfQ=="
             }
           ]
         }
@@ -61591,6 +61594,14 @@
             "maxAmount": 1
           },
           {
+            "type": "enchantment",
+            "id": "BIG_BRAIN",
+            "level": 3,
+            "chance": 0.0025,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
             "id": "DYE_BYZANTIUM",
             "chance": 0.000004,
             "minAmount": 1,
@@ -61745,6 +61756,14 @@
           {
             "id": "POCKET_ESPRESSO_MACHINE",
             "chance": 0.005,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
+            "type": "enchantment",
+            "id": "BIG_BRAIN",
+            "level": 3,
+            "chance": 0.0025,
             "minAmount": 1,
             "maxAmount": 1
           },

@@ -3399,6 +3399,26 @@
   },
   {
     "type": "shop",
+    "npc": "ARCHIE_NPC",
+    "inputs": [
+      {
+        "id": "ESSENCE_SAFARI",
+        "count": 10000
+      },
+      {
+        "id": "HELIXIS",
+        "count": 16
+      }
+    ],
+    "result": {
+      "type": "enchantment",
+      "id": "GROWTH",
+      "level": 7,
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
     "npc": "ARGOFAY_BUGHUNTER_RIFT_NPC",
     "inputs": [
       {
@@ -51595,7 +51615,7 @@
   },
   {
     "type": "shop",
-    "npc": "MASTER_TACTICIAN_NPC",
+    "npc": "MASTER_TACTICIAN_FUNK_NPC",
     "inputs": [
       {
         "type": "currency",
@@ -51610,7 +51630,7 @@
   },
   {
     "type": "shop",
-    "npc": "MASTER_TACTICIAN_NPC",
+    "npc": "MASTER_TACTICIAN_FUNK_NPC",
     "inputs": [
       {
         "id": "ENCHANTED_OAK_LOG",
