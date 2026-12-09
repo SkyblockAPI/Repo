@@ -283964,7 +283964,7 @@
           "text": "§4 Bloodfrenzy §7and interrupting its §cHowl"
         },
         {
-          "text": "§7ability. Deals §c309,000 §7damage increased by §c25%"
+          "text": "§7ability. Deals §c300,000 §7damage increased by §c25%"
         },
         {
           "text": "§7per §4 Bloodfrenzy §7stack removed."
@@ -344019,6 +344019,71 @@
     }
   },
   {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "SOUL_CAVE_PORTAL"
+      },
+      "minecraft:custom_name": {
+        "text": "§fPortal to the Soul Cave"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Placing this item on your private"
+        },
+        {
+          "text": "§7island will create a portal to the"
+        },
+        {
+          "text": "§bSoul Cave§7 for you to use whenever"
+        },
+        {
+          "text": "§7you want!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8The portal will spawn facing you on"
+        },
+        {
+          "text": "§8the block you click on."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§f§lCOMMON PORTAL"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE1MDY4NTM1MiwKICAicHJvZmlsZUlkIiA6ICJjMmQzMjU1N2JhZjc0NmY3ODgyMjFlYzM5MWYxZjg1OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMb3JlbVFBUSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZjY5NTcxMjkyMGJjMjlkODdiODkwMWI1NWU1MjdmMDRmZmNiZGI3YTM5ODZjNDEyZmMyODgxNTc1ZDU0ODMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
     "id": "minecraft:birch_sapling",
     "components": {
       "minecraft:custom_data": {
@@ -348002,6 +348067,71 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "SPIRIT_CAVE_PORTAL"
+      },
+      "minecraft:custom_name": {
+        "text": "§fPortal to the Spirit Cave"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Placing this item on your private"
+        },
+        {
+          "text": "§7island will create a portal to the"
+        },
+        {
+          "text": "§bSpirit Cave§7 for you to use whenever"
+        },
+        {
+          "text": "§7you want!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8The portal will spawn facing you on"
+        },
+        {
+          "text": "§8the block you click on."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§f§lCOMMON PORTAL"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE1MDY4NjEwNywKICAicHJvZmlsZUlkIiA6ICIzNDY4Y2VjMWFlOTY0YWRmYWQyNjEzMGEwZGQ0NjRkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdXJlZWxta18iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTk2OWYyNGQ0MGI5ZWMwMGYwM2UwNWRmODM2MjQyM2I1YmRjN2I2Y2RlZDUwOWRhYzk2Y2I3OWUwOTU5NzViZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:common"
     }
   },
   {

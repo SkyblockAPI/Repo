@@ -4333,6 +4333,14 @@
   {
     "type": "item",
     "id": "BLOOD_INJECTOR",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blood_Injector"
     }
@@ -4595,10 +4603,9 @@
     "id": "BOOTS_OF_THE_PACK",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Wolf Slayer 6",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 6
       }
     ],
     "wiki": {
@@ -7483,10 +7490,9 @@
     "id": "CHESTPLATE_OF_THE_PACK",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Wolf Slayer 6",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 6
       }
     ],
     "wiki": {
@@ -13159,10 +13165,9 @@
     "id": "EDIBLE_MACE",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Wolf Slayer 5",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 5
       }
     ],
     "wiki": {
@@ -17171,6 +17176,14 @@
   {
     "type": "item",
     "id": "ETHOLOGIST_ARTIFACT",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Wolf Slayer 8",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Artifact"
     }
@@ -23154,6 +23167,14 @@
   {
     "type": "item",
     "id": "GOLDEN_TOOTH",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Wolf Slayer 2",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golden_Tooth"
     }
@@ -25356,10 +25377,9 @@
     "id": "HELMET_OF_THE_PACK",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Wolf Slayer 6",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 6
       }
     ],
     "wiki": {
@@ -26338,8 +26358,8 @@
     "id": "HUNTER_RING",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Wolf Slayer 8",
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -26353,10 +26373,9 @@
     "id": "HUNTER_TALISMAN",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Wolf Slayer 7",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 7
       }
     ],
     "wiki": {
@@ -29653,8 +29672,8 @@
     "id": "LARGE_SLAYER_SACK",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Wolf Slayer 7",
+        "level": 2,
+        "rawString": "Wolf Slayer 2",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -30088,10 +30107,9 @@
     "id": "LEGGINGS_OF_THE_PACK",
     "requirements": [
       {
-        "level": 6,
-        "rawString": "Wolf Slayer 6",
         "type": "slayer",
-        "name": "Wolf"
+        "name": "Wolf",
+        "level": 6
       }
     ],
     "wiki": {
@@ -31592,8 +31610,8 @@
     "id": "MASTIFF_BOOTS",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Wolf Slayer 4",
+        "level": 5,
+        "rawString": "Wolf Slayer 5",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -31607,8 +31625,8 @@
     "id": "MASTIFF_CHESTPLATE",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Wolf Slayer 4",
+        "level": 5,
+        "rawString": "Wolf Slayer 5",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -31622,8 +31640,8 @@
     "id": "MASTIFF_HELMET",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Wolf Slayer 4",
+        "level": 5,
+        "rawString": "Wolf Slayer 5",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -31637,8 +31655,8 @@
     "id": "MASTIFF_LEGGINGS",
     "requirements": [
       {
-        "level": 4,
-        "rawString": "Wolf Slayer 4",
+        "level": 5,
+        "rawString": "Wolf Slayer 5",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -32742,15 +32760,6 @@
   {
     "type": "item",
     "id": "MINING_1_PORTAL",
-    "requirements": [
-      {
-        "level": 4,
-        "rawString": "Gold Ingot IV",
-        "type": "collection",
-        "name": "Gold Ingot",
-        "id": "GOLD_INGOT"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Gold_Mine"
     }
@@ -32765,15 +32774,6 @@
   {
     "type": "item",
     "id": "MINING_2_PORTAL",
-    "requirements": [
-      {
-        "level": 3,
-        "rawString": "Diamond III",
-        "type": "collection",
-        "name": "Diamond",
-        "id": "DIAMOND"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Deep_Caverns"
     }
@@ -40276,8 +40276,8 @@
     "id": "PLASMAFLUX_POWER_ORB",
     "requirements": [
       {
-        "level": 7,
-        "rawString": "Wolf Slayer 7",
+        "level": 8,
+        "rawString": "Wolf Slayer 8",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -46050,9 +46050,10 @@
     "id": "SHAMAN_SWORD",
     "requirements": [
       {
+        "level": 4,
+        "rawString": "Wolf Slayer 4",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 3
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -47210,6 +47211,14 @@
   {
     "type": "item",
     "id": "SLAYER_PROMOTION",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Wolf Slayer 6",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Slayer_Promotion"
     }
@@ -48597,6 +48606,13 @@
   },
   {
     "type": "item",
+    "id": "SOUL_CAVE_PORTAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Portals"
+    }
+  },
+  {
+    "type": "item",
     "id": "SOUL_ESOWARD",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Soul_Esoward"
@@ -49247,6 +49263,13 @@
     "id": "SPIRIT_BONE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Bone"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPIRIT_CAVE_PORTAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Portals"
     }
   },
   {
@@ -51927,6 +51950,14 @@
   {
     "type": "item",
     "id": "SVEN_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Wolf Slayer 4",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
     }
@@ -54956,6 +54987,14 @@
   {
     "type": "item",
     "id": "VENGEFUL_MONARCH_GLOVES",
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Wolf Slayer 8",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace"
     }
@@ -56699,6 +56738,14 @@
   {
     "type": "item",
     "id": "WOLFHOUND_BOOTS",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Boots"
     }
@@ -56706,6 +56753,14 @@
   {
     "type": "item",
     "id": "WOLFHOUND_CHESTPLATE",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Chestplate"
     }
@@ -56713,6 +56768,14 @@
   {
     "type": "item",
     "id": "WOLFHOUND_HELMET",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Helmet"
     }
@@ -56720,6 +56783,14 @@
   {
     "type": "item",
     "id": "WOLFHOUND_LEGGINGS",
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Leggings"
     }
@@ -56756,6 +56827,14 @@
   {
     "type": "item",
     "id": "WOLF_REPELLENT",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Wolf Slayer 6",
+        "type": "slayer",
+        "name": "Wolf"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Repellent"
     }

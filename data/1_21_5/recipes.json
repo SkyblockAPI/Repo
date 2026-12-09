@@ -39689,7 +39689,7 @@
     "keys": [
       {
         "id": "ENCHANTED_DARK_OAK_LOG",
-        "count": 64
+        "count": 16
       }
     ],
     "pattern": [
@@ -39713,7 +39713,7 @@
     "keys": [
       {
         "id": "ENCHANTED_DARK_OAK_LOG",
-        "count": 64
+        "count": 16
       }
     ],
     "pattern": [
@@ -39737,7 +39737,7 @@
     "keys": [
       {
         "id": "ENCHANTED_DARK_OAK_LOG",
-        "count": 64
+        "count": 16
       }
     ],
     "pattern": [
@@ -39761,7 +39761,7 @@
     "keys": [
       {
         "id": "ENCHANTED_DARK_OAK_LOG",
-        "count": 64
+        "count": 16
       }
     ],
     "pattern": [
@@ -54113,38 +54113,6 @@
       },
       {
         "id": "GOLDEN_TOOTH",
-        "count": 8
-      },
-      {
-        "id": "RADIANT_POWER_ORB",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      0,
-      1,
-      0,
-      1,
-      2,
-      1,
-      0,
-      1,
-      0
-    ],
-    "result": {
-      "id": "MANA_FLUX_POWER_ORB",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "ENCHANTED_LAPIS_LAZULI_BLOCK",
-        "count": 1
-      },
-      {
-        "id": "GOLDEN_TOOTH",
         "count": 4
       },
       {
@@ -56634,70 +56602,6 @@
     ],
     "result": {
       "id": "MINE_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "IRON_ORE",
-        "count": 16
-      },
-      {
-        "id": "GOLD_ORE",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_ENDER_PEARL",
-        "count": 16
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      1,
-      1,
-      1
-    ],
-    "result": {
-      "id": "MINING_1_PORTAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "REDSTONE_BLOCK",
-        "count": 16
-      },
-      {
-        "id": "LAPIS_BLOCK",
-        "count": 16
-      },
-      {
-        "id": "ENDER_PEARL",
-        "count": 16
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      1,
-      1,
-      1
-    ],
-    "result": {
-      "id": "MINING_2_PORTAL",
       "count": 1
     }
   },
@@ -77925,8 +77829,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "GOLDEN_TOOTH",
-        "count": 2
+        "id": "WOLF_TOOTH",
+        "count": 12
       },
       {
         "id": "ENCHANTED_IRON",
@@ -87837,35 +87741,27 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_SULPHUR_CUBE",
-        "count": 4
-      },
-      {
         "id": "ANNIHILATION_CLOAK",
         "count": 1
       },
       {
-        "id": "INFERNO_FRAGMENT",
-        "count": 4
-      },
-      {
-        "id": "INFERNO_VERTEX",
-        "count": 4
-      },
-      {
         "id": "MOLTEN_POWDER",
         "count": 64
+      },
+      {
+        "id": "INFERNO_FRAGMENT",
+        "count": 10
       }
     ],
     "pattern": [
+      -1,
       0,
+      -1,
       1,
-      0,
+      -1,
+      1,
       2,
-      3,
-      2,
-      2,
-      4,
+      -1,
       2
     ],
     "result": {
@@ -87878,11 +87774,11 @@
     "keys": [
       {
         "id": "VOIDGLOOM_FRAGMENT",
-        "count": 8
+        "count": 9
       },
       {
         "id": "NULL_OVOID",
-        "count": 32
+        "count": 64
       },
       {
         "id": "ATOMSPLIT_KATANA",
@@ -87910,7 +87806,7 @@
     "keys": [
       {
         "id": "REVENANT_FRAGMENT",
-        "count": 8
+        "count": 9
       },
       {
         "id": "REVENANT_VISCERA",
@@ -88293,16 +88189,12 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "MOLTEN_POWDER",
-        "count": 32
-      },
-      {
-        "id": "INFERNO_VERTEX",
-        "count": 8
-      },
-      {
         "id": "INFERNO_FRAGMENT",
-        "count": 8
+        "count": 9
+      },
+      {
+        "id": "MOLTEN_POWDER",
+        "count": 64
       },
       {
         "id": "HEARTFIRE_DAGGER",
@@ -88314,11 +88206,11 @@
       0,
       -1,
       -1,
-      1,
+      0,
       -1,
+      1,
       2,
-      3,
-      2
+      1
     ],
     "result": {
       "id": "STARRED_HEARTFIRE_DAGGER",
@@ -88329,16 +88221,12 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "MOLTEN_POWDER",
-        "count": 32
-      },
-      {
-        "id": "INFERNO_VERTEX",
-        "count": 8
-      },
-      {
         "id": "INFERNO_FRAGMENT",
-        "count": 8
+        "count": 9
+      },
+      {
+        "id": "MOLTEN_POWDER",
+        "count": 64
       },
       {
         "id": "HEARTMAW_DAGGER",
@@ -88350,11 +88238,11 @@
       0,
       -1,
       -1,
-      1,
+      0,
       -1,
+      1,
       2,
-      3,
-      2
+      1
     ],
     "result": {
       "id": "STARRED_HEARTMAW_DAGGER",
@@ -88538,11 +88426,11 @@
     "keys": [
       {
         "id": "SVEN_FRAGMENT",
-        "count": 8
+        "count": 9
       },
       {
         "id": "GOLDEN_TOOTH",
-        "count": 12
+        "count": 64
       },
       {
         "id": "POOCH_SWORD",
@@ -89209,12 +89097,12 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_GOLD_BLOCK",
-        "count": 32
+        "id": "SVEN_FRAGMENT",
+        "count": 10
       },
       {
-        "id": "SVEN_FRAGMENT",
-        "count": 8
+        "id": "GOLDEN_TOOTH",
+        "count": 64
       },
       {
         "id": "VENGEFUL_MONARCH_GLOVES",
@@ -89226,10 +89114,10 @@
       -1,
       0,
       1,
-      2,
-      1,
       -1,
       1,
+      -1,
+      2,
       -1
     ],
     "result": {
@@ -89310,11 +89198,11 @@
     "keys": [
       {
         "id": "SVEN_FRAGMENT",
-        "count": 2
+        "count": 1
       },
       {
-        "id": "FIGSTONE",
-        "count": 4
+        "id": "GOLDEN_TOOTH",
+        "count": 8
       },
       {
         "id": "WOLFHOUND_BOOTS",
@@ -89325,9 +89213,9 @@
       0,
       1,
       0,
-      0,
+      1,
       2,
-      0,
+      1,
       0,
       1,
       0
@@ -89342,11 +89230,11 @@
     "keys": [
       {
         "id": "SVEN_FRAGMENT",
-        "count": 2
+        "count": 1
       },
       {
-        "id": "FIGSTONE",
-        "count": 4
+        "id": "GOLDEN_TOOTH",
+        "count": 8
       },
       {
         "id": "WOLFHOUND_CHESTPLATE",
@@ -89357,9 +89245,9 @@
       0,
       1,
       0,
-      0,
+      1,
       2,
-      0,
+      1,
       0,
       1,
       0
@@ -89374,11 +89262,11 @@
     "keys": [
       {
         "id": "SVEN_FRAGMENT",
-        "count": 2
+        "count": 1
       },
       {
-        "id": "FIGSTONE",
-        "count": 4
+        "id": "GOLDEN_TOOTH",
+        "count": 8
       },
       {
         "id": "WOLFHOUND_HELMET",
@@ -89389,9 +89277,9 @@
       0,
       1,
       0,
-      0,
+      1,
       2,
-      0,
+      1,
       0,
       1,
       0
@@ -89406,11 +89294,11 @@
     "keys": [
       {
         "id": "SVEN_FRAGMENT",
-        "count": 2
+        "count": 1
       },
       {
-        "id": "FIGSTONE",
-        "count": 4
+        "id": "GOLDEN_TOOTH",
+        "count": 8
       },
       {
         "id": "WOLFHOUND_LEGGINGS",
@@ -89421,9 +89309,9 @@
       0,
       1,
       0,
-      0,
+      1,
       2,
-      0,
+      1,
       0,
       1,
       0
