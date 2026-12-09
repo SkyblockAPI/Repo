@@ -10193,9 +10193,8 @@
         "level": 1,
         "literal_level": "I",
         "lore": [
-          "§bPet Luck I §f(3:00)",
-          "§7Gain §a+5% §7chance to find pets and",
-          "§7craft higher tier pets.",
+          "§bPet Growth I §f(3:00)",
+          "§7Gain §d+2.5 Pet Growth§7.",
           "",
           "§f§lCOMMON"
         ],
@@ -10216,20 +10215,14 @@
               "potion_type": "POTION"
             },
             "minecraft:custom_name": {
-              "text": "§fPet Luck I Potion"
+              "text": "§fPet Growth I Potion"
             },
             "minecraft:lore": [
               {
-                "text": ""
+                "text": "§bPet Growth I §f(3:00)"
               },
               {
-                "text": "§bPet Luck I §f(3:00)"
-              },
-              {
-                "text": "§7Gain §a+5% §7chance to find pets and"
-              },
-              {
-                "text": "§7craft higher tier pets."
+                "text": "§7Gain §d+2.5 Pet Growth§7."
               },
               {
                 "text": ""
@@ -10271,9 +10264,8 @@
         "level": 2,
         "literal_level": "II",
         "lore": [
-          "§bPet Luck II §f(3:00)",
-          "§7Gain §a+10% §7chance to find pets and",
-          "§7craft higher tier pets.",
+          "§bPet Growth II §f(3:00)",
+          "§7Gain §d+5 Pet Growth§7.",
           "",
           "§f§lCOMMON"
         ],
@@ -10294,20 +10286,14 @@
               "potion_type": "POTION"
             },
             "minecraft:custom_name": {
-              "text": "§fPet Luck II Potion"
+              "text": "§fPet Growth II Potion"
             },
             "minecraft:lore": [
               {
-                "text": ""
+                "text": "§bPet Growth II §f(3:00)"
               },
               {
-                "text": "§bPet Luck II §f(3:00)"
-              },
-              {
-                "text": "§7Gain §a+10% §7chance to find pets and"
-              },
-              {
-                "text": "§7craft higher tier pets."
+                "text": "§7Gain §d+5 Pet Growth§7."
               },
               {
                 "text": ""
@@ -10350,9 +10336,8 @@
         "level": 3,
         "literal_level": "III",
         "lore": [
-          "§bPet Luck III §f(3:00)",
-          "§7Gain §a+15% §7chance to find pets and",
-          "§7craft higher tier pets.",
+          "§bPet Growth III §f(3:00)",
+          "§7Gain §d+7.5 Pet Growth§7.",
           "",
           "§a§lUNCOMMON"
         ],
@@ -10373,20 +10358,14 @@
               "potion_type": "POTION"
             },
             "minecraft:custom_name": {
-              "text": "§aPet Luck III Potion"
+              "text": "§aPet Growth III Potion"
             },
             "minecraft:lore": [
               {
-                "text": ""
+                "text": "§bPet Growth III §f(3:00)"
               },
               {
-                "text": "§bPet Luck III §f(3:00)"
-              },
-              {
-                "text": "§7Gain §a+15% §7chance to find pets and"
-              },
-              {
-                "text": "§7craft higher tier pets."
+                "text": "§7Gain §d+7.5 Pet Growth§7."
               },
               {
                 "text": ""
@@ -10429,9 +10408,8 @@
         "level": 4,
         "literal_level": "IV",
         "lore": [
-          "§bPet Luck IV §f(3:00)",
-          "§7Gain §a+20% §7chance to find pets and",
-          "§7craft higher tier pets.",
+          "§bPet Growth IV §f(3:00)",
+          "§7Gain §d+10 Pet Growth§7.",
           "",
           "§a§lUNCOMMON"
         ],
@@ -10452,20 +10430,14 @@
               "potion_type": "POTION"
             },
             "minecraft:custom_name": {
-              "text": "§aPet Luck IV Potion"
+              "text": "§aPet Growth IV Potion"
             },
             "minecraft:lore": [
               {
-                "text": ""
+                "text": "§bPet Growth IV §f(3:00)"
               },
               {
-                "text": "§bPet Luck IV §f(3:00)"
-              },
-              {
-                "text": "§7Gain §a+20% §7chance to find pets and"
-              },
-              {
-                "text": "§7craft higher tier pets."
+                "text": "§7Gain §d+10 Pet Growth§7."
               },
               {
                 "text": ""
@@ -10507,7 +10479,7 @@
     ],
     "type": "POTION",
     "internal_potion": "pet_luck",
-    "name": "Pet Luck",
+    "name": "Pet Growth",
     "vanilla_effect": "water"
   },
   "POTION_POISON": {

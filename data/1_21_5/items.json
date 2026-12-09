@@ -7929,7 +7929,7 @@
           "text": "§a§lUNCOMMON"
         }
       ],
-      "minecraft:item_model": "minecraft:recovery_compass",
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/anomaly_detector",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -72406,7 +72406,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -72453,7 +72453,7 @@
           "text": ""
         },
         {
-          "text": "§8§l* §8Soulbound §8§l*"
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
         },
         {
           "text": "§9§lRARE TRAVEL SCROLL"
@@ -72463,7 +72463,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -86926,7 +86926,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -105862,7 +105862,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "ENDLESS_BUSHEL"
@@ -105917,27 +105917,18 @@
           "text": "§a§lUNCOMMON PET ITEM"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/endless_bushel",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -118509,6 +118500,55 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "FELINE_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cFeline Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the top center section of"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_2",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:iron_sword",
     "components": {
       "minecraft:custom_data": {
@@ -126500,6 +126540,12 @@
       },
       "minecraft:lore": [
         {
+          "text": "§8Legacy Item"
+        },
+        {
+          "text": ""
+        },
+        {
           "text": "§7Place this minion and it will start"
         },
         {
@@ -126515,7 +126561,7 @@
           "text": ""
         },
         {
-          "text": "§7Time Between Actions: §a30s"
+          "text": "§7Time Between Actions: §a15s"
         },
         {
           "text": "§7Max Storage: §e960"
@@ -126525,6 +126571,21 @@
         },
         {
           "text": ""
+        },
+        {
+          "text": "§cThis item can be reclaimed! Use"
+        },
+        {
+          "text": "§e/reclaim §cto take back what's"
+        },
+        {
+          "text": "§crightfully yours!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
         },
         {
           "text": "§9§lRARE"
@@ -126542,7 +126603,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -132790,6 +132851,55 @@
     "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
+        "id": "FOOLS_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cFool's Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the bottom right section"
+        },
+        {
+          "text": "§7of plans for the construction of a"
+        },
+        {
+          "text": "§cGold Golem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_9",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
         "id": "FOOTPRINT_FOSSIL"
       },
       "minecraft:custom_name": {
@@ -132882,7 +132992,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -132939,7 +133049,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -153478,6 +153588,79 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "GOLD_GOLEM_PET_BLUEPRINT"
+      },
+      "minecraft:custom_name": {
+        "text": "§cGold Golem Pet Blueprint"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7A completed blueprint containing"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eGolemsmith Gertrude §7should know"
+        },
+        {
+          "text": "§7what to do with this."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Discoverer: §b[MVP§9+§b] Bentcheesee"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8Edition #1,756"
+        },
+        {
+          "text": "§8December 9, 2026"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL MEMENTO"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_full",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:golden_helmet",
     "components": {
       "minecraft:custom_data": {
@@ -163229,6 +163412,55 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "HEARTY_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cHearty Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the top right section of"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_3",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:leather_boots",
     "components": {
       "minecraft:custom_data": {
@@ -166500,6 +166732,55 @@
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:dyed_color"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "HIDDEN_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cHidden Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the top left section of"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_1",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:special"
@@ -172787,7 +173068,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTU5NjcxODk4OTIyNywKICAicHJvZmlsZUlkIiA6ICJiMGQ3MzJmZTAwZjc0MDdlOWU3Zjc0NjMwMWNkOThjYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJPUHBscyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zMzEyMDk0M2I1NWE5NzI4ZGQ2ZGYzOWZhNTFmZDU5Y2E1MTQ4NjlmZjM2OWIzOWUwMWFkMmVhZjgxNTg0MzAwIgogICAgfQogIH0KfQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE1MDY4NTIyMiwKICAicHJvZmlsZUlkIiA6ICI0YTQ1ZmY3NDM2Njk0YTNiYTc3OTdhYTgyN2IwNDM1NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhNSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mYTUzMzc2NjI4MjY2NTUyYWM1NDI3MWE5NTdjNjBkMjhjOWQ4YzkyMDcwOTk1ZmFjZWU0NWVlNDU3MTM0MmJkIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -172795,7 +173076,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -189664,7 +189945,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Found in the §eDojo§7."
+          "text": "§7Found in the  §eDojo§7."
         },
         {
           "text": ""
@@ -194200,6 +194481,57 @@
     }
   },
   {
+    "id": "minecraft:music_disc_wait",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "LAPIS_LEGACY_DISC"
+      },
+      "minecraft:custom_name": {
+        "text": "§9Gunpowder Mines Legacy Disc"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Place this inside a jukebox to play"
+        },
+        {
+          "text": "§7an ambient song!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6Ambient Caves"
+        },
+        {
+          "text": "§7  By ShinkoNet"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§9§lRARE"
+        }
+      ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:rare"
+    }
+  },
+  {
     "id": "minecraft:lapis_ore",
     "components": {
       "minecraft:custom_data": {
@@ -197844,6 +198176,55 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "LEAFY_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cLeafy Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the middle left section of"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_4",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
     }
   },
   {
@@ -215000,7 +215381,7 @@
           "text": "§7is dependent on the price paid for it"
         },
         {
-          "text": "§7at the §5Dark Auction§7!"
+          "text": "§7at the  §5Dark Auction§7!"
         },
         {
           "text": "§7The maximum bonus of this item is"
@@ -216389,7 +216770,18 @@
       ],
       "minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:dyed_color"
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:rare"
@@ -236948,7 +237340,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -279868,13 +280260,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -306225,6 +306615,55 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "RESONATING_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cResonating Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the bottom left section of"
+        },
+        {
+          "text": "§7plans for the construction of a §cGold"
+        },
+        {
+          "text": "§cGolem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_7",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
@@ -306438,6 +306877,71 @@
           "minecraft:painting/variant",
           "minecraft:potion_contents",
           "minecraft:stored_enchantments",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "RESTLESS_CAVE_PORTAL"
+      },
+      "minecraft:custom_name": {
+        "text": "§fPortal to the Restless Cave"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Placing this item on your private"
+        },
+        {
+          "text": "§7island will create a portal to the"
+        },
+        {
+          "text": "§bRestless Cave§7 for you to use"
+        },
+        {
+          "text": "§7whenever you want!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8The portal will spawn facing you on"
+        },
+        {
+          "text": "§8the block you click on."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§f§lCOMMON PORTAL"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE1MDY4NTg3NSwKICAicHJvZmlsZUlkIiA6ICI2NGY0MGFiNzFmM2E0NGZiYjg0N2I5ZWFhOWZjNDRlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJvZGF2aWRjZXNhciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZjU3MTIzNzFhZGUwNGIxM2E2NjUzNzMwOWNiY2U3NzdlNzc1Y2U4MTlkZGY0OTlhZDA1NDBkNzA0YTA0NjljIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -309868,6 +310372,55 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "RIPPED_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cRipped Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the middle right section"
+        },
+        {
+          "text": "§7of plans for the construction of a"
+        },
+        {
+          "text": "§cGold Golem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_6",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
     }
   },
   {
@@ -314909,7 +315462,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MTk1Njk3MzYsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUzZWEwZmQ4OTUyNGRiM2Q3YTM1NDQ5MDQ5MzM4MzBiNGZjODg5OWVmNjBjMTEzZDk0OGJiM2M0ZmU3YWFiYjEifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEyOTY4MSwKICAicHJvZmlsZUlkIiA6ICJlNjNiOWM0MmU3OWM0MDVkODRkOGUxZTcyODU4NDE0NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVGYXJjeWRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2YxNThlYWJkMmU3NTRkNTM3Mzk4MTI1NjE1Y2NiZjA4OWVhMDhmZDFiMzljOTQyNzQwNWMxYzM0ZmJlZTUxNWMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -314919,13 +315472,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -314979,7 +315530,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyNTQ3NzgsInByb2ZpbGVJZCI6ImU3NmYwZDlhZjc4MjQyYzM5NDY2ZDY3MjE3MzBmNDUzIiwicHJvZmlsZU5hbWUiOiJLbGxscmFoIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81OTNhYTNlNGVhYTM5MTE0NTZkMjVhYWIyN2NlNjM5MDhmZTdhNTdkODgwYTU1ODg0NDk4YzNjNmE2NzU0OWIwIn19fQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNTk0MSwKICAicHJvZmlsZUlkIiA6ICJlYjM0ODc2ODEyZDU0YjVhOGJkZmEwY2U0YWQwNDNkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYXJlczUwMDAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdjOThkYjUxYzRkODVhZDYwOGFmYzhjNjUwNzlkOGIzNDM4MTZkYzkxOTE2MjI1ODBiNGJiMWU0ODM2ZGI5NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -314989,13 +315540,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315049,7 +315598,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyNzE1ODMsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ2ZWZjMmQxZWJiNTNlZDEyNDIwODFmMjI2MTRhN2UzYWM5ODNiOWY2MTU5ODE0ZTZiY2JjNzNjZTdlMzEzMmEifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNjMyNSwKICAicHJvZmlsZUlkIiA6ICJiMGQ0YjI4YmMxZDc0ODg5YWYwZTg2NjFjZWU5NmFhYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lU2tpbl9vcmciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTc1YjE5YzVlMDA4YjI0NWJkYjFiMzY5OGQ1NzYyODdmNWVmN2MzMGE5ODI1YTRkZThkYjBhYWI0YjY4NDM1NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -315059,13 +315608,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315119,7 +315666,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU4ODgwNzIsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc5OGMwZDdiNjViZmE1ZjU2YjA4NGMxZjUxNzY3YTQyNzZhZDlmMmM2MGJjYjI4NGRjNmVjY2I3MjgxZTJhYiJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzMTIwNywKICAicHJvZmlsZUlkIiA6ICI5MGQ1NDY0OGEzNWE0YmExYTI2Yjg1YTg4NTU4OGJlOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFdW4wbWlhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NkN2RlMjY2MTQ2ZTcyYmNhYjM2YWI2Njk0MGEzMWFlNGFmZTBkYzdmZDY3OGFlNGI4MzJlNGI1OWZmMmU3MzQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -315129,13 +315676,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315189,7 +315734,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5MDUwMTQsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJ4RmFpaUxlUiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzhjZWZlZjJkNzI2OGE1MTcwZGQ4NmZkNzgyZDZmZWUwNmYwNjNiMGEyMjNlODYzNzhkZGUzZDc2NmMxOTkyOSJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzMTY2MCwKICAicHJvZmlsZUlkIiA6ICJkOWYxZDI2ZWFkYjg0MjQ4OTI3NjU1NzYzNWNiMzQyMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCb2JPbGRmbHkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTZjNGNlN2YxMGUxMzBlNTZiYjI1NjczNTkxNmU0ZmYxYWU3YTJiNjJlODg4NGFkZDZlMjQ0NDdiMjBiYmNkMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -315199,13 +315744,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315259,7 +315802,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5Mjg0MjcsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NkZmI5ODgwMGY3ZDAxYzU2NzQ0ZmExMTZkMjI3NTA5MGEzMzczMzRmNmY4ODQyMzA1MjJmOGVhMzk2NGM5ZTAifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzMjQyOSwKICAicHJvZmlsZUlkIiA6ICIzYmQ1YjkxYTc1MzI0YWNmYmQyYTJhNzM5MjA2ODY1YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJUb2FzdF9RdWl0ZSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85NmE0ODJkM2I4YWIxNWZiMzcxZmE2M2MwODllMzU5M2YwNzExZjM1MjFhNjg5MWVlZmRhZjAxNmRiOTk5ZDEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -315269,13 +315812,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315329,7 +315870,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5NzA4NTYsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWViMDc5Y2U3Nzg0MGYwOGZiMTcwYWFkMGE4OTgyNzY5NWQ5MmE2Y2NjYTU5NzdmNDhjNDNmZTkzMWZkMjJmNyJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzMzgyNCwKICAicHJvZmlsZUlkIiA6ICJjY2MxNGM2ZDUwMDE0MjBmYmMxYjkyMTM2Y2JmOWU4MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJab25lX1gwODE1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmYWY3NmM0YWRiNjZkNjdkNTZhMDY1NDIwYjA4YTFiMmFlZTJiODIxODc5NzQyZDFkYWY3NzVhMTA2Y2RlMTMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -315339,13 +315880,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315399,7 +315938,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYwNzY2NTMsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGI1NTdkODA2NDJjY2QxMmM0MTdhOTE5MGM4ZDI0YjlkZjJlNzk3ZWI3OWI5YjYzZTU1YzRiMDcxNjU4NDIyMiJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNDAwNSwKICAicHJvZmlsZUlkIiA6ICJlNzVjZTk1MTc1OWI0MmVlYmY4ZmVjZDhhYjM0YjM2MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJfS0tYRF8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY5OGExM2JhNTMzZjljMTgzNTkxYTk4MjNlYTg1YzcxNzE0ODI2OWY4NmM2NDMwZTE1MTU5OTc5NmJiYThkIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -315409,13 +315948,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315469,7 +316006,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY4MDM3NTY0NzA3MSwKICAicHJvZmlsZUlkIiA6ICJmYzg3ZTI3YTYwZjY0NjdhOGMwMDgyMmI2ZWY5ZTMyNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJhbmRyZWlvX28iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM5YjRiNzY4MzA0MzNkZTA2ZjhmOWYyNTdjZTNlYzUxNDBkMTUwMTY0OWNiMDkwZjdmNzI1Yjk0ZDRjMmM3NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNTEzMSwKICAicHJvZmlsZUlkIiA6ICJhMGJjZDk2ZjIxMjQ0ZGZiYmQwODllYmVmMTVhM2U3MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCb2xzaGVicmlja3MiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JhYWIzM2RhMDI5Nzg0ODZkMmNlMjVjMmM1NWExODlmZTk2MDJlYTUzNzMxNTdlZmVlZTAyY2E3NTg1OGFhNyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -315479,13 +316016,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315539,7 +316074,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYxNjg0MDEsInByb2ZpbGVJZCI6IjkxZmUxOTY4N2M5MDQ2NTZhYTFmYzA1OTg2ZGQzZmU3IiwicHJvZmlsZU5hbWUiOiJoaGphYnJpcyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVlZTAxYjQxNGM4ZTdmYjFmNTVkODE0M2Q2M2I5ZGZlZDBjMDQyOGY3ZGUwNDNiNzIxNDI0YzRhODRlZGVkMyJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNjU0NiwKICAicHJvZmlsZUlkIiA6ICJhZTQyMTU2N2QzODg0YWUxOTJhNmNiNTY4ZmZkNGZhMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0aW1vdGh5ZGVvZG9yYW50IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2EzZDdhZWE1NmY3OWFkZjRkODZkZWQ3ZGNkNGQ3YmMxN2RhMzU5Y2RiODFkNjA1ZTU4N2RiNTA2MTRhZGY5NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -315549,13 +316084,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -315609,7 +316142,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyMjkyNzYsInByb2ZpbGVJZCI6ImRkZWQ1NmUxZWY4YjQwZmU4YWQxNjI5MjBmN2FlY2RhIiwicHJvZmlsZU5hbWUiOiJEaXNjb3JkQXBwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMDRiMDNiNjBiOTlkNjc1ZGExOGM0MjM4ZDMwMzFiNjEzOWMzNzYzZGNiNTliYTA5MTI5ZTZiMzM2N2Q5ZjU5In19fQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODEzNTc0MywKICAicHJvZmlsZUlkIiA6ICJjNGRiNjkxZDNkYmU0ZWI5YThiNjgzM2I4ODNkYmM0NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJpbW5reXkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2JjOWQwOGU3NDFlYjA1MjQzMjkyOTJkZmJjNTE4YTFlNDlkMmE3MGU4OTVhZWRmNDY0ODIxYWUxNzJhOTY2NiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -315619,13 +316152,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -380411,6 +380942,55 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "TIMED_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cTimed Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the middle center section"
+        },
+        {
+          "text": "§7of plans for the construction of a"
+        },
+        {
+          "text": "§cGold Golem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_5",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
@@ -385461,7 +386041,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MTk1Njk3MzYsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUzZWEwZmQ4OTUyNGRiM2Q3YTM1NDQ5MDQ5MzM4MzBiNGZjODg5OWVmNjBjMTEzZDk0OGJiM2M0ZmU3YWFiYjEifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxMjE4MSwKICAicHJvZmlsZUlkIiA6ICIzOWEzOTMzZWE4MjU0OGU3ODQwNzQ1YzBjNGY3MjU2ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZW1pbmVjcmFmdGVybG9sIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M3NmVjMmUyMWYyNWFhYjZkNzNiMWI3ZjQxNDhlYjE4M2FiNjdmYzY4Njg3MjA2ZWJjYmU4YjM2OTFkY2Y5MTMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -385471,13 +386051,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385531,7 +386109,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyNTQ3NzgsInByb2ZpbGVJZCI6ImU3NmYwZDlhZjc4MjQyYzM5NDY2ZDY3MjE3MzBmNDUzIiwicHJvZmlsZU5hbWUiOiJLbGxscmFoIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81OTNhYTNlNGVhYTM5MTE0NTZkMjVhYWIyN2NlNjM5MDhmZTdhNTdkODgwYTU1ODg0NDk4YzNjNmE2NzU0OWIwIn19fQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNzQ1MSwKICAicHJvZmlsZUlkIiA6ICIyMWUzNjdkNzI1Y2Y0ZTNiYjI2OTJjNGEzMDBhNGRlYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJHZXlzZXJNQyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xYmM5ODVkZjJiN2RkMDM4YzEwNTMxODJjZTc0M2ZiOGRmZDk3ZTA4Njk5ZjhkNzRkNGUwNzNlYWQ3ZDVhM2ViIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -385541,13 +386119,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385601,7 +386177,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyNzE1ODMsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQ2ZWZjMmQxZWJiNTNlZDEyNDIwODFmMjI2MTRhN2UzYWM5ODNiOWY2MTU5ODE0ZTZiY2JjNzNjZTdlMzEzMmEifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNzkwMiwKICAicHJvZmlsZUlkIiA6ICJlZDUzZGQ4MTRmOWQ0YTNjYjRlYjY1MWRjYmE3N2U2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MTQxNDE0MWgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTljYTNmNzdlMjQxMzRkZmU3ODZkZTIwMDFlNzMzMDY0YjBkY2MzNWY1NzZkZTYyNjRiYWY5Njc5OWVmMjZhZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -385611,13 +386187,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385671,7 +386245,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU4ODgwNzIsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc5OGMwZDdiNjViZmE1ZjU2YjA4NGMxZjUxNzY3YTQyNzZhZDlmMmM2MGJjYjI4NGRjNmVjY2I3MjgxZTJhYiJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxMzM4MiwKICAicHJvZmlsZUlkIiA6ICJhZmEwYmMzZTA1MjQ0MTM4YjkxMDIxY2Y3ODE2YjRkZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbGV4aXNNYWRkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzZmNjg1MTUzOGQ2ZjBlYTM2MTk3ODc0NTIwZjBhYWIwMGMxNTQ4ZDkzMzAyMzRiMWU3NTUyODQ5MDMwMGNmNzYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -385681,13 +386255,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385741,7 +386313,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5MDUwMTQsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJ4RmFpaUxlUiIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzhjZWZlZjJkNzI2OGE1MTcwZGQ4NmZkNzgyZDZmZWUwNmYwNjNiMGEyMjNlODYzNzhkZGUzZDc2NmMxOTkyOSJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxMzQ5MywKICAicHJvZmlsZUlkIiA6ICI1MDMyYTA2NWQ5MWQ0NTgyYjZmODM0MDRlMGYyOTA4MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYWNCb29rUHJvTTIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzk5YWRmZTA3MWMwYTEzOThmZGU4ZjZkMGQ4YzA0OGMwMGVkNGYyMmVkNmJmZmQyMDU1ZmIzZDFmMDliYzAxNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -385751,13 +386323,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385811,7 +386381,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5Mjg0MjcsInByb2ZpbGVJZCI6IjNmYzdmZGY5Mzk2MzRjNDE5MTE5OWJhM2Y3Y2MzZmVkIiwicHJvZmlsZU5hbWUiOiJZZWxlaGEiLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NkZmI5ODgwMGY3ZDAxYzU2NzQ0ZmExMTZkMjI3NTA5MGEzMzczMzRmNmY4ODQyMzA1MjJmOGVhMzk2NGM5ZTAifX19"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNDYyMywKICAicHJvZmlsZUlkIiA6ICIyZmI1ZGJhYTY2NTA0OGEyYjZhYzU5YWE2Nzk5MDYzNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFnbG9uZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFiM2RhMDY3YzM4ZTFjMDE0Y2JjNmQxMzdlOGZhNTVlYzRlNDAwZTNjMzRlNDJkYTBiNmUzNTliY2ZiNGI2MSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -385821,13 +386391,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385881,7 +386449,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzU5NzA4NTYsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWViMDc5Y2U3Nzg0MGYwOGZiMTcwYWFkMGE4OTgyNzY5NWQ5MmE2Y2NjYTU5NzdmNDhjNDNmZTkzMWZkMjJmNyJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNTM3MiwKICAicHJvZmlsZUlkIiA6ICI4MTFkNjM0NzUwY2Y0ZDI0OTJmZDcxYTViZjZhZjI3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhMSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mODBlMGRjNjQxMTU5MzZmOTI4ZjgzOGM3ZTZlNGE0MWVmOTlkZDg5OTQ0OWE0NTRkNzM5OTFhOWUxY2YzMThkIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
           }
         ]
       },
@@ -385891,13 +386459,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -385951,7 +386517,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYwNzY2NTMsInByb2ZpbGVJZCI6IjkxZjA0ZmU5MGYzNjQzYjU4ZjIwZTMzNzVmODZkMzllIiwicHJvZmlsZU5hbWUiOiJTdG9ybVN0b3JteSIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGI1NTdkODA2NDJjY2QxMmM0MTdhOTE5MGM4ZDI0YjlkZjJlNzk3ZWI3OWI5YjYzZTU1YzRiMDcxNjU4NDIyMiJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNTk4NSwKICAicHJvZmlsZUlkIiA6ICIwMzBlMDA1OWQwY2M0YTZhODY3N2RkZWU3MjEzMjg1MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJTbXVnRm9vZGllIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQwYTAyOTEzMDM1YzkzZTRkY2Q4OWY0MjYyZmVjOTg1OTFhODM5OWQyYmEzMjQwYzE1ZGM2NDEzN2I0ZDg3MTEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -385961,13 +386527,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -386021,7 +386585,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY4MDM3NTY0NzA3MSwKICAicHJvZmlsZUlkIiA6ICJmYzg3ZTI3YTYwZjY0NjdhOGMwMDgyMmI2ZWY5ZTMyNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJhbmRyZWlvX28iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM5YjRiNzY4MzA0MzNkZTA2ZjhmOWYyNTdjZTNlYzUxNDBkMTUwMTY0OWNiMDkwZjdmNzI1Yjk0ZDRjMmM3NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMyMjA2NCwKICAicHJvZmlsZUlkIiA6ICJlZGUyYzdhMGFjNjM0MTNiYjA5ZDNmMGJlZTllYzhlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ0aGVEZXZKYWRlIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJlM2E3Yjc3ZTY4NzZjZTMxMWFmZmJlOWY2YjYyNjc5MzRjMDlkNjVjNjEzZTg5MWYxZTZiNWJiMjhlMzE3MDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
           }
         ]
       },
@@ -386031,13 +386595,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -386091,7 +386653,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYxNjg0MDEsInByb2ZpbGVJZCI6IjkxZmUxOTY4N2M5MDQ2NTZhYTFmYzA1OTg2ZGQzZmU3IiwicHJvZmlsZU5hbWUiOiJoaGphYnJpcyIsInNpZ25hdHVyZVJlcXVpcmVkIjp0cnVlLCJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTVlZTAxYjQxNGM4ZTdmYjFmNTVkODE0M2Q2M2I5ZGZlZDBjMDQyOGY3ZGUwNDNiNzIxNDI0YzRhODRlZGVkMyJ9fX0="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNjQzNSwKICAicHJvZmlsZUlkIiA6ICJmOWQ0YzBkNDY2OWY0YTVkODg1MGZjYTNkMzQ0YjY2NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQYWRhbmdHYXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBlN2ZlOTAxNmQ4ZjdhOWYzYThhNjRkOGRlMzUyMzE0MDEwODRlNmMwNWRkNTVlZGVlOGI5NDIxNGQ3NmI0MiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -386101,13 +386663,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -386161,7 +386721,7 @@
         "properties": [
           {
             "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1NTc5MzYyMjkyNzYsInByb2ZpbGVJZCI6ImRkZWQ1NmUxZWY4YjQwZmU4YWQxNjI5MjBmN2FlY2RhIiwicHJvZmlsZU5hbWUiOiJEaXNjb3JkQXBwIiwic2lnbmF0dXJlUmVxdWlyZWQiOnRydWUsInRleHR1cmVzIjp7IlNLSU4iOnsidXJsIjoiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yMDRiMDNiNjBiOTlkNjc1ZGExOGM0MjM4ZDMwMzFiNjEzOWMzNzYzZGNiNTliYTA5MTI5ZTZiMzM2N2Q5ZjU5In19fQ=="
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjMxODMxNzk0OSwKICAicHJvZmlsZUlkIiA6ICJkOTcwYzEzZTM4YWI0NzlhOTY1OGM1ZDQ1MjZkMTM0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDcmltcHlMYWNlODUxMjciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTcxODk2ZWE1OWQzZDc0ZTIzMjkxYzE5ZmE4Nzk5OGE0OTdmMGQ4ZTkzMzVjYTM4YjU2YTRjNzdlNDM2Y2VmYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
           }
         ]
       },
@@ -386171,13 +386731,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -394085,6 +394643,55 @@
     "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
+        "id": "VOIDED_BLUEPRINT_SCRAP"
+      },
+      "minecraft:custom_name": {
+        "text": "§cVoided Blueprint Scrap"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7It contains the bottom center section"
+        },
+        {
+          "text": "§7of plans for the construction of a"
+        },
+        {
+          "text": "§cGold Golem Pet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§8§l* §8Co-op Soulbound §8§l*"
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/golemforge_blueprint_8",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
         "id": "VOIDGLOOM_FRAGMENT"
       },
       "minecraft:custom_name": {
@@ -395261,7 +395868,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Found in the §6Blazing Volcano§7."
+          "text": "§7Found in the  §6Blazing Volcano§7."
         },
         {
           "text": ""
@@ -395417,7 +396024,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Found in the §6Blazing Volcano§7."
+          "text": "§7Found in the  §6Blazing Volcano§7."
         },
         {
           "text": ""

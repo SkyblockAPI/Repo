@@ -93,10 +93,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Mithril Deposits§7,"
+            "text": "§7Fished up from §bWater §7in the  §2Mithril Deposits§7,"
           },
           {
-            "text": "§bPrecursor Remnants§7, or §2Jungle §7in the §5Crystal Hollows§7."
+            "text": "§7 §bPrecursor Remnants§7, or  §2Jungle §7in the  §5Crystal Hollows§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -207,42 +207,6 @@
         ]
       }
     ]
-  },
-  "ADVENTURER_NPC": {
-    "island": "hub",
-    "position": {
-      "x": -50,
-      "y": 69,
-      "z": -67
-    },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQzNGYzOGMxYmIxMDZlMTE5MDhhZDNjYzkwMTYyYzE4Yjg2M2Q2NzgyNjVjODRhODRhMzU4OTAzZjhmN2ExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MGViODdlMjE3ZDIyMTA1YmZlZGFjMzJkZTVlMTM1OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0OTQzODA1Nzc0fQ==",
-    "itemId": "minecraft:player_head",
-    "item": {
-      "id": "minecraft:player_head",
-      "components": {
-        "minecraft:custom_data": {
-          "id": "ADVENTURER_NPC"
-        },
-        "minecraft:custom_name": {
-          "text": "§9Combat Merchant (NPC)"
-        },
-        "minecraft:lore": [
-          {
-            "text": ""
-          }
-        ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQzNGYzOGMxYmIxMDZlMTE5MDhhZDNjYzkwMTYyYzE4Yjg2M2Q2NzgyNjVjODRhODRhMzU4OTAzZjhmN2ExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MGViODdlMjE3ZDIyMTA1YmZlZGFjMzJkZTVlMTM1OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0OTQzODA1Nzc0fQ=="
-            }
-          ]
-        }
-      }
-    },
-    "name": "Combat Merchant",
-    "type": "NPC"
   },
   "ADVENTURER_SAUL_NPC": {
     "island": "dungeon_hub",
@@ -847,7 +811,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -1218,7 +1182,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -1325,7 +1289,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Ant's Cave §7on §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Ant's Cave §7on  §6Torrhus"
+          },
+          {
+            "text": "§6Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -1620,10 +1587,10 @@
             "text": ""
           },
           {
-            "text": "§7These spawn randomly around §4Arachne's Burrow §7of"
+            "text": "§7These spawn randomly around  §4Arachne's Burrow §7of the"
           },
           {
-            "text": "§cSpider's Den§7, but primarily within §4Arachne's Sanctuary§7."
+            "text": "§7 §cSpider's Den§7, but primarily within  §4Arachne's Sanctuary§7."
           }
         ],
         "minecraft:profile": {
@@ -1741,7 +1708,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within §4Arachne's Burrow §7of the §cSpider's"
+            "text": "§7Summoned within  §4Arachne's Burrow §7of the  §cSpider's"
           },
           {
             "text": "§cDen §7via §9Arachne's Calling §7or §5Arachne Crystals§7."
@@ -3007,7 +2974,7 @@
             "text": ""
           },
           {
-            "text": "§7Found behind §cThe Wastelands §7of the §cCrimson Isle§7."
+            "text": "§7Found behind  §cThe Wastelands §7of the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -3176,7 +3143,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -3427,10 +3394,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bPrecursor Remnants §7of"
+            "text": "§7Found in the  §bPrecursor Remnants §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -3592,7 +3559,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §3Living Stillness §7of §dThe Rift§7."
+            "text": "§7Found in the  §3Living Stillness §7of  §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -3733,10 +3700,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -3866,7 +3833,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Colosseum §7of §dThe Rift§7."
+            "text": "§7Found in the  §2Colosseum §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -4027,10 +3994,10 @@
             "text": ""
           },
           {
-            "text": "§c§lBal §r§7can be found within §cKhazad-dûm §7of the"
+            "text": "§c§lBal §r§7can be found within  §cKhazad-dûm §7of the"
           },
           {
-            "text": "§5Crystal Hollows§7. §c§lBal §r§7will summon §cFire Bats §7and"
+            "text": "§7 §5Crystal Hollows§7. §c§lBal §r§7will summon §cFire Bats §7and"
           },
           {
             "text": "§5Bald Blazes §7during the fight for the §eTopaz Crystal§7."
@@ -4148,10 +4115,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTranquility Sanctum §7of the"
+            "text": "§7Found in the  §bTranquility Sanctum §7of the"
           },
           {
-            "text": "§2Moonglade Marsh §7while it is §aSpring §7or §eSummer§7."
+            "text": "§7 §2Moonglade Marsh §7while it is §aSpring §7or §eSummer§7."
           }
         ],
         "minecraft:profile": {
@@ -4438,7 +4405,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -4547,10 +4514,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the outskirts of §2Dragontail §7on"
+            "text": "§7Found in the outskirts of  §2Dragontail §7on"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -4718,7 +4685,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §8The Bastion §7of §dThe Rift§7."
+            "text": "§7Found in  §8The Bastion §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -5006,7 +4973,7 @@
             "text": "§7These §cBats §7are found hiding in nooks &"
           },
           {
-            "text": "§7crannies in the §cCatacombs§7. They have secrets."
+            "text": "§7crannies in the  §cCatacombs§7. They have secrets."
           }
         ],
         "minecraft:profile": {
@@ -5235,7 +5202,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -5538,7 +5505,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -5679,7 +5646,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aDung§7."
@@ -5932,7 +5899,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7on the §cCrimson Isle§7."
+            "text": "§7Found in the  §5Stronghold §7of the"
+          },
+          {
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -6181,7 +6151,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Moonglade Marsh §7by"
+            "text": "§7Found in the  §2Moonglade Marsh §7by"
           },
           {
             "text": "§7collecting §aBerries §7or §aSea Lumies§7."
@@ -6406,7 +6376,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7on the §cCrimson Isle§7."
+            "text": "§7Found in the  §5Stronghold §7of the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -6524,10 +6494,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7of"
+            "text": "§7Found in the  §5Stronghold §7of the"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -6644,7 +6614,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -7011,7 +6981,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -7156,7 +7126,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor I §7of the §cCatacombs§7."
+            "text": "§7The boss of §eFloor I §7of the  §cCatacombs§7."
           },
           {
             "text": "§cBonzo §7has two phases, in which he summons undead"
@@ -7383,10 +7353,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Mithril Deposits §7of the"
+            "text": "§7Found in the §7 §2Mithril Deposits §7of the"
           },
           {
-            "text": "§5Crystal Hollows§7. He may rarely spawn anywhere,"
+            "text": "§7 §5Crystal Hollows§7. He may rarely spawn anywhere,"
           },
           {
             "text": "§7but guaranteed in certain §estructures§7."
@@ -7611,7 +7581,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -7760,10 +7730,10 @@
             "text": ""
           },
           {
-            "text": "§7Can be found at the peak of the §cSpider Mound"
+            "text": "§7Can be found at the peak of the  §cSpider Mound"
           },
           {
-            "text": "§7of §cSpider's Den§7. Drops the §aSpider Talisman§7."
+            "text": "§7of  §cSpider's Den§7. Drops the §aSpider Talisman§7."
           }
         ],
         "minecraft:profile": {
@@ -8085,7 +8055,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -8269,7 +8239,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §dFairy Grottos §7in the §5Crystal Hollows§7."
+            "text": "§7Found in  §dFairy Grottos §7in the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -9005,7 +8975,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands §7via §eMinion§7."
+            "text": "§7Found on  §aPrivate Islands §7via §eMinion§7."
           }
         ],
         "minecraft:profile": {
@@ -9083,7 +9053,7 @@
             "text": "§7Typically hide in ceilings behind doors of"
           },
           {
-            "text": "§7any kind deep in the §cCatacombs§7."
+            "text": "§7any kind deep in the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -9228,7 +9198,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -9390,7 +9360,7 @@
             "text": ""
           },
           {
-            "text": "§7Found around the §eBarn§7."
+            "text": "§7Found around the  §eBarn§7."
           }
         ],
         "minecraft:profile": {
@@ -9633,10 +9603,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bWyrmgrove Tomb §7of"
+            "text": "§7Found in the  §bWyrmgrove Tomb §7of"
           },
           {
-            "text": "§7the §2Moonglade Marsh§7."
+            "text": "§7the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -9731,10 +9701,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bWyrmgrove Tomb §7of"
+            "text": "§7Found in the  §bWyrmgrove Tomb §7of"
           },
           {
-            "text": "§7the §2Moonglade Marsh§7."
+            "text": "§7the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -9938,7 +9908,7 @@
             "text": ""
           },
           {
-            "text": "§7Found near the §4Magma Chamber §7on the §cCrimson Isle§7."
+            "text": "§7Found near the  §4Magma Chamber §7on the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -10096,10 +10066,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -10321,6 +10291,42 @@
     "name": "Colore",
     "type": "NPC"
   },
+  "COMBAT_MERCHANT_NPC": {
+    "island": "hub",
+    "position": {
+      "x": -50,
+      "y": 69,
+      "z": -67
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQzNGYzOGMxYmIxMDZlMTE5MDhhZDNjYzkwMTYyYzE4Yjg2M2Q2NzgyNjVjODRhODRhMzU4OTAzZjhmN2ExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MGViODdlMjE3ZDIyMTA1YmZlZGFjMzJkZTVlMTM1OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0OTQzODA1Nzc0fQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "COMBAT_MERCHANT_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Combat Merchant (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQzNGYzOGMxYmIxMDZlMTE5MDhhZDNjYzkwMTYyYzE4Yjg2M2Q2NzgyNjVjODRhODRhMzU4OTAzZjhmN2ExYyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MGViODdlMjE3ZDIyMTA1YmZlZGFjMzJkZTVlMTM1OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0OTQzODA1Nzc0fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Combat Merchant",
+    "type": "NPC"
+  },
   "CONTEMPLATIVE_PIGLIN_NPC": {
     "island": "mining_2",
     "position": {
@@ -10410,7 +10416,7 @@
             "text": ""
           },
           {
-            "text": "§7Found near §bWater §7within the §2Moonglade Marsh§7."
+            "text": "§7Found near §bWater §7within the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -10638,7 +10644,7 @@
             "text": ""
           },
           {
-            "text": "§7Found around the §eBarn§7."
+            "text": "§7Found around the  §eBarn§7."
           }
         ],
         "minecraft:profile": {
@@ -10880,7 +10886,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -10941,7 +10947,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -11243,7 +11249,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aHoney Jar§7."
@@ -11457,7 +11463,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the endless maze of the §cCatacombs§7."
+            "text": "§7Found in the endless maze of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -11524,7 +11530,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cCrypts §7below the §aHub§7."
+            "text": "§7Found in the  §cCrypts §7below the  §aHub§7."
           }
         ]
       }
@@ -11601,7 +11607,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the endless maze of the §cCatacombs§7."
+            "text": "§7Found in the endless maze of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -11661,7 +11667,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the endless maze of the §cCatacombs§7."
+            "text": "§7Found in the endless maze of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -12172,7 +12178,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cSpider's Den§7."
+            "text": "§7Found in the  §cSpider's Den§7."
           }
         ],
         "minecraft:profile": {
@@ -12427,7 +12433,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §8Black Lagoon §7of §dthe Rift§7."
+            "text": "§7Found in the  §8Black Lagoon §7of §dthe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -13241,10 +13247,10 @@
             "text": ""
           },
           {
-            "text": "§7Found above the §6Forgotten Skull"
+            "text": "§7Found above the  §6Forgotten Skull"
           },
           {
-            "text": "§7on the §cCrimson Isle§7."
+            "text": "§7on the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -13419,7 +13425,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden §7during the §eDay ☀§7."
+            "text": "§7Found infesting  §aThe Garden §7during the §eDay ☀§7."
           },
           {
             "text": "§7Attracted to §aJelly§7."
@@ -13701,7 +13707,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -14096,7 +14102,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -14279,7 +14285,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7on §6Torrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7on  §6Torrhus"
           },
           {
             "text": "§6Canyon§7."
@@ -14370,7 +14376,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aCompost§7."
@@ -15063,7 +15069,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7on §6Torrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7on  §6Torrhus"
           },
           {
             "text": "§6Canyon§7."
@@ -15192,10 +15198,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bSlime Hill §7of the"
+            "text": "§7Found in  §aSlimehill §7of the"
           },
           {
-            "text": "§eDeep Caverns§7."
+            "text": "§7 §eDeep Caverns§7."
           }
         ],
         "minecraft:profile": {
@@ -15693,7 +15699,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §dThe End§7."
+            "text": "§7Found in  §dThe End§7."
           }
         ],
         "minecraft:profile": {
@@ -16021,7 +16027,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ],
         "minecraft:profile": {
@@ -16189,19 +16195,19 @@
             "text": ""
           },
           {
-            "text": "§8§oThe End Stone Protector grows overtime,"
+            "text": "§8§oCorrupted by fel magic, the §d§oEnd Stone Protector §r§8§orises"
           },
           {
-            "text": "§8§orising to revenge the §5§oDragons' §8§ofauna."
+            "text": "§8§oto revenge the §5§oDragons' §8§ofauna from its creators."
           },
           {
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
-            "text": "§7via slaying §e5,000 §dZealots§7."
+            "text": "§7via slaying §e5,000 §dZealots §7collectively."
           }
         ],
         "minecraft:profile": {
@@ -16315,7 +16321,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -16467,10 +16473,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Mithril Deposits §7of"
+            "text": "§7Found in the  §2Mithril Deposits §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -16548,10 +16554,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Mithril Deposits §7of"
+            "text": "§7Found in the  §2Mithril Deposits §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -16629,10 +16635,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Mithril Deposits §7of"
+            "text": "§7Found in the  §2Mithril Deposits §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -16707,10 +16713,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §dMystic Marsh §7of"
+            "text": "§7Found in the  §dMystic Marsh §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -17250,7 +17256,7 @@
             "text": "§7Found in the endless maze of §eFloors V-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -17357,7 +17363,7 @@
             "text": "§7Found by placing §ebait §7in a trap"
           },
           {
-            "text": "§7on §aThe Garden§7."
+            "text": "§7on  §aThe Garden§7."
           }
         ],
         "minecraft:profile": {
@@ -17551,7 +17557,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from §cLava §dHotspots §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -17826,7 +17832,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden §7during the §8Night ☽§7."
+            "text": "§7Found infesting  §aThe Garden §7during the §8Night ☽§7."
           },
           {
             "text": "§7Attracted to §aJelly§7."
@@ -18067,7 +18073,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from §cLava §dHotspots §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -18214,7 +18220,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -18455,10 +18461,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §eBurning Desert §7of"
+            "text": "§7Found in the  §eBurning Desert §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -18568,10 +18574,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §cLava §7in the §bPrecursor Remnants"
+            "text": "§7Fished up from §cLava §7in the  §bPrecursor"
           },
           {
-            "text": "§7in the §5Crystal Hollows§7."
+            "text": "§bRemnants §7in the  §5Crystal Hollows§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -18733,10 +18739,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §4Magma Chamber §7of"
+            "text": "§7Found in the  §4Magma Chamber §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -18835,7 +18841,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cStillgore Château §7of §dThe"
+            "text": "§7Found in the  §cStillgore Château §7of §dThe"
           },
           {
             "text": "§dRift§7."
@@ -18948,7 +18954,7 @@
             "text": ""
           },
           {
-            "text": "§7Found around the corpse of §5Chozon§7."
+            "text": "§7Found around the  §5Corpse of Chozon§7."
           },
           {
             "text": "§cFlint Skeletons §7respawn faster from"
@@ -19042,7 +19048,7 @@
             "text": ""
           },
           {
-            "text": "§7Explodes from a §aLily Pad §7on §bLotus Atoll§7."
+            "text": "§7Explodes from a §aLily Pad §7on  §bLotus Atoll§7."
           }
         ],
         "minecraft:profile": {
@@ -19130,7 +19136,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aDung§7."
@@ -19721,7 +19727,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from  §cCrimson Isle §cLava §dHotspots§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -19952,7 +19958,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -20092,7 +20098,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -20213,7 +20219,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -20317,7 +20323,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -20426,7 +20432,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §3Living Stillness §7of §dThe Rift§7."
+            "text": "§7Found in the  §3Living Stillness §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -20498,7 +20504,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -20958,10 +20964,10 @@
             "text": ""
           },
           {
-            "text": "§7Found above the §6Forgotten Skull"
+            "text": "§7Found above the  §6Forgotten Skull"
           },
           {
-            "text": "§7on the §cCrimson Isle§7."
+            "text": "§7on the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -21045,10 +21051,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in §8The Mist §7at the bottom of"
+            "text": "§7Found in  §8The Mist §7at the bottom of"
           },
           {
-            "text": "§7the §2Dwarven Mines§7."
+            "text": "§7the  §2Dwarven Mines§7."
           }
         ],
         "minecraft:profile": {
@@ -21359,7 +21365,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -21520,7 +21526,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bGlacite Mineshafts§7."
+            "text": "§7Found in  §bGlacite Mineshafts§7."
           }
         ],
         "minecraft:profile": {
@@ -21633,7 +21639,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bGlacite Mineshafts§7."
+            "text": "§7Found in  §bGlacite Mineshafts§7."
           }
         ],
         "minecraft:profile": {
@@ -21746,7 +21752,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bGlacite Mineshafts§7."
+            "text": "§7Found in  §bGlacite Mineshafts§7."
           }
         ],
         "minecraft:profile": {
@@ -21859,7 +21865,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bGlacite Mineshafts§7."
+            "text": "§7Found in  §bGlacite Mineshafts§7."
           }
         ],
         "minecraft:profile": {
@@ -21973,10 +21979,10 @@
             "text": ""
           },
           {
-            "text": "§7Found at the §bGreat Ice Wall §7of"
+            "text": "§7Found at the  §bGreat Ice Wall §7of"
           },
           {
-            "text": "§7the §2Dwarven Mines§7."
+            "text": "§7the  §2Dwarven Mines§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -22147,16 +22153,16 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Goblin Holdout §7of"
+            "text": "§7Found in the  §6Goblin Holdout §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22258,16 +22264,16 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Goblin Holdout §7of"
+            "text": "§7Found in the  §6Goblin Holdout §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22345,16 +22351,16 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Goblin Holdout §7of"
+            "text": "§7Found in the  §6Goblin Holdout §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22456,16 +22462,16 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Goblin Holdout §7of"
+            "text": "§7Found in the  §6Goblin Holdout §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22561,19 +22567,19 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Goblin Burrows §7of"
+            "text": "§7Found in the  §2Goblin Burrows §7of"
           },
           {
-            "text": "§7the §2Dwarven Mines §7or §6Goblin Holdout"
+            "text": "§7the  §2Dwarven Mines §7or  §6Goblin Holdout"
           },
           {
-            "text": "§7of the §5Crystal Hollows§7."
+            "text": "§7of the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22669,16 +22675,16 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Goblin Holdout §7of"
+            "text": "§7Found in the  §6Goblin Holdout §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": ""
           },
           {
-            "text": "§7May also §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May also §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -22815,7 +22821,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cCrypts §7below the §aHub§7."
+            "text": "§7Found in the  §cCrypts §7below the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -22962,13 +22968,13 @@
             "text": "§7Chance to spawn from Mining:"
           },
           {
-            "text": "§8| §2Dwarven Mines§7/§bGlacite Tunnels§7:"
+            "text": "§8| §7 §2Dwarven Mines§7/ §bGlacite Tunnels§7:"
           },
           {
             "text": "§7 - §aDwarven Metals§7, §6Pure Ores§7, §dGemstones §7- §a0.1%"
           },
           {
-            "text": "§8| §5Crystal Hollows§7:"
+            "text": "§8| §7 §5Crystal Hollows§7:"
           },
           {
             "text": "§7 - §6Pure Gold§7, §dGemstones§7, and §6Mithril §7- §a0.1%"
@@ -23129,7 +23135,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7on §6Torrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7on  §6Torrhus"
           },
           {
             "text": "§6Canyon§7."
@@ -23227,7 +23233,7 @@
             "text": ""
           },
           {
-            "text": "§7The third boss of §eFloor VII §7of the §cCatacombs§7."
+            "text": "§7The third boss of §eFloor VII §7of the  §cCatacombs§7."
           },
           {
             "text": "§cGoldor §7will advance ever closer while you must rush to"
@@ -23383,7 +23389,7 @@
             "text": "§7Found in the §eFloor VI §7boss fight"
           },
           {
-            "text": "§7inside the §cCatacombs§7."
+            "text": "§7inside the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -23479,7 +23485,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -23654,7 +23660,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cGraveyard §7in the §aHub§7."
+            "text": "§7Found in the  §cGraveyard §7of the  §aHub§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -24118,7 +24124,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -24542,10 +24548,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Mithril Deposits §7of"
+            "text": "§7Found in the  §2Mithril Deposits §7of"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -24944,7 +24950,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -25063,7 +25069,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -25397,7 +25403,7 @@
             "text": "§7by using the §5Horseman's Candle §7within the"
           },
           {
-            "text": "§cGraveyard §7or §2Wilderness §7at §8Night ☽§7."
+            "text": "§7 §cGraveyard §7or  §2Wilderness §7at §8Night ☽§7."
           }
         ],
         "minecraft:profile": {
@@ -25515,10 +25521,10 @@
             "text": ""
           },
           {
-            "text": "§7Found behind the §4Magma Chamber §7of the"
+            "text": "§7Found behind the  §4Magma Chamber §7of the"
           },
           {
-            "text": "§cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -25740,7 +25746,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Moonglade Marsh§7."
+            "text": "§7Found in the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -25840,7 +25846,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -26095,7 +26101,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -26647,7 +26653,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bSoul Cave §7of §3The Park§7."
+            "text": "§7Found in the  §bSoul Cave §7of  §3The Park§7."
           }
         ],
         "minecraft:profile": {
@@ -26783,7 +26789,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -27442,10 +27448,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cDrowned Reliquary §7of"
+            "text": "§7Found in the  §cDrowned Reliquary §7of"
           },
           {
-            "text": "§7the §2Moonglade Marsh§7."
+            "text": "§7the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -28582,7 +28588,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Moonglade Marsh§7."
+            "text": "§7Found in the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -29405,10 +29411,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -29662,7 +29668,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cCrimson Isle§7."
+            "text": "§7Found in the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -30042,10 +30048,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Jungle §7of the"
+            "text": "§7Found in the  §2Jungle §7of the"
           },
           {
-            "text": "§5Crystal Hollows§7. Drops the §5Jungle Key§7."
+            "text": "§7 §5Crystal Hollows§7. Drops the §5Jungle Key§7."
           }
         ],
         "minecraft:profile": {
@@ -30263,7 +30269,7 @@
             "text": "§7One of many minibosses that can be found within"
           },
           {
-            "text": "§7the §cCatacombs§7. Has his own special room!"
+            "text": "§7the  §cCatacombs§7. He even has his own special room!"
           }
         ],
         "minecraft:profile": {
@@ -30334,7 +30340,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -30691,7 +30697,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §8Black Lagoon §7of §dThe Rift§7."
+            "text": "§7Found in the  §8Black Lagoon §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -30776,9 +30782,10 @@
     "type": "NPC"
   },
   "LAPIS_ZOMBIE_MONSTER": {
-    "itemId": "minecraft:zombie_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY4Nzk4NjYxNDAwOCwKICAicHJvZmlsZUlkIiA6ICJjYTU4NzNhYmY0Y2U0YWUxODAxZmVmODgzNjhlMWExNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZXRocm9uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTlmNzk3OWIyNTAwMTA4Nzk2OWQ1OGMwNmUxNGQwMGI4ZGFiNTdkYWIwNjBiNGM4YjQ4M2MxYjdmODY5OTQwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+    "itemId": "minecraft:player_head",
     "item": {
-      "id": "minecraft:zombie_head",
+      "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
           "id": "LAPIS_ZOMBIE_MONSTER"
@@ -30806,12 +30813,20 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bLapis Quarry §7of"
+            "text": "§7Found in the  §9Lapis Quarry §7of the"
           },
           {
-            "text": "§7the §eDeep Caverns§7."
+            "text": "§7 §eDeep Caverns§7."
           }
         ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTY4Nzk4NjYxNDAwOCwKICAicHJvZmlsZUlkIiA6ICJjYTU4NzNhYmY0Y2U0YWUxODAxZmVmODgzNjhlMWExNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJEZXRocm9uZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTlmNzk3OWIyNTAwMTA4Nzk2OWQ1OGMwNmUxNGQwMGI4ZGFiNTdkYWIwNjBiNGM4YjQ4M2MxYjdmODY5OTQwIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+            }
+          ]
+        },
         "minecraft:tooltip_display": {
           "hidden_components": [
             "minecraft:dyed_color"
@@ -30843,30 +30858,6 @@
           {
             "id": "ROTTEN_FLESH",
             "chance": 1,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "id": "LAPIS_ARMOR_HELMET",
-            "chance": 0.025,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "id": "LAPIS_ARMOR_CHESTPLATE",
-            "chance": 0.025,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "id": "LAPIS_ARMOR_LEGGINGS",
-            "chance": 0.025,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "id": "LAPIS_ARMOR_BOOTS",
-            "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -30932,7 +30923,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §aWyld Woods §7of §dThe Rift§7."
+            "text": "§7Found in the  §aWyld Woods §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -31033,10 +31024,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §cLava §7in the §cMagma Fields"
+            "text": "§7Fished up from §cLava §7in the  §cMagma Fields"
           },
           {
-            "text": "§7of the §5Crystal Hollows§7."
+            "text": "§7of the  §5Crystal Hollows§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -31139,7 +31130,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -31249,7 +31240,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -31362,10 +31353,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §cLava §7in the §cMagma Fields"
+            "text": "§7Fished up from §cLava §7in the  §cMagma Fields"
           },
           {
-            "text": "§7of the §5Crystal Hollows§7."
+            "text": "§7of the  §5Crystal Hollows§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -31558,10 +31549,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cLeech's Lair §7below the §8Black Lagoon"
+            "text": "§7Found in the  §cLeech's Lair §7below the  §8Black"
           },
           {
-            "text": "§7of §dThe Rift§7."
+            "text": "§8Lagoon §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -31790,10 +31781,10 @@
             "text": "§bLittlefoot §7has a §e1% §7chance to replace a"
           },
           {
-            "text": "§7random §cMonster §7in a §bGlacite Mineshaft§7, but is"
+            "text": "§7random §cMonster §7in a  §bGlacite Mineshaft§7, but is"
           },
           {
-            "text": "§7guaranteed to spawn in §3Littlefoot's Den §7however."
+            "text": "§7guaranteed to spawn in  §3Littlefoot's Den §7however."
           }
         ],
         "minecraft:profile": {
@@ -31896,7 +31887,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor V §7of the §cCatacombs§7. §cLivid"
+            "text": "§7The boss of §eFloor V §7of the  §cCatacombs§7. §cLivid"
           },
           {
             "text": "§7will create fel clones of himself with different masks."
@@ -32236,7 +32227,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aPlant Matter§7."
@@ -32415,7 +32406,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the endless maze of the §cCatacombs§7."
+            "text": "§7Found in the endless maze of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -32549,7 +32540,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -32661,7 +32652,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bLotus Atoll§7."
+            "text": "§7Found in the  §bLotus Atoll§7."
           }
         ],
         "minecraft:profile": {
@@ -32753,7 +32744,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bLotus Atoll§7."
+            "text": "§7Found in the  §bLotus Atoll§7."
           }
         ],
         "minecraft:profile": {
@@ -32878,7 +32869,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -33189,10 +33180,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bSquid Cave §7of the"
+            "text": "§7Found in the  §bSquid Cave §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -33265,7 +33256,7 @@
             "text": "§7Found during the §8Night ☽ §7by placing"
           },
           {
-            "text": "§5Moondew §7in a trap on §aThe Garden§7."
+            "text": "§5Moondew §7in a trap on  §aThe Garden§7."
           }
         ],
         "minecraft:profile": {
@@ -33877,10 +33868,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Courtyard §7of §5Scarelton §7on"
+            "text": "§7Found in the  §5Courtyard §7of  §5Scarelton §7on"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -34007,10 +33998,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §4Magma Chamber §7of"
+            "text": "§7Found in the  §4Magma Chamber §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -34149,7 +34140,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cCrimson Isle§7."
+            "text": "§7Found in the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -34281,10 +34272,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §eBurning Desert §7of"
+            "text": "§7Found in the  §eBurning Desert §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -34389,7 +34380,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from §cLava §dHotspots §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -34501,7 +34492,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -34800,7 +34791,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -35283,7 +35274,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cCrimson Isle §7after the"
+            "text": "§7Found in the  §cCrimson Isle §7after the"
           },
           {
             "text": "§6Blazing Volcano §7erupts."
@@ -35458,7 +35449,7 @@
             "text": ""
           },
           {
-            "text": "§7The first boss of §eFloor VII §7of the §cCatacombs§7."
+            "text": "§7The first boss of §eFloor VII §7of the  §cCatacombs§7."
           },
           {
             "text": "§cMaxor §7will summon immense amounts of §cWither Miners"
@@ -35683,10 +35674,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cSmoldering Tomb §7of the"
+            "text": "§7Found in the  §cSmoldering Tomb §7of the"
           },
           {
-            "text": "§cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -35802,7 +35793,7 @@
             "text": "§7Found in the §echests §7of §eFloors VI-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -35855,9 +35846,10 @@
     ]
   },
   "MINER_SKELETON_MONSTER": {
-    "itemId": "minecraft:skeleton_skull",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY2NDU1MTc0NjI4MSwKICAicHJvZmlsZUlkIiA6ICI5NTE3OTkxNjljYzE0MGY1OGM2MmRjOGZmZTU3NjBiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZdWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGRlOGJiZDdmNmQ3N2ExNjE0ODY1ZWY2YTFkMzFmNTNmNzk3NTUwZDE0ZWUyMWQxMDdhODQxNWMxNGI0OGNhNiIKICAgIH0KICB9Cn0=",
+    "itemId": "minecraft:player_head",
     "item": {
-      "id": "minecraft:skeleton_skull",
+      "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
           "id": "MINER_SKELETON_MONSTER"
@@ -35888,15 +35880,36 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bDiamond Reserve §7of"
+            "text": "§7Found in the  §bDiamond Reserve §7of"
           },
           {
-            "text": "§7the §eDeep Caverns§7."
+            "text": "§7the  §eDeep Caverns§7."
           }
         ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTY2NDU1MTc0NjI4MSwKICAicHJvZmlsZUlkIiA6ICI5NTE3OTkxNjljYzE0MGY1OGM2MmRjOGZmZTU3NjBiZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJZdWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGRlOGJiZDdmNmQ3N2ExNjE0ODY1ZWY2YTFkMzFmNTNmNzk3NTUwZDE0ZWUyMWQxMDdhODQxNWMxNGI0OGNhNiIKICAgIH0KICB9Cn0="
+            }
+          ]
+        },
         "minecraft:tooltip_display": {
           "hidden_components": [
-            "minecraft:dyed_color"
+            "minecraft:attribute_modifiers",
+            "minecraft:banner_patterns",
+            "minecraft:charged_projectiles",
+            "minecraft:dyed_color",
+            "minecraft:enchantments",
+            "minecraft:fireworks",
+            "minecraft:jukebox_playable",
+            "minecraft:map_id",
+            "minecraft:painting/variant",
+            "minecraft:potion_contents",
+            "minecraft:stored_enchantments",
+            "minecraft:trim",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content"
           ]
         }
       }
@@ -36056,9 +36069,10 @@
     ]
   },
   "MINER_ZOMBIE_MONSTER": {
-    "itemId": "minecraft:zombie_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTgzNDM2NiwKICAicHJvZmlsZUlkIiA6ICI2NmRmYzFmNTRlNTU0ZTZmODJjNTA5ZjM1NTJiYTkwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJadWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI4YTcwN2U4YTU4ZDJmZmUyOTc0NzRkMThkYWVlODY5NTFiMjE5OTQ1NjYzNThkYzBiNWQ3ZGNjOWUyZWQ5YiIKICAgIH0KICB9Cn0=",
+    "itemId": "minecraft:player_head",
     "item": {
-      "id": "minecraft:zombie_head",
+      "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
           "id": "MINER_ZOMBIE_MONSTER"
@@ -36086,15 +36100,36 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bDiamond Reserve §7of"
+            "text": "§7Found in the  §bDiamond Reserve §7of"
           },
           {
-            "text": "§7the §eDeep Caverns§7."
+            "text": "§7the  §eDeep Caverns§7."
           }
         ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTgzNDM2NiwKICAicHJvZmlsZUlkIiA6ICI2NmRmYzFmNTRlNTU0ZTZmODJjNTA5ZjM1NTJiYTkwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJadWFyaWciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWI4YTcwN2U4YTU4ZDJmZmUyOTc0NzRkMThkYWVlODY5NTFiMjE5OTQ1NjYzNThkYzBiNWQ3ZGNjOWUyZWQ5YiIKICAgIH0KICB9Cn0="
+            }
+          ]
+        },
         "minecraft:tooltip_display": {
           "hidden_components": [
-            "minecraft:dyed_color"
+            "minecraft:attribute_modifiers",
+            "minecraft:banner_patterns",
+            "minecraft:charged_projectiles",
+            "minecraft:dyed_color",
+            "minecraft:enchantments",
+            "minecraft:fireworks",
+            "minecraft:jukebox_playable",
+            "minecraft:map_id",
+            "minecraft:painting/variant",
+            "minecraft:potion_contents",
+            "minecraft:stored_enchantments",
+            "minecraft:trim",
+            "minecraft:unbreakable",
+            "minecraft:written_book_content"
           ]
         }
       }
@@ -36325,7 +36360,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -36491,7 +36526,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -36774,7 +36809,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -36917,7 +36952,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -37188,7 +37223,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aTasty Cheese§7."
@@ -37334,10 +37369,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Abandoned Quarry §7in"
+            "text": "§7Fished up from §bWater §7in the  §2Abandoned Quarry"
           },
           {
-            "text": "§7the §2Dwarven Mines§7."
+            "text": "§7in the §2Dwarven Mines§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -37633,10 +37668,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTranquility Sanctum §7of the"
+            "text": "§7Found in the  §bTranquility Sanctum §7of the"
           },
           {
-            "text": "§2Moonglade Marsh §7while it is §6Autumn §7or §3Winter§7."
+            "text": "§7 §2Moonglade Marsh §7while it is §6Autumn §7or §3Winter§7."
           }
         ],
         "minecraft:profile": {
@@ -37854,7 +37889,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -37979,7 +38014,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aCompost§7."
@@ -38122,10 +38157,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -38256,7 +38291,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aHoney Jar§7."
@@ -38402,7 +38437,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Heights §7on §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Heights §7on  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -38583,10 +38618,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §dMystic Marsh §7of"
+            "text": "§7Found in the  §dMystic Marsh §7of"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -38697,10 +38732,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bMushroom Gorge §7on"
+            "text": "§7Found in the  §bMushroom Gorge §7of"
           },
           {
-            "text": "§7the §eMushroom Desert§7."
+            "text": "§7the  §eMushroom Desert§7."
           }
         ],
         "minecraft:profile": {
@@ -38885,7 +38920,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7on the §cCrimson Isle§7."
+            "text": "§7Found in the  §5Stronghold §7of the  §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -39014,7 +39049,7 @@
             "text": ""
           },
           {
-            "text": "§7The fourth boss of §eFloor VII §7of the §cCatacombs§7."
+            "text": "§7The fourth boss of §eFloor VII §7of the  §cCatacombs§7."
           },
           {
             "text": "§cNecron §7will throw wither skulls and destroy platforms."
@@ -39500,7 +39535,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -39855,7 +39890,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §eDreadfarm §7of §dThe Rift§7."
+            "text": "§7Found in the  §eDreadfarm §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -40050,7 +40085,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -40189,7 +40224,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bOasis §7on the §eMushroom Desert§7."
+            "text": "§7Fished up from §bWater §7in the  §bOasis §7on the  §eMushroom Desert§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -40301,7 +40336,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bOasis §7on the §eMushroom Desert§7."
+            "text": "§7Fished up from §bWater §7in the  §bOasis §7on the  §eMushroom Desert§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -40397,7 +40432,7 @@
             "text": ""
           },
           {
-            "text": "§7Found defending the §5Dragons's Nest §7of §dThe End§7."
+            "text": "§7Found defending the  §5Dragons's Nest §7of  §dThe End§7."
           }
         ]
       }
@@ -40747,7 +40782,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -41069,7 +41104,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bRuins §7in the §aHub§7."
+            "text": "§7Found in the  §bRuins §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -41230,7 +41265,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -41460,7 +41495,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bHowling Cave §7of §3The Park§7."
+            "text": "§7Found in the  §bHowling Cave §7of  §3The Park§7."
           }
         ],
         "minecraft:profile": {
@@ -41599,7 +41634,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §ePangolin Hidaways §7on §6Torrhus Canyon§7."
+            "text": "§7Found in the  §ePangolin Hidaways §7on  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -42560,10 +42595,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from the §cPlhlegblast Pool §7in"
+            "text": "§7Fished up from §cLava §7in the  §cPlhlegblast Pool §7in"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7the  §cCrimson Isle§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -42737,10 +42772,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §6Goblin Holdout §7in"
+            "text": "§7Fished up from §bWater §7in the  §6Goblin Holdout §7in"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -42962,10 +42997,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bRestless Cave §7in the"
+            "text": "§7Found in the  §bRestless Cave §7in the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -43200,13 +43235,13 @@
             "text": "§2Powder Ghasts §7have a §e0.02% §7chance to spawn"
           },
           {
-            "text": "§7when any player within the §2Dwarven Mines §7breaks"
+            "text": "§7when any player within the  §2Dwarven Mines §7breaks"
           },
           {
             "text": "§7any §6Mithril Ore§7. It can spawn in §efour §7areas"
           },
           {
-            "text": "§7central of the §2Dwarven Mines§7."
+            "text": "§7central of the  §2Dwarven Mines§7."
           }
         ],
         "minecraft:profile": {
@@ -43282,7 +43317,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aJelly§7."
@@ -43644,7 +43679,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor III §7of the §cCatacombs§7."
+            "text": "§7The boss of §eFloor III §7of the  §cCatacombs§7."
           },
           {
             "text": "§cThe Professor §7has three phases, in which you must"
@@ -43864,7 +43899,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -44351,7 +44386,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §bLotus Atoll§7."
+            "text": "§7Fished up from §bWater §7in the  §bLotus Atoll§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -44449,7 +44484,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §fMountaintop §7of §dThe Rift§7."
+            "text": "§7Found in the  §fMountaintop §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -44633,7 +44668,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -44735,7 +44770,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §6Ant's Cave §7on §6Torrhus Canyon§7."
+            "text": "§7Found in  §6Ant's Cave §7on  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -44899,10 +44934,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bOasis §7on"
+            "text": "§7Found in the  §bOasis §7on"
           },
           {
-            "text": "§7the §eMushroom Desert§7."
+            "text": "§7the  §eMushroom Desert§7."
           }
         ],
         "minecraft:profile": {
@@ -44986,7 +45021,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from §cLava §dHotspots §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -45116,7 +45151,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den §7during any §bWeather§7."
+            "text": "§7Found in  §cSpider's Den §7during any §bWeather§7."
           }
         ],
         "minecraft:profile": {
@@ -45231,7 +45266,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden §7and  §bSewers §7of the  §aHub§7."
           },
           {
             "text": "§7Attracted to §aPlant Matter§7."
@@ -45386,17 +45421,16 @@
     "name": "Redstone Miner",
     "type": "NPC"
   },
-  "REDSTONE_PIGMAN_MONSTER": {
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzRlOWM2ZTk4NTgyZmZkOGZmOGZlYjMzMjJjZDE4NDljNDNmYjE2YjE1OGFiYjExY2E3YjQyZWRhNzc0M2ViIn19fQ",
-    "itemId": "minecraft:player_head",
+  "REDSTONE_PIGLIN_MONSTER": {
+    "itemId": "minecraft:piglin_head",
     "item": {
-      "id": "minecraft:player_head",
+      "id": "minecraft:paper",
       "components": {
         "minecraft:custom_data": {
-          "id": "REDSTONE_PIGMAN_MONSTER"
+          "id": "REDSTONE_PIGLIN_MONSTER"
         },
         "minecraft:custom_name": {
-          "text": "§bRedstone Pigman §7(§cMonster§7)"
+          "text": "§bRedstone Piglin §7(§cMonster§7)"
         },
         "minecraft:lore": [
           {
@@ -45415,20 +45449,13 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bPigmen's Den §7in"
+            "text": "§7Found in the  §cRedstone Caverns §7in"
           },
           {
-            "text": "§7the §eDeep Caverns§7."
+            "text": "§7the  §eDeep Caverns§7."
           }
         ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzRlOWM2ZTk4NTgyZmZkOGZmOGZlYjMzMjJjZDE4NDljNDNmYjE2YjE1OGFiYjExY2E3YjQyZWRhNzc0M2ViIn19fQ"
-            }
-          ]
-        },
+        "minecraft:item_model": "minecraft:piglin_head",
         "minecraft:tooltip_display": {
           "hidden_components": [
             "minecraft:dyed_color"
@@ -45436,10 +45463,10 @@
         }
       }
     },
-    "name": "Redstone Pigman §7(§cMonster§7)",
+    "name": "Redstone Piglin §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "Redstone Pigman",
+        "name": "Redstone Piglin",
         "mobLevel": 8,
         "xp": 8,
         "combatXp": 12,
@@ -45541,7 +45568,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -46018,10 +46045,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bRestless Cave §7in the"
+            "text": "§7Found in the  §bRestless Cave §7in the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -48168,7 +48195,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor VI §7of the §cCatacombs§7. §cSadan"
+            "text": "§7The boss of §eFloor VI §7of the  §cCatacombs§7. §cSadan"
           },
           {
             "text": "§7has three phases, in which you must slay §dTerracottas"
@@ -48684,10 +48711,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -49007,7 +49034,7 @@
             "text": "§7Found in the endless maze of §eFloors I-II"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -49077,7 +49104,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor II §7of the §cCatacombs§7."
+            "text": "§7The boss of §eFloor II §7of the  §cCatacombs§7."
           },
           {
             "text": "§cScarf §7has two phases, in which you must slay"
@@ -49336,7 +49363,7 @@
             "text": "§7Found in §eplayer-made §7tunnels within"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -49692,7 +49719,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §eVillage Plaza §7of §dThe Rift§7."
+            "text": "§7Found in the  §eVillage Plaza §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -49767,10 +49794,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cDrowned Reliquary §7of"
+            "text": "§7Found in the  §cDrowned Reliquary §7of"
           },
           {
-            "text": "§7the §2Moonglade Marsh§7."
+            "text": "§7the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -49860,7 +49887,7 @@
             "text": ""
           },
           {
-            "text": "§7Explodes from a §aLily Pad §7on §bLotus Atoll§7."
+            "text": "§7Explodes from a §aLily Pad §7on  §bLotus Atoll§7."
           }
         ],
         "minecraft:profile": {
@@ -49947,7 +49974,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -50031,7 +50058,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -50122,7 +50149,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -50418,7 +50445,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Dragons's Nest §7of §dThe End§7."
+            "text": "§7Found in the  §5Dragons's Nest §7of  §dThe End§7."
           }
         ],
         "minecraft:profile": {
@@ -50612,7 +50639,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7on §6Torrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7on  §6Torrhus"
           },
           {
             "text": "§6Canyon§7."
@@ -50892,7 +50919,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bWest Village §7of §dThe Rift§7."
+            "text": "§7Found in the  §bWest Village §7of §dThe Rift§7."
           }
         ],
         "minecraft:profile": {
@@ -51065,10 +51092,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bOasis §7and the §bShepherd's"
+            "text": "§7Found in the  §bOasis §7and the  §bShepherd's"
           },
           {
-            "text": "§bKeep §7on the §eMushroom Desert§7."
+            "text": "§bKeep §7on the  §eMushroom Desert§7."
           }
         ],
         "minecraft:profile": {
@@ -51146,10 +51173,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §3Murkwater Depths §7of the"
+            "text": "§7Found in the  §3Murkwater Depths §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -51670,7 +51697,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -51755,7 +51782,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §aWyld Woods §7of §dThe Rift§7."
+            "text": "§7Found in the  §aWyld Woods §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -51830,7 +51857,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -52116,7 +52143,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up on §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -52427,7 +52454,7 @@
             "text": "§7Found in the endless maze of §eFloors I-III"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -52525,7 +52552,7 @@
             "text": "§7Found in the endless maze of §eFloors II-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -52623,7 +52650,7 @@
             "text": "§7Found in the endless maze of §eFloors II-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -52720,7 +52747,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ]
       }
@@ -52778,7 +52805,7 @@
             "text": "§7Found in the endless maze of §eFloors I-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -52873,7 +52900,7 @@
             "text": "§7Forms from the skulls of the slain of"
           },
           {
-            "text": "§eFloors III-VI §7of the §cCatacombs§7."
+            "text": "§eFloors III-VI §7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -52979,7 +53006,7 @@
             "text": "§7Forms from the skulls of the slain of"
           },
           {
-            "text": "§eFloors VI-VII §7of the §cCatacombs§7."
+            "text": "§eFloors VI-VII §7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -53118,7 +53145,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands §7below §eY§7=§e30§7."
+            "text": "§7Found on  §aPrivate Islands §7below §eY§7=§e30§7."
           }
         ],
         "minecraft:profile": {
@@ -53186,10 +53213,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Jungle §7of the"
-          },
-          {
-            "text": "§5Crystal Hollows§7."
+            "text": "§7Found in the  §2Jungle §7of the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -53291,7 +53315,7 @@
             "text": ""
           },
           {
-            "text": "§7Found infesting §aThe Garden§7."
+            "text": "§7Found infesting  §aThe Garden§7."
           },
           {
             "text": "§7Attracted to §aPlant Matter§7."
@@ -53519,10 +53543,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cSmoldering Tomb §7of the"
+            "text": "§7Found in the  §cSmoldering Tomb §7of the"
           },
           {
-            "text": "§cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -53726,10 +53750,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the Hidden Cavern of the"
+            "text": "§7Found in the  Hidden Caverns of the"
           },
           {
-            "text": "§eDeep Caverns§7."
+            "text": "§7 §eDeep Caverns§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -53763,6 +53787,12 @@
           {
             "id": "ENCHANTED_GUNPOWDER",
             "chance": 0.005,
+            "minAmount": 1,
+            "maxAmount": 1
+          },
+          {
+            "id": "LAPIS_LEGACY_DISC",
+            "chance": 0.001,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -53805,7 +53835,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -53893,7 +53923,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the endless maze of the §cCatacombs§7."
+            "text": "§7Found in the endless maze of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -54015,7 +54045,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7on §6Torrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7of  §6Torrhus"
           },
           {
             "text": "§6Canyon§7."
@@ -54145,10 +54175,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bHowling§7, §bSoul§7, or"
+            "text": "§7Found in the  §bHowling§7,  §bSoul§7, or"
           },
           {
-            "text": "§bSpirit Caves §7of §3The Park§7."
+            "text": "§7 §bSpirit Caves §7of  §3The Park§7."
           }
         ],
         "minecraft:profile": {
@@ -54315,7 +54345,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -54495,7 +54525,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den§7."
+            "text": "§7Found in  §cSpider's Den§7."
           }
         ],
         "minecraft:profile": {
@@ -54660,7 +54690,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ],
         "minecraft:profile": {
@@ -54762,10 +54792,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §3Murkwater Depths §7and §3Kelpwoven"
+            "text": "§7Found in the  §3Murkwater Depths §7and  §3Kelpwoven"
           },
           {
-            "text": "§3Tunnels §7of the §2Moonglade Marsh§7."
+            "text": "§3Tunnels §7of the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -54860,7 +54890,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cStillgore Château §7of §dThe"
+            "text": "§7Found in the  §cStillgore Château §7of §dThe"
           },
           {
             "text": "§dRift§7."
@@ -54953,7 +54983,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den§7."
+            "text": "§7Found in  §cSpider's Den§7."
           }
         ],
         "minecraft:profile": {
@@ -55193,7 +55223,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -55303,7 +55333,7 @@
             "text": "§7Fished up from §bWater §7in §aNon-Specialized"
           },
           {
-            "text": "§7islands or spawned in §3Birch Park's §7pond."
+            "text": "§7islands or spawned in  §3Birch Park's §7pond."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -55475,7 +55505,7 @@
             "text": "§5Star Sentries §7will spawn near §5Fallen Stars"
           },
           {
-            "text": "§7in the §2Dwarven Mines§7."
+            "text": "§7in the  §2Dwarven Mines§7."
           },
           {
             "text": ""
@@ -55484,13 +55514,13 @@
             "text": "§5Fallen Stars §7randomly fall in these locations:"
           },
           {
-            "text": "§2Cliffside Veins§7, §2Far Reserve§7, §6Goblin Burrows§7,"
+            "text": "§7 §2Cliffside Veins§7,  §2Far Reserve§7,  §6Goblin Burrows§7,"
           },
           {
-            "text": "§3Great Ice Wall§7, §2Rampart's Quarry§7, §2Royal Mines§7,"
+            "text": "§7 §3Great Ice Wall§7,  §2Rampart's Quarry§7,  §2Royal Mines§7,"
           },
           {
-            "text": "§7and the §2Upper Mines§7."
+            "text": "§7and the  §2Upper Mines§7."
           }
         ],
         "minecraft:profile": {
@@ -55621,7 +55651,7 @@
             "text": "§7Found in §eplayer-made §7tunnels within"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -55736,7 +55766,7 @@
             "text": ""
           },
           {
-            "text": "§7The second boss of §eFloor VII §7of the §cCatacombs§7."
+            "text": "§7The second boss of §eFloor VII §7of the  §cCatacombs§7."
           },
           {
             "text": "§cStorm §7will create lots of lighting after a §5 §7second"
@@ -55781,7 +55811,7 @@
             "text": ""
           },
           {
-            "text": "§7Dug up from §eGriffin Burrows §7in the §aHub§7."
+            "text": "§7Dug up from §eGriffin Burrows §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -56025,7 +56055,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §cLava §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §cLava §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -56159,7 +56189,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -56405,10 +56435,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Time Chamber in the"
+            "text": "§7Found in the  §2Time Chamber in the"
           },
           {
-            "text": "§fMountaintop §7of §dThe Rift§7."
+            "text": "§7 §fMountaintop §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -56518,7 +56548,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -56684,7 +56714,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -56752,7 +56782,7 @@
             "text": ""
           },
           {
-            "text": "§7May §cinvade §7the §2Dwarven Mines§7!"
+            "text": "§7May §cinvade §7the  §2Dwarven Mines§7!"
           }
         ],
         "minecraft:profile": {
@@ -56818,7 +56848,7 @@
             "text": "§7Found in the endless maze of §eFloors IV-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -56912,7 +56942,7 @@
             "text": "§7Found in the endless maze of §eFloors IV-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -58180,7 +58210,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -58444,7 +58474,7 @@
             "text": "§7Found in the endless maze of §eFloors E-III"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -59448,7 +59478,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -59689,13 +59719,13 @@
             "text": ""
           },
           {
-            "text": "§7Like gravity, it's pretty attractive."
+            "text": "§7Like gravity, it's weirdly attractive."
           },
           {
             "text": ""
           },
           {
-            "text": "§7Found in the §bWest Village §7and §eVillage"
+            "text": "§7Found in the  §bWest Village §7and  §eVillage"
           },
           {
             "text": "§ePlaza §7of §dThe Rift§7."
@@ -59759,7 +59789,7 @@
             "text": "§7Found in the §eFloor VI §7boss fight"
           },
           {
-            "text": "§7inside the §cCatacombs§7."
+            "text": "§7inside the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -59841,7 +59871,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bLotus Atoll§7. Feed it §6Trophy"
+            "text": "§7Found in the  §bLotus Atoll§7. Feed it §6Trophy"
           },
           {
             "text": "§6Frogs §7to make it §c§lEXPLODE§7!"
@@ -59973,7 +60003,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -60179,7 +60209,7 @@
             "text": ""
           },
           {
-            "text": "§7The boss of §eFloor IV §7of the §cCatacombs§7."
+            "text": "§7The boss of §eFloor IV §7of the  §cCatacombs§7."
           },
           {
             "text": "§cThorn §7will summon spirit animals that you must"
@@ -60450,7 +60480,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cStillgore Château §7of §dThe"
+            "text": "§7Found in the  §cStillgore Château §7of §dThe"
           },
           {
             "text": "§dRift§7."
@@ -60531,7 +60561,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle§7."
+            "text": "§7Fished up from §cLava §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -60640,7 +60670,7 @@
             "text": "§5Thysts §7spawn from mining §5Amethyst§7,"
           },
           {
-            "text": "§7but only while in the §5Crystal Hollows§7."
+            "text": "§7but only while in the  §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -60757,10 +60787,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cDrowned Reliquary §7of"
+            "text": "§7Found in the  §cDrowned Reliquary §7of"
           },
           {
-            "text": "§7the §2Moonglade Marsh§7."
+            "text": "§7the  §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -61071,7 +61101,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §6Torrhus Canyon§7."
+            "text": "§7Found in the  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -61154,7 +61184,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -61462,7 +61492,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §6Torrhus Canyon§7."
+            "text": "§7Fished up from §bWater §7in the  §6Torrhus Canyon§7."
           },
           {
             "text": "§5§lEPIC SEA CREATURE"
@@ -61584,7 +61614,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den §7during §eThunderstorms§7."
+            "text": "§7Found in  §cSpider's Den §7during §eThunderstorms§7."
           }
         ],
         "minecraft:profile": {
@@ -61676,7 +61706,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §2Backwater Bayou§7."
+            "text": "§7Fished up from §bWater §7in the  §2Backwater Bayou§7."
           },
           {
             "text": "§f§lCOMMON SEA CREATURE"
@@ -61770,7 +61800,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §bUpper Mines §7of the §2Dwarven Mines§7."
+            "text": "§7Found in  §bUpper Mines §7of the  §2Dwarven Mines§7."
           }
         ],
         "minecraft:profile": {
@@ -62429,7 +62459,7 @@
             "text": ""
           },
           {
-            "text": "§7Chosen by §4§lThe Watcher §7of the §cCatacombs§7."
+            "text": "§7Chosen by §4§lThe Watcher §7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -62507,7 +62537,7 @@
             "text": "§7Forms from the skulls of the slain of"
           },
           {
-            "text": "§7the §cCatacombs§7."
+            "text": "§7the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -62570,7 +62600,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -62722,7 +62752,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -62870,7 +62900,7 @@
             "text": "§7of any §cMonster §7or §3Sea Creature §7slain"
           },
           {
-            "text": "§7on the §cCrimson Isle§7."
+            "text": "§7on the  §cCrimson Isle§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -63003,10 +63033,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §2Murkwater Loch §7of the"
+            "text": "§7Found in the  §2Murkwater Loch §7of the"
           },
           {
-            "text": "§2Moonglade Marsh§7."
+            "text": "§7 §2Moonglade Marsh§7."
           }
         ],
         "minecraft:profile": {
@@ -63948,7 +63978,7 @@
             "text": ""
           },
           {
-            "text": "§7Found behind the §dVoid Sepulture §7of §dThe End§7."
+            "text": "§7Found behind the  §dVoid Sepulture §7of  §dThe End§7."
           }
         ],
         "minecraft:profile": {
@@ -64036,7 +64066,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §dVoid Sepulture §7of §dThe End§7."
+            "text": "§7Found in the  §dVoid Sepulture §7of  §dThe End§7."
           }
         ],
         "minecraft:profile": {
@@ -64186,7 +64216,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in the §cCrimson Isle §dHotspots§7."
+            "text": "§7Fished up from §cLava §dHotspots §7in the  §cCrimson Isle§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -64284,7 +64314,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §eDreadfarm §7of §dThe Rift§7."
+            "text": "§7Found in the  §eDreadfarm §7of §dThe Rift§7."
           },
           {
             "text": ""
@@ -64362,7 +64392,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den§7."
+            "text": "§7Found in  §cSpider's Den§7."
           }
         ],
         "minecraft:profile": {
@@ -64639,10 +64669,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §dMystic Marsh §7of"
+            "text": "§7Found in the  §dMystic Marsh §7of"
           },
           {
-            "text": "§7the §cCrimson Isle §7or created by"
+            "text": "§7the  §cCrimson Isle §7or created by"
           },
           {
             "text": "§7bring two §cExe §7together."
@@ -64758,7 +64788,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §aHub§7."
+            "text": "§7Fished up from §bWater §7in the  §aHub§7."
           },
           {
             "text": "§d§lMYTHIC SEA CREATURE"
@@ -64872,10 +64902,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bTorrhus Springs §7and §bTorrhus"
+            "text": "§7Found in the  §bTorrhus Springs §7and  §bTorrhus"
           },
           {
-            "text": "§bDepths §7of §6Torrhus Canyon§7."
+            "text": "§bDepths §7of  §6Torrhus Canyon§7."
           }
         ],
         "minecraft:profile": {
@@ -64962,10 +64992,10 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §6Goblin Holdout §7in"
+            "text": "§7Fished up from §bWater §7in the  §6Goblin Holdout §7in"
           },
           {
-            "text": "§7the §5Crystal Hollows§7."
+            "text": "§7the  §5Crystal Hollows§7."
           },
           {
             "text": "§9§lRARE SEA CREATURE"
@@ -65086,7 +65116,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in §cSpider's Den§7."
+            "text": "§7Found in  §cSpider's Den§7."
           }
         ],
         "minecraft:profile": {
@@ -65450,7 +65480,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up from §bWater §7in the §2Moonglade Marsh§7."
+            "text": "§7Fished up from §bWater §7in the  §2Moonglade Marsh§7."
           },
           {
             "text": "§a§lUNCOMMON SEA CREATURE"
@@ -65701,7 +65731,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bHowling Cave §7of §3The Park§7."
+            "text": "§7Found in the  §bHowling Cave §7of  §3The Park§7."
           }
         ],
         "minecraft:profile": {
@@ -65883,7 +65913,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -66029,7 +66059,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ],
         "minecraft:profile": {
@@ -66291,7 +66321,7 @@
             "text": "§7Found in the §eFloor VII §7boss fight"
           },
           {
-            "text": "§7inside the §cCatacombs§7."
+            "text": "§7inside the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -66388,7 +66418,7 @@
             "text": "§7Found in the §cMaster Mode §eFloor VII"
           },
           {
-            "text": "§7boss fight inside the §cCatacombs§7."
+            "text": "§7boss fight inside the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -66455,7 +66485,7 @@
             "text": "§7Found in the §eFloor VII §7boss fight"
           },
           {
-            "text": "§7inside the §cCatacombs§7."
+            "text": "§7inside the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -66548,10 +66578,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7of"
+            "text": "§7Found in the  §5Stronghold §7of the"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -66660,10 +66690,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Stronghold §7of"
+            "text": "§7Found in the  §5Stronghold §7of the"
           },
           {
-            "text": "§7the §cCrimson Isle§7."
+            "text": "§7 §cCrimson Isle§7."
           }
         ],
         "minecraft:profile": {
@@ -66843,7 +66873,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §bRuins §7in the §aHub§7."
+            "text": "§7Found in the  §bRuins §7in the  §aHub§7."
           }
         ],
         "minecraft:profile": {
@@ -67150,7 +67180,7 @@
             "text": ""
           },
           {
-            "text": "§7Fished up in §cJerry's Workshop§7."
+            "text": "§7Fished up from §bWater §7in  §cJerry's Workshop§7."
           },
           {
             "text": "§6§lLEGENDARY SEA CREATURE"
@@ -67291,10 +67321,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cMagma Fields §7of the"
+            "text": "§7Found in the  §cMagma Fields §7of the"
           },
           {
-            "text": "§5Crystal Hollows§7."
+            "text": "§7 §5Crystal Hollows§7."
           }
         ],
         "minecraft:profile": {
@@ -67455,7 +67485,7 @@
             "text": ""
           },
           {
-            "text": "§7Summoned within the §5Dragon's Nest §7of §dThe End"
+            "text": "§7Summoned within the  §5Dragon's Nest §7of  §dThe End"
           },
           {
             "text": "§7via §5Summoning Eyes§7."
@@ -67607,7 +67637,7 @@
             "text": "§7One of many minibosses that can be"
           },
           {
-            "text": "§7found within the §cCatacombs§7."
+            "text": "§7found within the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -67713,10 +67743,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Zealot Bruiser Hideout"
+            "text": "§7Found in the  §5Zealot Bruiser Hideout"
           },
           {
-            "text": "§7of §dThe End§7."
+            "text": "§7of  §dThe End§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -67802,7 +67832,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §5Dragons's Nest §7of §dThe End§7."
+            "text": "§7Found in the  §5Dragons's Nest §7of  §dThe End§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -67964,10 +67994,10 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §dMystic Marsh §7of"
+            "text": "§7Found in the  §dMystic Marsh §7of"
           },
           {
-            "text": "§7the §cCrimson Isle §7or created by"
+            "text": "§7the  §cCrimson Isle §7or created by"
           },
           {
             "text": "§7bring two §cWai §7together."
@@ -68153,7 +68183,7 @@
             "text": "§7Found in the endless maze of §eFloors VI-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -68250,7 +68280,7 @@
             "text": "§7Found in the endless maze of §eFloors E-II"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -68331,7 +68361,7 @@
             "text": "§7Found in the endless maze of §eFloors III-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:profile": {
@@ -68436,7 +68466,7 @@
             "text": "§7Found in the endless maze of §eFloor VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -68524,7 +68554,7 @@
             "text": ""
           },
           {
-            "text": "§7Found on §aPrivate Islands§7."
+            "text": "§7Found on  §aPrivate Islands§7."
           }
         ]
       }
@@ -68593,7 +68623,7 @@
             "text": "§7Found in the endless maze of §eFloors III-VII"
           },
           {
-            "text": "§7of the §cCatacombs§7."
+            "text": "§7of the  §cCatacombs§7."
           }
         ],
         "minecraft:tooltip_display": {
@@ -68691,7 +68721,7 @@
             "text": ""
           },
           {
-            "text": "§7Found in the §cGraveyard §7in the §aHub§7."
+            "text": "§7Found in the  §cGraveyard §7of the  §aHub§7."
           }
         ],
         "minecraft:profile": {

@@ -59002,13 +59002,6 @@
   },
   {
     "type": "mob",
-    "id": "ADVENTURER_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Merchant"
-    }
-  },
-  {
-    "type": "mob",
     "id": "ADVENTURER_SAUL_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Adventurer_Saul"
@@ -60185,6 +60178,13 @@
     "id": "COLORE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Colore"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "COMBAT_MERCHANT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Merchant"
     }
   },
   {
@@ -63878,7 +63878,7 @@
   },
   {
     "type": "mob",
-    "id": "REDSTONE_PIGMAN_MONSTER",
+    "id": "REDSTONE_PIGLIN_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Redstone_Pigman"
     }

@@ -840,156 +840,6 @@
     }
   },
   {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 8
-      }
-    ],
-    "result": {
-      "id": "ROTTEN_FLESH",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 8
-      }
-    ],
-    "result": {
-      "id": "BONE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "STRING",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 14
-      }
-    ],
-    "result": {
-      "id": "SLIME_BALL",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "SULPHUR",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 500
-      }
-    ],
-    "result": {
-      "id": "ZOMBIE_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 500
-      }
-    ],
-    "result": {
-      "id": "SKELETON_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 2500
-      }
-    ],
-    "result": {
-      "id": "VILLAGE_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10000
-      }
-    ],
-    "result": {
-      "id": "INTIMIDATION_TALISMAN",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "ADVENTURER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 250
-      }
-    ],
-    "result": {
-      "id": "BEGINNER_COMBAT_SACK",
-      "count": 1
-    }
-  },
-  {
     "type": "crafting",
     "keys": [
       {
@@ -15794,6 +15644,156 @@
     ],
     "result": {
       "id": "COLOSSAL_EXP_BOTTLE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 8
+      }
+    ],
+    "result": {
+      "id": "ROTTEN_FLESH",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 8
+      }
+    ],
+    "result": {
+      "id": "BONE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 10
+      }
+    ],
+    "result": {
+      "id": "STRING",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 14
+      }
+    ],
+    "result": {
+      "id": "SLIME_BALL",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 10
+      }
+    ],
+    "result": {
+      "id": "SULPHUR",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 500
+      }
+    ],
+    "result": {
+      "id": "ZOMBIE_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 500
+      }
+    ],
+    "result": {
+      "id": "SKELETON_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 2500
+      }
+    ],
+    "result": {
+      "id": "VILLAGE_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 10000
+      }
+    ],
+    "result": {
+      "id": "INTIMIDATION_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "COMBAT_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 250
+      }
+    ],
+    "result": {
+      "id": "BEGINNER_COMBAT_SACK",
       "count": 1
     }
   },
@@ -37798,6 +37798,62 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "HIDDEN_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "FELINE_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "HEARTY_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "LEAFY_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "TIMED_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "RIPPED_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "RESONATING_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "VOIDED_BLUEPRINT_SCRAP",
+        "count": 1
+      },
+      {
+        "id": "FOOLS_BLUEPRINT_SCRAP",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "result": {
+      "id": "GOLD_GOLEM_PET_BLUEPRINT",
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "GOLD_INGOT",
         "count": 1
       }
@@ -38381,6 +38437,26 @@
     ],
     "result": {
       "id": "GIANT_IRON_ENGINE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "GOLEMSMITH_GERTRUDE_NPC",
+    "inputs": [
+      {
+        "id": "GOLEMHEART",
+        "count": 1
+      },
+      {
+        "id": "GOLD_INGOT",
+        "count": 64
+      }
+    ],
+    "result": {
+      "type": "pet",
+      "pet": "GOLD_GOLEM",
+      "tier": "SPECIAL",
       "count": 1
     }
   },

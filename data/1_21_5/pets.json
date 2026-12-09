@@ -11658,7 +11658,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -11675,11 +11675,11 @@
           ],
           "INTELLIGENCE": [
             1.5,
-            100
+            150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -11703,7 +11703,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -11766,7 +11766,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -11785,9 +11785,9 @@
             1.5,
             150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -11811,7 +11811,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -11872,7 +11872,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -11899,9 +11899,9 @@
             1.5,
             150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -11925,7 +11925,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -11998,7 +11998,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -12025,9 +12025,9 @@
             1.5,
             150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -12051,7 +12051,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -12124,7 +12124,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -12136,9 +12136,11 @@
           "§7mana",
           "",
           "§6Mite Bait",
-          "§7Gain a §a{2}% §7chance to dig up a bonus",
-          "§cNest Endermite §7per §d+1 Pet Luck",
-          "§8(Stacks above 100%)",
+          "§7When mining Ender Nodes, grants a",
+          "§a+{2}% §7chance to spawn an additional",
+          "§dNest Endermite §7for every §61 Mining",
+          "§6Fortune §7you have.",
+          "§8(Max 200 Mining Fortune)",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§6§lLEGENDARY PET"
@@ -12153,16 +12155,16 @@
             40
           ],
           "2": [
-            0,
-            3
+            0.01,
+            1
           ],
           "INTELLIGENCE": [
             1.5,
             150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -12186,7 +12188,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -12222,13 +12224,19 @@
                 "text": "§6Mite Bait"
               },
               {
-                "text": "§7Gain a §a{2}% §7chance to dig up a bonus"
+                "text": "§7When mining Ender Nodes, grants a"
               },
               {
-                "text": "§cNest Endermite §7per §d+1 Pet Luck"
+                "text": "§a+{2}% §7chance to spawn an additional"
               },
               {
-                "text": "§8(Stacks above 100%)"
+                "text": "§dNest Endermite §7for every §61 Mining"
+              },
+              {
+                "text": "§6Fortune §7you have."
+              },
+              {
+                "text": "§8(Max 200 Mining Fortune)"
               },
               {
                 "text": ""
@@ -12274,7 +12282,7 @@
           "§8Mining Pet",
           "",
           "§7Intelligence: §b+{INTELLIGENCE}",
-          "§7Pet Luck: §d+{PET_LUCK}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6More Stonks",
           "§7Gain more exp orbs for breaking end",
@@ -12286,9 +12294,11 @@
           "§7mana",
           "",
           "§6Mite Bait",
-          "§7Gain a §a{2}% §7chance to dig up a bonus",
-          "§cNest Endermite §7per §d+1 Pet Luck",
-          "§8(Stacks above 100%)",
+          "§7When mining Ender Nodes, grants a",
+          "§a+{2}% §7chance to spawn an additional",
+          "§dNest Endermite §7for every §61 Mining",
+          "§6Fortune §7you have.",
+          "§8(Max 200 Mining Fortune)",
           "",
           "§6Sacrificer",
           "§7Increases the odds of rolling for",
@@ -12307,8 +12317,8 @@
             40
           ],
           "2": [
-            0,
-            3
+            0.01,
+            1
           ],
           "3": [
             0.1,
@@ -12318,9 +12328,9 @@
             1.5,
             150
           ],
-          "PET_LUCK": [
-            0.1,
-            10
+          "MINING_FORTUNE": [
+            0.25,
+            25
           ]
         },
         "item": {
@@ -12344,7 +12354,7 @@
                 "text": "§7Intelligence: §b+{INTELLIGENCE}"
               },
               {
-                "text": "§7Pet Luck: §d+{PET_LUCK}"
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
               },
               {
                 "text": ""
@@ -12380,13 +12390,19 @@
                 "text": "§6Mite Bait"
               },
               {
-                "text": "§7Gain a §a{2}% §7chance to dig up a bonus"
+                "text": "§7When mining Ender Nodes, grants a"
               },
               {
-                "text": "§cNest Endermite §7per §d+1 Pet Luck"
+                "text": "§a+{2}% §7chance to spawn an additional"
               },
               {
-                "text": "§8(Stacks above 100%)"
+                "text": "§dNest Endermite §7for every §61 Mining"
+              },
+              {
+                "text": "§6Fortune §7you have."
+              },
+              {
+                "text": "§8(Max 200 Mining Fortune)"
               },
               {
                 "text": ""
@@ -16648,6 +16664,198 @@
           }
         },
         "variablesOffset": 100
+      }
+    }
+  },
+  "GOLD_GOLEM": {
+    "id": "GOLD_GOLEM",
+    "name": "Gold Golem",
+    "tiers": {
+      "SPECIAL": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2MTQ1MDY3MywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzUwZjJlNmE2NDNhOWU1ZTU5ZDY5ZDAyYTE5MjEzYTA2MzUwODA5ZDc0MDNmNmI5MDg3YzExNmZjYmUyMTFjIgogICAgfQogIH0KfQ==",
+        "lore": [
+          "§8Mining Pet",
+          "",
+          "§7Trophy Chance: §6+{TROPHY_CHANCE}%",
+          "§7Treasure Chance: §6+{TREASURE_CHANCE}%",
+          "§7Mining Speed: §6+{MINING_SPEED}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
+          "§7Foraging Fortune: §6+{FORAGING_FORTUNE}",
+          "§7Farming Fortune: §6+{FARMING_FORTUNE}",
+          "",
+          "§6Coin Forge",
+          "§7Earn §6+{0} Coins §7every minute.",
+          "",
+          "§6Bragging Rights",
+          "§7Allows you to say: \"No, I'm not going",
+          "§7to tell you how I got my §cGold Golem",
+          "§cPet§7.\" and \"As far as I'm aware I'm",
+          "§7the only one in the entirety of",
+          "§aSkyBlock §7with a §cGold Golem Pet§7, and I",
+          "§7would quite like to keep that",
+          "§7distinction.\" in chat.",
+          "",
+          "§6Golem Whisperer",
+          "§7Allows you to speak to §cCopper§7, §fIron§7,",
+          "§7and §6Gold Golems §7by right-clicking",
+          "§7them.",
+          "",
+          "§8§l* §8Soulbound §8§l*",
+          "§c§lSPECIAL PET"
+        ],
+        "variables": {
+          "0": [
+            0,
+            0
+          ],
+          "TROPHY_CHANCE": [
+            0,
+            0
+          ],
+          "TREASURE_CHANCE": [
+            0,
+            0
+          ],
+          "MINING_SPEED": [
+            0,
+            0
+          ],
+          "MINING_FORTUNE": [
+            0,
+            0
+          ],
+          "FORAGING_FORTUNE": [
+            0,
+            0
+          ],
+          "FARMING_FORTUNE": [
+            0,
+            0
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"GOLD_GOLEM\",\"tier\":\"SPECIAL\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §cGold Golem"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Mining Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Trophy Chance: §6+{TROPHY_CHANCE}%"
+              },
+              {
+                "text": "§7Treasure Chance: §6+{TREASURE_CHANCE}%"
+              },
+              {
+                "text": "§7Mining Speed: §6+{MINING_SPEED}"
+              },
+              {
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
+              },
+              {
+                "text": "§7Foraging Fortune: §6+{FORAGING_FORTUNE}"
+              },
+              {
+                "text": "§7Farming Fortune: §6+{FARMING_FORTUNE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Coin Forge"
+              },
+              {
+                "text": "§7Earn §6+{0} Coins §7every minute."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Bragging Rights"
+              },
+              {
+                "text": "§7Allows you to say: \"No, I'm not going"
+              },
+              {
+                "text": "§7to tell you how I got my §cGold Golem"
+              },
+              {
+                "text": "§cPet§7.\" and \"As far as I'm aware I'm"
+              },
+              {
+                "text": "§7the only one in the entirety of"
+              },
+              {
+                "text": "§aSkyBlock §7with a §cGold Golem Pet§7, and I"
+              },
+              {
+                "text": "§7would quite like to keep that"
+              },
+              {
+                "text": "§7distinction.\" in chat."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Golem Whisperer"
+              },
+              {
+                "text": "§7Allows you to speak to §cCopper§7, §fIron§7,"
+              },
+              {
+                "text": "§7and §6Gold Golems §7by right-clicking"
+              },
+              {
+                "text": "§7them."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8§l* §8Soulbound §8§l*"
+              },
+              {
+                "text": "§c§lSPECIAL PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjI2MTQ1MDY3MywKICAicHJvZmlsZUlkIiA6ICI0YWU5MTM5MzZhOGU0MWU0YWNlMTYyYjI4YmM0MzMwMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ6ZXJ2YXRpb24iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzUwZjJlNmE2NDNhOWU1ZTU5ZDY5ZDAyYTE5MjEzYTA2MzUwODA5ZDc0MDNmNmI5MDg3YzExNmZjYmUyMTFjIgogICAgfQogIH0KfQ=="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:special"
+          }
+        }
       }
     }
   },
