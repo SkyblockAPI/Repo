@@ -2015,6 +2015,332 @@
     "id": "BAL",
     "name": "Bal",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "lore": [
+          "§8Mining Pet",
+          "",
+          "§7Heat Resistance: §c+{HEAT_RESISTANCE}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
+          "",
+          "§6Furnace",
+          "§7Grants §5+{0} Pristine §7while in the",
+          "§7 §cMagma Fields§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.01,
+            1
+          ],
+          "MINING_FORTUNE": [
+            1,
+            100
+          ],
+          "HEAT_RESISTANCE": [
+            1.5,
+            150
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"BAL\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fBal"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Mining Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Heat Resistance: §c+{HEAT_RESISTANCE}"
+              },
+              {
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Furnace"
+              },
+              {
+                "text": "§7Grants §5+{0} Pristine §7while in the"
+              },
+              {
+                "text": "§7 §cMagma Fields§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
+      "UNCOMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "lore": [
+          "§8Mining Pet",
+          "",
+          "§7Heat Resistance: §c+{HEAT_RESISTANCE}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
+          "",
+          "§6Furnace",
+          "§7Grants §5+{0} Pristine §7while in the",
+          "§7 §cMagma Fields§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.02,
+            2
+          ],
+          "MINING_FORTUNE": [
+            1,
+            100
+          ],
+          "HEAT_RESISTANCE": [
+            1.5,
+            150
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"BAL\",\"tier\":\"UNCOMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §aBal"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Mining Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Heat Resistance: §c+{HEAT_RESISTANCE}"
+              },
+              {
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Furnace"
+              },
+              {
+                "text": "§7Grants §5+{0} Pristine §7while in the"
+              },
+              {
+                "text": "§7 §cMagma Fields§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§a§lUNCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+          }
+        }
+      },
+      "RARE": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "lore": [
+          "§8Mining Pet",
+          "",
+          "§7Heat Resistance: §c+{HEAT_RESISTANCE}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
+          "",
+          "§6Furnace",
+          "§7Grants §5+{0} Pristine §7while in the",
+          "§7 §cMagma Fields§7.",
+          "",
+          "§6Dispersion",
+          "§7While in the  §5Crystal Hollows§7, killing",
+          "§7mobs reduces your §c Heat §7by §c{1}§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE PET"
+        ],
+        "variables": {
+          "0": [
+            0.02,
+            2
+          ],
+          "1": [
+            0.02,
+            2
+          ],
+          "MINING_FORTUNE": [
+            1,
+            100
+          ],
+          "HEAT_RESISTANCE": [
+            1.5,
+            150
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"BAL\",\"tier\":\"RARE\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §9Bal"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Mining Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Heat Resistance: §c+{HEAT_RESISTANCE}"
+              },
+              {
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Furnace"
+              },
+              {
+                "text": "§7Grants §5+{0} Pristine §7while in the"
+              },
+              {
+                "text": "§7 §cMagma Fields§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Dispersion"
+              },
+              {
+                "text": "§7While in the  §5Crystal Hollows§7, killing"
+              },
+              {
+                "text": "§7mobs reduces your §c Heat §7by §c{1}§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§9§lRARE PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:rare"
+          }
+        }
+      },
       "EPIC": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDM3NTcwNjg0MywKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M0NjliYTIwNDcxMjJlMGEyZGUzYzc0MzdhZDNkZDVkMzFmMWFjMmQyN2FiZGU5Zjg4NDFlMWQ5MmE4YzViNzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
         "lore": [
@@ -2025,10 +2351,10 @@
           "",
           "§6Furnace",
           "§7Grants §5+{0} Pristine §7while in the",
-          "§cMagma Fields§7.",
+          "§7 §cMagma Fields§7.",
           "",
           "§6Dispersion",
-          "§7While in the §5Crystal Hollows§7, killing",
+          "§7While in the  §5Crystal Hollows§7, killing",
           "§7mobs reduces your §c Heat §7by §c{1}§7.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
@@ -2085,7 +2411,7 @@
                 "text": "§7Grants §5+{0} Pristine §7while in the"
               },
               {
-                "text": "§cMagma Fields§7."
+                "text": "§7 §cMagma Fields§7."
               },
               {
                 "text": ""
@@ -2094,7 +2420,7 @@
                 "text": "§6Dispersion"
               },
               {
-                "text": "§7While in the §5Crystal Hollows§7, killing"
+                "text": "§7While in the  §5Crystal Hollows§7, killing"
               },
               {
                 "text": "§7mobs reduces your §c Heat §7by §c{1}§7."
@@ -2147,10 +2473,10 @@
           "",
           "§6Furnace",
           "§7Grants §5+{0} Pristine §7while in the",
-          "§cMagma Fields§7.",
+          "§7 §cMagma Fields§7.",
           "",
           "§6Dispersion",
-          "§7While in the §5Crystal Hollows§7, killing",
+          "§7While in the  §5Crystal Hollows§7, killing",
           "§7mobs reduces your §c Heat §7by §c{1}§7.",
           "",
           "§6Cannibal",
@@ -2213,7 +2539,7 @@
                 "text": "§7Grants §5+{0} Pristine §7while in the"
               },
               {
-                "text": "§cMagma Fields§7."
+                "text": "§7 §cMagma Fields§7."
               },
               {
                 "text": ""
@@ -2222,7 +2548,7 @@
                 "text": "§6Dispersion"
               },
               {
-                "text": "§7While in the §5Crystal Hollows§7, killing"
+                "text": "§7While in the  §5Crystal Hollows§7, killing"
               },
               {
                 "text": "§7mobs reduces your §c Heat §7by §c{1}§7."
@@ -12754,6 +13080,202 @@
     "id": "FLYING_FISH",
     "name": "Flying Fish",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYwMDMyNTk3MTc1MywKICAicHJvZmlsZUlkIiA6ICJhNzFjNTQ5MmQwNTE0ZDg3OGFiOTEwZmRmZmRmYzgyZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcHBsZTU0NDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhiMWJjNzAxMzZkNjIwYTgyMmQwOGRmYzJiMDRhYmU5MjdlMWM0MzJiMjU2MTM5NjI0YjAwYzdiZjRkM2MxZSIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Fishing Pet",
+          "",
+          "§7Defense: §a+{DEFENSE}",
+          "§7Strength: §c+{STRENGTH}",
+          "",
+          "§6Quick Reel",
+          "§7Grants §b+{0} Fishing Speed§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.4,
+            40
+          ],
+          "DEFENSE": [
+            0.5,
+            50
+          ],
+          "STRENGTH": [
+            0.5,
+            50
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"FLYING_FISH\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fFlying Fish"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Fishing Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Defense: §a+{DEFENSE}"
+              },
+              {
+                "text": "§7Strength: §c+{STRENGTH}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Quick Reel"
+              },
+              {
+                "text": "§7Grants §b+{0} Fishing Speed§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYwMDMyNTk3MTc1MywKICAicHJvZmlsZUlkIiA6ICJhNzFjNTQ5MmQwNTE0ZDg3OGFiOTEwZmRmZmRmYzgyZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcHBsZTU0NDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhiMWJjNzAxMzZkNjIwYTgyMmQwOGRmYzJiMDRhYmU5MjdlMWM0MzJiMjU2MTM5NjI0YjAwYzdiZjRkM2MxZSIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
+      "UNCOMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYwMDMyNTk3MTc1MywKICAicHJvZmlsZUlkIiA6ICJhNzFjNTQ5MmQwNTE0ZDg3OGFiOTEwZmRmZmRmYzgyZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcHBsZTU0NDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhiMWJjNzAxMzZkNjIwYTgyMmQwOGRmYzJiMDRhYmU5MjdlMWM0MzJiMjU2MTM5NjI0YjAwYzdiZjRkM2MxZSIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Fishing Pet",
+          "",
+          "§7Defense: §a+{DEFENSE}",
+          "§7Strength: §c+{STRENGTH}",
+          "",
+          "§6Quick Reel",
+          "§7Grants §b+{0} Fishing Speed§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.6,
+            60
+          ],
+          "DEFENSE": [
+            0.5,
+            50
+          ],
+          "STRENGTH": [
+            0.5,
+            50
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"FLYING_FISH\",\"tier\":\"UNCOMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §aFlying Fish"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Fishing Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Defense: §a+{DEFENSE}"
+              },
+              {
+                "text": "§7Strength: §c+{STRENGTH}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Quick Reel"
+              },
+              {
+                "text": "§7Grants §b+{0} Fishing Speed§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§a§lUNCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYwMDMyNTk3MTc1MywKICAicHJvZmlsZUlkIiA6ICJhNzFjNTQ5MmQwNTE0ZDg3OGFiOTEwZmRmZmRmYzgyZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcHBsZTU0NDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhiMWJjNzAxMzZkNjIwYTgyMmQwOGRmYzJiMDRhYmU5MjdlMWM0MzJiMjU2MTM5NjI0YjAwYzdiZjRkM2MxZSIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+          }
+        }
+      },
       "RARE": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYwMDMyNTk3MTc1MywKICAicHJvZmlsZUlkIiA6ICJhNzFjNTQ5MmQwNTE0ZDg3OGFiOTEwZmRmZmRmYzgyZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcHBsZTU0NDciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhiMWJjNzAxMzZkNjIwYTgyMmQwOGRmYzJiMDRhYmU5MjdlMWM0MzJiMjU2MTM5NjI0YjAwYzdiZjRkM2MxZSIKICAgIH0KICB9Cn0=",
         "lore": [
@@ -14570,6 +15092,132 @@
     "id": "GHOUL",
     "name": "Ghoul",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTk0NjQzMCwKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFlMTEwOWJiZDFmODJjMTgyMzYzZWQ1M2I2MjRiNjg4OTI0NDQ3ZjlmNjhiOTI5Njc0YWQzN2YzY2VmNzYyYTgiCiAgICB9CiAgfQp9",
+        "lore": [
+          "§8Combat Pet",
+          "",
+          "§7Health: §c+{HEALTH}",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "§7Vitality: §4+{VITALITY}",
+          "§7Mending: §a+{MENDING}",
+          "",
+          "§6Undead Slayer",
+          "§7Grants §3+{0}☯ Combat Wisdom §7towards",
+          "§2Zombies§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.3,
+            30
+          ],
+          "HEALTH": [
+            1,
+            100
+          ],
+          "FEROCITY": [
+            0.05,
+            5
+          ],
+          "INTELLIGENCE": [
+            0.75,
+            75
+          ],
+          "VITALITY": [
+            0.15,
+            15
+          ],
+          "MENDING": [
+            0.25,
+            25
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"GHOUL\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fGhoul"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Combat Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Health: §c+{HEALTH}"
+              },
+              {
+                "text": "§7Ferocity: §c+{FEROCITY}"
+              },
+              {
+                "text": "§7Intelligence: §b+{INTELLIGENCE}"
+              },
+              {
+                "text": "§7Vitality: §4+{VITALITY}"
+              },
+              {
+                "text": "§7Mending: §a+{MENDING}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Undead Slayer"
+              },
+              {
+                "text": "§7Grants §3+{0}☯ Combat Wisdom §7towards"
+              },
+              {
+                "text": "§2Zombies§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTk0NjQzMCwKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFlMTEwOWJiZDFmODJjMTgyMzYzZWQ1M2I2MjRiNjg4OTI0NDQ3ZjlmNjhiOTI5Njc0YWQzN2YzY2VmNzYyYTgiCiAgICB9CiAgfQp9"
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
       "EPIC": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0NTk0NjQzMCwKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzFlMTEwOWJiZDFmODJjMTgyMzYzZWQ1M2I2MjRiNjg4OTI0NDQ3ZjlmNjhiOTI5Njc0YWQzN2YzY2VmNzYyYTgiCiAgICB9CiAgfQp9",
         "lore": [
@@ -21542,8 +22190,8 @@
         ],
         "variables": {
           "0": [
-            0.1,
-            3
+            0.5,
+            50
           ],
           "BONUS_ATTACK_SPEED": [
             0.25,
@@ -21641,6 +22289,258 @@
           }
         }
       },
+      "UNCOMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcwODYxMjY2OTc0NSwKICAicHJvZmlsZUlkIiA6ICJmZmU5MzczY2YyMDM0OWFhYTJlN2NiYzJkZmY2M2I5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWxvblR1bmExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOTBhZDU1MGMzNzZkMDEwOGI1YmUyMmRkNWE0MDgyYTg2MjFjZjlkNDBiMjgwNzE1NmNhMTk1MGQyNDYyMDciCiAgICB9CiAgfQp9",
+        "lore": [
+          "§8Combat Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Attack Speed: §e+{BONUS_ATTACK_SPEED}%",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Scavenger",
+          "§7Gain §6+{0} Coins §7whenever you kill a",
+          "§cMob§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.8,
+            80
+          ],
+          "BONUS_ATTACK_SPEED": [
+            0.25,
+            25
+          ],
+          "FEROCITY": [
+            0.05,
+            5
+          ],
+          "STRENGTH": [
+            0.4,
+            40
+          ],
+          "SPEED": [
+            0.1,
+            10
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"HOUND\",\"tier\":\"UNCOMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §aHound"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Combat Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Strength: §c+{STRENGTH}"
+              },
+              {
+                "text": "§7Attack Speed: §e+{BONUS_ATTACK_SPEED}%"
+              },
+              {
+                "text": "§7Ferocity: §c+{FEROCITY}"
+              },
+              {
+                "text": "§7Speed: §f+{SPEED}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Scavenger"
+              },
+              {
+                "text": "§7Gain §6+{0} Coins §7whenever you kill a"
+              },
+              {
+                "text": "§cMob§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§a§lUNCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwODYxMjY2OTc0NSwKICAicHJvZmlsZUlkIiA6ICJmZmU5MzczY2YyMDM0OWFhYTJlN2NiYzJkZmY2M2I5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWxvblR1bmExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOTBhZDU1MGMzNzZkMDEwOGI1YmUyMmRkNWE0MDgyYTg2MjFjZjlkNDBiMjgwNzE1NmNhMTk1MGQyNDYyMDciCiAgICB9CiAgfQp9"
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+          }
+        }
+      },
+      "RARE": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcwODYxMjY2OTc0NSwKICAicHJvZmlsZUlkIiA6ICJmZmU5MzczY2YyMDM0OWFhYTJlN2NiYzJkZmY2M2I5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWxvblR1bmExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOTBhZDU1MGMzNzZkMDEwOGI1YmUyMmRkNWE0MDgyYTg2MjFjZjlkNDBiMjgwNzE1NmNhMTk1MGQyNDYyMDciCiAgICB9CiAgfQp9",
+        "lore": [
+          "§8Combat Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Attack Speed: §e+{BONUS_ATTACK_SPEED}%",
+          "§7Ferocity: §c+{FEROCITY}",
+          "§7Speed: §f+{SPEED}",
+          "",
+          "§6Scavenger",
+          "§7Gain §a+{0} §7coins per monster kill",
+          "",
+          "§6Free Food",
+          "§7Highlights §5Trapper Animals §7within §a{1}",
+          "§7blocks.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE PET"
+        ],
+        "variables": {
+          "0": [
+            0.8,
+            80
+          ],
+          "1": [
+            0.2,
+            20
+          ],
+          "BONUS_ATTACK_SPEED": [
+            0.25,
+            25
+          ],
+          "FEROCITY": [
+            0.05,
+            5
+          ],
+          "STRENGTH": [
+            0.4,
+            40
+          ],
+          "SPEED": [
+            0.1,
+            10
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"HOUND\",\"tier\":\"RARE\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §9Hound"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Combat Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Strength: §c+{STRENGTH}"
+              },
+              {
+                "text": "§7Attack Speed: §e+{BONUS_ATTACK_SPEED}%"
+              },
+              {
+                "text": "§7Ferocity: §c+{FEROCITY}"
+              },
+              {
+                "text": "§7Speed: §f+{SPEED}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Scavenger"
+              },
+              {
+                "text": "§7Gain §a+{0} §7coins per monster kill"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Free Food"
+              },
+              {
+                "text": "§7Highlights §5Trapper Animals §7within §a{1}"
+              },
+              {
+                "text": "§7blocks."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§9§lRARE PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwODYxMjY2OTc0NSwKICAicHJvZmlsZUlkIiA6ICJmZmU5MzczY2YyMDM0OWFhYTJlN2NiYzJkZmY2M2I5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWxvblR1bmExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOTBhZDU1MGMzNzZkMDEwOGI1YmUyMmRkNWE0MDgyYTg2MjFjZjlkNDBiMjgwNzE1NmNhMTk1MGQyNDYyMDciCiAgICB9CiAgfQp9"
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:rare"
+          }
+        }
+      },
       "EPIC": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcwODYxMjY2OTc0NSwKICAicHJvZmlsZUlkIiA6ICJmZmU5MzczY2YyMDM0OWFhYTJlN2NiYzJkZmY2M2I5MyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWxvblR1bmExIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzEyOTBhZDU1MGMzNzZkMDEwOGI1YmUyMmRkNWE0MDgyYTg2MjFjZjlkNDBiMjgwNzE1NmNhMTk1MGQyNDYyMDciCiAgICB9CiAgfQp9",
         "lore": [
@@ -21663,11 +22563,11 @@
         ],
         "variables": {
           "0": [
-            0.1,
-            5
+            1,
+            100
           ],
           "1": [
-            1,
+            0.3,
             30
           ],
           "BONUS_ATTACK_SPEED": [
@@ -21793,22 +22693,23 @@
           "§7blocks.",
           "",
           "§6Pack Slayer",
-          "§7Gain §b{2}x §7Combat XP against §aWolves§7.",
+          "§7Grants §3+{2}☯ Combat Wisdom §7towards",
+          "§fWolves§7.",
           "",
           "§6§lLEGENDARY PET"
         ],
         "variables": {
           "0": [
-            0.1,
-            5
+            1,
+            100
           ],
           "1": [
             0.3,
             30
           ],
           "2": [
-            1.005,
-            1.5
+            0.5,
+            50
           ],
           "BONUS_ATTACK_SPEED": [
             0.25,
@@ -21884,7 +22785,10 @@
                 "text": "§6Pack Slayer"
               },
               {
-                "text": "§7Gain §b{2}x §7Combat XP against §aWolves§7."
+                "text": "§7Grants §3+{2}☯ Combat Wisdom §7towards"
+              },
+              {
+                "text": "§fWolves§7."
               },
               {
                 "text": ""
@@ -33921,6 +34825,108 @@
     "id": "SCATHA",
     "name": "Scatha",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDQ0NTc2NDQ1MSwKICAicHJvZmlsZUlkIiA6ICJmNDY0NTcxNDNkMTU0ZmEwOTkxNjBlNGJmNzI3ZGNiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWxhcGFnbzA1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmMDNhZDk2MDkyZjNmNzg5OTAyNDM2NzA5Y2RmNjlkZTZiNzI3YzEyMWIzYzJkYWVmOWZmYTFjY2FlZDE4NmMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "lore": [
+          "§8Mining Pet",
+          "",
+          "§7Mining Speed: §6+{MINING_SPEED}",
+          "§7Mining Fortune: §6+{MINING_FORTUNE}",
+          "",
+          "§6Burrowing",
+          "§7Increases the chance of finding",
+          "§eTreasure Chests §7while mining by §a{0}%§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.2,
+            20
+          ],
+          "MINING_SPEED": [
+            1,
+            100
+          ],
+          "MINING_FORTUNE": [
+            1.25,
+            125
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"SCATHA\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fScatha"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Mining Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Mining Speed: §6+{MINING_SPEED}"
+              },
+              {
+                "text": "§7Mining Fortune: §6+{MINING_FORTUNE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Burrowing"
+              },
+              {
+                "text": "§7Increases the chance of finding"
+              },
+              {
+                "text": "§eTreasure Chests §7while mining by §a{0}%§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDQ0NTc2NDQ1MSwKICAicHJvZmlsZUlkIiA6ICJmNDY0NTcxNDNkMTU0ZmEwOTkxNjBlNGJmNzI3ZGNiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWxhcGFnbzA1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmMDNhZDk2MDkyZjNmNzg5OTAyNDM2NzA5Y2RmNjlkZTZiNzI3YzEyMWIzYzJkYWVmOWZmYTFjY2FlZDE4NmMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
       "RARE": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYyMDQ0NTc2NDQ1MSwKICAicHJvZmlsZUlkIiA6ICJmNDY0NTcxNDNkMTU0ZmEwOTkxNjBlNGJmNzI3ZGNiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWxhcGFnbzA1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2RmMDNhZDk2MDkyZjNmNzg5OTAyNDM2NzA5Y2RmNjlkZTZiNzI3YzEyMWIzYzJkYWVmOWZmYTFjY2FlZDE4NmMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
         "lore": [
@@ -33930,16 +34936,24 @@
           "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6Burrowing",
-          "§7Grants a §a+{0}% §7chance to find",
-          "§eTreasure Chests §7while mining.",
+          "§7Increases the chance of finding",
+          "§eTreasure Chests §7while mining by §a{0}%§7.",
+          "",
+          "§6Drill Infusion",
+          "§7Grants §6+{1} Gemstone Fortune §7to",
+          "§dDrills.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§9§lRARE PET"
         ],
         "variables": {
           "0": [
-            0.3,
-            30
+            0.4,
+            40
+          ],
+          "1": [
+            0.75,
+            75
           ],
           "MINING_SPEED": [
             1,
@@ -33980,10 +34994,22 @@
                 "text": "§6Burrowing"
               },
               {
-                "text": "§7Grants a §a+{0}% §7chance to find"
+                "text": "§7Increases the chance of finding"
               },
               {
-                "text": "§eTreasure Chests §7while mining."
+                "text": "§eTreasure Chests §7while mining by §a{0}%§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Drill Infusion"
+              },
+              {
+                "text": "§7Grants §6+{1} Gemstone Fortune §7to"
+              },
+              {
+                "text": "§dDrills."
               },
               {
                 "text": ""
@@ -34032,20 +35058,20 @@
           "§7Mining Fortune: §6+{MINING_FORTUNE}",
           "",
           "§6Burrowing",
-          "§7Grants a §a+{0}% §7chance to find",
-          "§eTreasure Chests §7while mining.",
+          "§7Increases the chance of finding",
+          "§eTreasure Chests §7while mining by §a{0}%§7.",
           "",
           "§6Drill Infusion",
           "§7Grants §6+{1} Gemstone Fortune §7to",
-          "§7Drills.",
+          "§dDrills.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§5§lEPIC PET"
         ],
         "variables": {
           "0": [
-            0.4,
-            40
+            0.5,
+            50
           ],
           "1": [
             1,
@@ -34090,10 +35116,10 @@
                 "text": "§6Burrowing"
               },
               {
-                "text": "§7Grants a §a+{0}% §7chance to find"
+                "text": "§7Increases the chance of finding"
               },
               {
-                "text": "§eTreasure Chests §7while mining."
+                "text": "§eTreasure Chests §7while mining by §a{0}%§7."
               },
               {
                 "text": ""
@@ -34105,7 +35131,7 @@
                 "text": "§7Grants §6+{1} Gemstone Fortune §7to"
               },
               {
-                "text": "§7Drills."
+                "text": "§dDrills."
               },
               {
                 "text": ""
@@ -34159,7 +35185,7 @@
           "",
           "§6Drill Infusion",
           "§7Grants §6+{1} Gemstone Fortune §7to",
-          "§7Drills.",
+          "§dDrills.",
           "",
           "§6Bejeweled Eyes",
           "§7Earn §a+{2}% §dGemstone Powder §7from all",
@@ -34234,7 +35260,7 @@
                 "text": "§7Grants §6+{1} Gemstone Fortune §7to"
               },
               {
-                "text": "§7Drills."
+                "text": "§dDrills."
               },
               {
                 "text": ""
@@ -37581,6 +38607,324 @@
     "id": "SLUG",
     "name": "Slug",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Farming Pet",
+          "",
+          "§7Defense: §a+{DEFENSE}",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "",
+          "§6Pest Friends",
+          "§7Grants §2+{0} Bonus Pest Chance§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.2,
+            20
+          ],
+          "DEFENSE": [
+            0.2,
+            20
+          ],
+          "INTELLIGENCE": [
+            0.25,
+            25
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"SLUG\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fSlug"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Farming Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Defense: §a+{DEFENSE}"
+              },
+              {
+                "text": "§7Intelligence: §b+{INTELLIGENCE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Pest Friends"
+              },
+              {
+                "text": "§7Grants §2+{0} Bonus Pest Chance§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
+      "UNCOMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Farming Pet",
+          "",
+          "§7Defense: §a+{DEFENSE}",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "",
+          "§6Pest Friends",
+          "§7Grants §2+{0} Bonus Pest Chance§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§a§lUNCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.2,
+            20
+          ],
+          "DEFENSE": [
+            0.2,
+            20
+          ],
+          "INTELLIGENCE": [
+            0.25,
+            25
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"SLUG\",\"tier\":\"UNCOMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §aSlug"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Farming Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Defense: §a+{DEFENSE}"
+              },
+              {
+                "text": "§7Intelligence: §b+{INTELLIGENCE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Pest Friends"
+              },
+              {
+                "text": "§7Grants §2+{0} Bonus Pest Chance§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§a§lUNCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:uncommon"
+          }
+        }
+      },
+      "RARE": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Farming Pet",
+          "",
+          "§7Defense: §a+{DEFENSE}",
+          "§7Intelligence: §b+{INTELLIGENCE}",
+          "",
+          "§6Pest Friends",
+          "§7Grants §2+{0} Bonus Pest Chance§7.",
+          "",
+          "§6Repugnant Aroma",
+          "§7When farming in a plot affected by a",
+          "§aSprayonator§7, gain §6+{1} Farming",
+          "§6Fortune§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§9§lRARE PET"
+        ],
+        "variables": {
+          "0": [
+            0.3,
+            20
+          ],
+          "1": [
+            0.75,
+            75
+          ],
+          "DEFENSE": [
+            0.2,
+            20
+          ],
+          "INTELLIGENCE": [
+            0.25,
+            25
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"SLUG\",\"tier\":\"RARE\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §9Slug"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Farming Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Defense: §a+{DEFENSE}"
+              },
+              {
+                "text": "§7Intelligence: §b+{INTELLIGENCE}"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Pest Friends"
+              },
+              {
+                "text": "§7Grants §2+{0} Bonus Pest Chance§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Repugnant Aroma"
+              },
+              {
+                "text": "§7When farming in a plot affected by a"
+              },
+              {
+                "text": "§aSprayonator§7, gain §6+{1} Farming"
+              },
+              {
+                "text": "§6Fortune§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§9§lRARE PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:rare"
+          }
+        }
+      },
       "EPIC": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY5NzQ3MDQ0MzA4MiwKICAicHJvZmlsZUlkIiA6ICJkOGNkMTNjZGRmNGU0Y2IzODJmYWZiYWIwOGIyNzQ4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJaYWNoeVphY2giLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E3OWQwZmQ2NzdiNTQ1MzA5NjExMTdlZjg0YWRjMjA2ZTJjYzUwNDVjMTM0NGQ2MWQ3NzZiZjhhYzJmZTFiYSIKICAgIH0KICB9Cn0=",
         "lore": [
@@ -37589,24 +38933,25 @@
           "§7Defense: §a+{DEFENSE}",
           "§7Intelligence: §b+{INTELLIGENCE}",
           "",
-          "§6Slow and Steady",
-          "§7When fishing in the §cCrimson Isle§7,",
-          "§aSlugfish §7take §a{0}% §7less time to catch.",
-          "",
           "§6Pest Friends",
-          "§7Grants §2+{1} Bonus Pest Chance§7.",
+          "§7Grants §2+{0} Bonus Pest Chance§7.",
+          "",
+          "§6Repugnant Aroma",
+          "§7When farming in a plot affected by a",
+          "§aSprayonator§7, gain §6+{1} Farming",
+          "§6Fortune§7.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§5§lEPIC PET"
         ],
         "variables": {
           "0": [
-            1,
-            50
-          ],
-          "1": [
             0.4,
             40
+          ],
+          "1": [
+            1,
+            100
           ],
           "DEFENSE": [
             0.2,
@@ -37644,22 +38989,25 @@
                 "text": ""
               },
               {
-                "text": "§6Slow and Steady"
+                "text": "§6Pest Friends"
               },
               {
-                "text": "§7When fishing in the §cCrimson Isle§7,"
-              },
-              {
-                "text": "§aSlugfish §7take §a{0}% §7less time to catch."
+                "text": "§7Grants §2+{0} Bonus Pest Chance§7."
               },
               {
                 "text": ""
               },
               {
-                "text": "§6Pest Friends"
+                "text": "§6Repugnant Aroma"
               },
               {
-                "text": "§7Grants §2+{1} Bonus Pest Chance§7."
+                "text": "§7When farming in a plot affected by a"
+              },
+              {
+                "text": "§aSprayonator§7, gain §6+{1} Farming"
+              },
+              {
+                "text": "§6Fortune§7."
               },
               {
                 "text": ""
@@ -37707,32 +39055,32 @@
           "§7Defense: §a+{DEFENSE}",
           "§7Intelligence: §b+{INTELLIGENCE}",
           "",
-          "§6Slow and Steady",
-          "§7When fishing in the §cCrimson Isle§7,",
-          "§aSlugfish §7take §a{0}% §7less time to catch.",
-          "",
           "§6Pest Friends",
-          "§7Grants §2+{1} Bonus Pest Chance§7.",
+          "§7Grants §2+{0} Bonus Pest Chance§7.",
           "",
           "§6Repugnant Aroma",
           "§7When farming in a plot affected by a",
-          "§aSprayonator§7, gain §6+{2} Farming",
+          "§aSprayonator§7, gain §6+{1} Farming",
           "§6Fortune§7.",
+          "",
+          "§6Slow and Steady",
+          "§7When fishing in the §cCrimson Isle§7,",
+          "§aSlugfish §7take §a{2}% §7less time to catch.",
           "",
           "§6§lLEGENDARY PET"
         ],
         "variables": {
           "0": [
-            1,
-            50
-          ],
-          "1": [
             0.4,
             40
           ],
-          "2": [
+          "1": [
             1,
             100
+          ],
+          "2": [
+            0.5,
+            50
           ],
           "DEFENSE": [
             0.2,
@@ -37770,22 +39118,10 @@
                 "text": ""
               },
               {
-                "text": "§6Slow and Steady"
-              },
-              {
-                "text": "§7When fishing in the §cCrimson Isle§7,"
-              },
-              {
-                "text": "§aSlugfish §7take §a{0}% §7less time to catch."
-              },
-              {
-                "text": ""
-              },
-              {
                 "text": "§6Pest Friends"
               },
               {
-                "text": "§7Grants §2+{1} Bonus Pest Chance§7."
+                "text": "§7Grants §2+{0} Bonus Pest Chance§7."
               },
               {
                 "text": ""
@@ -37797,10 +39133,22 @@
                 "text": "§7When farming in a plot affected by a"
               },
               {
-                "text": "§aSprayonator§7, gain §6+{2} Farming"
+                "text": "§aSprayonator§7, gain §6+{1} Farming"
               },
               {
                 "text": "§6Fortune§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Slow and Steady"
+              },
+              {
+                "text": "§7When fishing in the §cCrimson Isle§7,"
+              },
+              {
+                "text": "§aSlugfish §7take §a{2}% §7less time to catch."
               },
               {
                 "text": ""
@@ -40109,7 +41457,7 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
@@ -40211,7 +41559,7 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
@@ -40823,6 +42171,116 @@
     "id": "TARANTULA",
     "name": "Tarantula",
     "tiers": {
+      "COMMON": {
+        "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYwMjAzOTQxMzAwOSwKICAicHJvZmlsZUlkIiA6ICI3MzgyZGRmYmU0ODU0NTVjODI1ZjkwMGY4OGZkMzJmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4cWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjgxYjVjZjNhNjViZjljYWI0YmNhNTU3ODE3MjFhODZkNTY3ZDllMTA2NTUxNjQ3ZjM1YjcxNWVkZjAwYTEzZiIKICAgIH0KICB9Cn0=",
+        "lore": [
+          "§8Combat Pet",
+          "",
+          "§7Strength: §c+{STRENGTH}",
+          "§7Crit Chance: §9+{CRIT_CHANCE}%",
+          "§7Crit Damage: §9+{CRIT_DAMAGE}%",
+          "",
+          "§6Arachnid Slayer",
+          "§7Grants §3+{0}☯ Combat Wisdom",
+          "§7towards §4Spiders§7.",
+          "",
+          "§8Can be upgraded at Kat in The Hub!",
+          "§f§lCOMMON PET"
+        ],
+        "variables": {
+          "0": [
+            0.25,
+            25
+          ],
+          "CRIT_CHANCE": [
+            0.1,
+            10
+          ],
+          "CRIT_DAMAGE": [
+            0.3,
+            30
+          ],
+          "STRENGTH": [
+            0.1,
+            10
+          ]
+        },
+        "item": {
+          "id": "minecraft:player_head",
+          "components": {
+            "minecraft:custom_data": {
+              "id": "PET",
+              "petInfo": "{\"type\":\"TARANTULA\",\"tier\":\"COMMON\",\"exp\":0.0,\"candyUsed\":0}"
+            },
+            "minecraft:custom_name": {
+              "text": "§7[Lvl {LVL}] §fTarantula"
+            },
+            "minecraft:lore": [
+              {
+                "text": "§8Combat Pet"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§7Strength: §c+{STRENGTH}"
+              },
+              {
+                "text": "§7Crit Chance: §9+{CRIT_CHANCE}%"
+              },
+              {
+                "text": "§7Crit Damage: §9+{CRIT_DAMAGE}%"
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§6Arachnid Slayer"
+              },
+              {
+                "text": "§7Grants §3+{0}☯ Combat Wisdom"
+              },
+              {
+                "text": "§7towards §4Spiders§7."
+              },
+              {
+                "text": ""
+              },
+              {
+                "text": "§8Can be upgraded at Kat in The Hub!"
+              },
+              {
+                "text": "§f§lCOMMON PET"
+              }
+            ],
+            "minecraft:profile": {
+              "properties": [
+                {
+                  "name": "textures",
+                  "value": "ewogICJ0aW1lc3RhbXAiIDogMTYwMjAzOTQxMzAwOSwKICAicHJvZmlsZUlkIiA6ICI3MzgyZGRmYmU0ODU0NTVjODI1ZjkwMGY4OGZkMzJmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4cWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjgxYjVjZjNhNjViZjljYWI0YmNhNTU3ODE3MjFhODZkNTY3ZDllMTA2NTUxNjQ3ZjM1YjcxNWVkZjAwYTEzZiIKICAgIH0KICB9Cn0="
+                }
+              ]
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:attribute_modifiers",
+                "minecraft:banner_patterns",
+                "minecraft:charged_projectiles",
+                "minecraft:dyed_color",
+                "minecraft:fireworks",
+                "minecraft:jukebox_playable",
+                "minecraft:map_id",
+                "minecraft:painting/variant",
+                "minecraft:potion_contents",
+                "minecraft:trim",
+                "minecraft:unbreakable",
+                "minecraft:written_book_content"
+              ]
+            },
+            "minecraft:tooltip_style": "hypixel_skyblock:common"
+          }
+        }
+      },
       "EPIC": {
         "texture": "ewogICJ0aW1lc3RhbXAiIDogMTYwMjAzOTQxMzAwOSwKICAicHJvZmlsZUlkIiA6ICI3MzgyZGRmYmU0ODU0NTVjODI1ZjkwMGY4OGZkMzJmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJ4cWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjgxYjVjZjNhNjViZjljYWI0YmNhNTU3ODE3MjFhODZkNTY3ZDllMTA2NTUxNjQ3ZjM1YjcxNWVkZjAwYTEzZiIKICAgIH0KICB9Cn0=",
         "lore": [
@@ -40832,23 +42290,22 @@
           "§7Crit Chance: §9+{CRIT_CHANCE}%",
           "§7Crit Damage: §9+{CRIT_DAMAGE}%",
           "",
-          "§6Webbed Cells",
-          "§cTarantula Broodfather's §4 Vitality",
-          "§7reduction is §a{0}% §7less effective",
-          "§7against you.",
+          "§6Arachnid Slayer",
+          "§7Grants §3+{0}☯ Combat Wisdom §7towards",
+          "§4Spiders§7.",
           "",
           "§6Eight Legs",
-          "§7Decreases the mana cost of Spider,",
-          "§7Tarantula, Primordial and Spirit Boots",
-          "§7by §a{1}%§7.",
+          "§7Decreases the §bMana Cost §7of §9Spider's",
+          "§9Boots§7, §5Tarantula Boots§7, §6Primordial",
+          "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§5§lEPIC PET"
         ],
         "variables": {
           "0": [
-            0.3,
-            30
+            0.5,
+            50
           ],
           "1": [
             0.5,
@@ -40897,16 +42354,13 @@
                 "text": ""
               },
               {
-                "text": "§6Webbed Cells"
+                "text": "§6Arachnid Slayer"
               },
               {
-                "text": "§cTarantula Broodfather's §4 Vitality"
+                "text": "§7Grants §3+{0}☯ Combat Wisdom §7towards"
               },
               {
-                "text": "§7reduction is §a{0}% §7less effective"
-              },
-              {
-                "text": "§7against you."
+                "text": "§4Spiders§7."
               },
               {
                 "text": ""
@@ -40915,13 +42369,13 @@
                 "text": "§6Eight Legs"
               },
               {
-                "text": "§7Decreases the mana cost of Spider,"
+                "text": "§7Decreases the §bMana Cost §7of §9Spider's"
               },
               {
-                "text": "§7Tarantula, Primordial and Spirit Boots"
+                "text": "§9Boots§7, §5Tarantula Boots§7, §6Primordial"
               },
               {
-                "text": "§7by §a{1}%§7."
+                "text": "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7."
               },
               {
                 "text": ""
@@ -40970,35 +42424,35 @@
           "§7Crit Chance: §9+{CRIT_CHANCE}%",
           "§7Crit Damage: §9+{CRIT_DAMAGE}%",
           "",
-          "§6Webbed Cells",
-          "§cTarantula Broodfather's §4 Vitality",
-          "§7reduction is §a{0}% §7less effective",
-          "§7against you.",
+          "§6Arachnid Slayer",
+          "§7Grants §3+{0}☯ Combat Wisdom §7towards",
+          "§4Spiders§7.",
           "",
           "§6Eight Legs",
-          "§7Decreases the mana cost of Spider,",
-          "§7Tarantula, Primordial and Spirit Boots",
-          "§7by §a{1}%§7.",
+          "§7Decreases the §bMana Cost §7of §9Spider's",
+          "§9Boots§7, §5Tarantula Boots§7, §6Primordial",
+          "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7.",
           "",
-          "§6Arachnid Slayer",
-          "§7Gain §3+{2}☯ Combat Wisdom §7towards",
-          "§4Spiders§7.",
+          "§6Webbed Cells",
+          "§cTarantula Broodfather's §4 Vitality",
+          "§7reduction is §a{2}% §7less effective",
+          "§7against you.",
           "",
           "§8Can be upgraded at Kat in The Hub!",
           "§6§lLEGENDARY PET"
         ],
         "variables": {
           "0": [
-            0.3,
-            30
+            0.5,
+            50
           ],
           "1": [
             0.5,
             50
           ],
           "2": [
-            0.5,
-            50
+            0.3,
+            30
           ],
           "CRIT_CHANCE": [
             0.1,
@@ -41043,16 +42497,13 @@
                 "text": ""
               },
               {
-                "text": "§6Webbed Cells"
+                "text": "§6Arachnid Slayer"
               },
               {
-                "text": "§cTarantula Broodfather's §4 Vitality"
+                "text": "§7Grants §3+{0}☯ Combat Wisdom §7towards"
               },
               {
-                "text": "§7reduction is §a{0}% §7less effective"
-              },
-              {
-                "text": "§7against you."
+                "text": "§4Spiders§7."
               },
               {
                 "text": ""
@@ -41061,25 +42512,28 @@
                 "text": "§6Eight Legs"
               },
               {
-                "text": "§7Decreases the mana cost of Spider,"
+                "text": "§7Decreases the §bMana Cost §7of §9Spider's"
               },
               {
-                "text": "§7Tarantula, Primordial and Spirit Boots"
+                "text": "§9Boots§7, §5Tarantula Boots§7, §6Primordial"
               },
               {
-                "text": "§7by §a{1}%§7."
+                "text": "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7."
               },
               {
                 "text": ""
               },
               {
-                "text": "§6Arachnid Slayer"
+                "text": "§6Webbed Cells"
               },
               {
-                "text": "§7Gain §3+{2}☯ Combat Wisdom §7towards"
+                "text": "§cTarantula Broodfather's §4 Vitality"
               },
               {
-                "text": "§4Spiders§7."
+                "text": "§7reduction is §a{2}% §7less effective"
+              },
+              {
+                "text": "§7against you."
               },
               {
                 "text": ""
@@ -41128,19 +42582,19 @@
           "§7Crit Chance: §9+{CRIT_CHANCE}%",
           "§7Crit Damage: §9+{CRIT_DAMAGE}%",
           "",
-          "§6Webbed Cells",
-          "§cTarantula Broodfather's §4 Vitality",
-          "§7reduction is §a{0}% §7less effective",
-          "§7against you.",
+          "§6Arachnid Slayer",
+          "§7Grants §3+{0}☯ Combat Wisdom §7towards",
+          "§4Spiders§7.",
           "",
           "§6Eight Legs",
-          "§7Decreases the mana cost of Spider,",
-          "§7Tarantula, Primordial and Spirit Boots",
-          "§7by §a{1}%§7.",
+          "§7Decreases the §bMana Cost §7of §9Spider's",
+          "§9Boots§7, §5Tarantula Boots§7, §6Primordial",
+          "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7.",
           "",
-          "§6Arachnid Slayer",
-          "§7Gain §3+{2}☯ Combat Wisdom §7towards",
-          "§4Spiders§7.",
+          "§6Webbed Cells",
+          "§cTarantula Broodfather's §4 Vitality",
+          "§7reduction is §a{2}% §7less effective",
+          "§7against you.",
           "",
           "§6Web Battlefield",
           "§7Killing mobs grants §c+{3} Strength",
@@ -41152,16 +42606,16 @@
         ],
         "variables": {
           "0": [
-            0.3,
-            30
+            0.5,
+            50
           ],
           "1": [
             0.5,
             50
           ],
           "2": [
-            0.5,
-            50
+            0.3,
+            30
           ],
           "3": [
             0.06,
@@ -41210,16 +42664,13 @@
                 "text": ""
               },
               {
-                "text": "§6Webbed Cells"
+                "text": "§6Arachnid Slayer"
               },
               {
-                "text": "§cTarantula Broodfather's §4 Vitality"
+                "text": "§7Grants §3+{0}☯ Combat Wisdom §7towards"
               },
               {
-                "text": "§7reduction is §a{0}% §7less effective"
-              },
-              {
-                "text": "§7against you."
+                "text": "§4Spiders§7."
               },
               {
                 "text": ""
@@ -41228,25 +42679,28 @@
                 "text": "§6Eight Legs"
               },
               {
-                "text": "§7Decreases the mana cost of Spider,"
+                "text": "§7Decreases the §bMana Cost §7of §9Spider's"
               },
               {
-                "text": "§7Tarantula, Primordial and Spirit Boots"
+                "text": "§9Boots§7, §5Tarantula Boots§7, §6Primordial"
               },
               {
-                "text": "§7by §a{1}%§7."
+                "text": "§6Boots§7, and §5Spirit Boots §7by §a{1}%§7."
               },
               {
                 "text": ""
               },
               {
-                "text": "§6Arachnid Slayer"
+                "text": "§6Webbed Cells"
               },
               {
-                "text": "§7Gain §3+{2}☯ Combat Wisdom §7towards"
+                "text": "§cTarantula Broodfather's §4 Vitality"
               },
               {
-                "text": "§4Spiders§7."
+                "text": "§7reduction is §a{2}% §7less effective"
+              },
+              {
+                "text": "§7against you."
               },
               {
                 "text": ""

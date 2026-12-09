@@ -4693,6 +4693,75 @@
     "input": {
       "type": "pet",
       "pet": "BAL",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "BAL",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "YOGGIE",
+        "count": 16
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "BAL",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "BAL",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "YOGGIE",
+        "count": 32
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "BAL",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "BAL",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "YOGGIE",
+        "count": 128
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "BAL",
       "tier": "EPIC",
       "count": 1
     },
@@ -22855,7 +22924,7 @@
         "count": 1
       },
       {
-        "id": "STICK",
+        "id": "FANCY_SWORD",
         "count": 1
       }
     ],
@@ -33901,6 +33970,52 @@
     "input": {
       "type": "pet",
       "pet": "FLYING_FISH",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "FLYING_FISH",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 8
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "FLYING_FISH",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "FLYING_FISH",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "ENCHANTED_RAW_FISH",
+        "count": 16
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "FLYING_FISH",
       "tier": "RARE",
       "count": 1
     },
@@ -33964,6 +34079,38 @@
     ],
     "time": 3600,
     "coins": 1000000
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
+        "id": "GOLD_INGOT",
+        "count": 8
+      },
+      {
+        "id": "GOLD_INGOT",
+        "count": 81
+      },
+      {
+        "id": "GOLEMHEART",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "result": {
+      "id": "FOOLS_BLUEPRINT_SCRAP",
+      "count": 1
+    }
   },
   {
     "type": "crafting",
@@ -42561,6 +42708,52 @@
       "id": "HOT_STUFF",
       "count": 1
     }
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "WEAK_WOLF_CATALYST",
+        "count": 1
+      }
+    ],
+    "time": 21600,
+    "coins": 3600
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "WEAK_WOLF_CATALYST",
+        "count": 4
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",
@@ -56505,38 +56698,6 @@
     ],
     "result": {
       "id": "MINING_2_PORTAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "ENCHANTED_REDSTONE",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_LAPIS_LAZULI",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_ENDER_PEARL",
-        "count": 16
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      1,
-      2,
-      1,
-      1,
-      1,
-      1
-    ],
-    "result": {
-      "id": "MINING_2_TRAVEL_SCROLL",
       "count": 1
     }
   },
@@ -81611,6 +81772,52 @@
     "input": {
       "type": "pet",
       "pet": "SLUG",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "SLUG",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "COMPOST",
+        "count": 32
+      }
+    ],
+    "time": 21600,
+    "coins": 10000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "SLUG",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "SLUG",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "ENCHANTED_COMPOST",
+        "count": 1
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "SLUG",
       "tier": "EPIC",
       "count": 1
     },
@@ -85777,9 +85984,14 @@
       "tier": "UNCOMMON",
       "count": 1
     },
-    "items": [],
+    "items": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 8
+      }
+    ],
     "time": 3600,
-    "coins": 20000
+    "coins": 50000
   },
   {
     "type": "kat",
@@ -85795,7 +86007,12 @@
       "tier": "RARE",
       "count": 1
     },
-    "items": [],
+    "items": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 16
+      }
+    ],
     "time": 21600,
     "coins": 100000
   },
@@ -85813,9 +86030,14 @@
       "tier": "EPIC",
       "count": 1
     },
-    "items": [],
-    "time": 172800,
-    "coins": 500000
+    "items": [
+      {
+        "id": "ENCHANTED_INK_SACK",
+        "count": 64
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",
@@ -85833,12 +86055,12 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_INK_SACK",
-        "count": 64
+        "id": "ENCHANTED_INK_PUDDLE",
+        "count": 1
       }
     ],
-    "time": 432000,
-    "coins": 3000000
+    "time": 604800,
+    "coins": 500000
   },
   {
     "type": "crafting",

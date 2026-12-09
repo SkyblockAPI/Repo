@@ -247332,7 +247332,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§5Combat Exp Boost"
+        "text": "§5Epic Combat Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247360,7 +247360,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+50% §7pet exp for §aCombat§7."
+          "text": "§7Grants §d+60 Pet Growth§7 from §cCombat§7."
         },
         {
           "text": ""
@@ -247406,7 +247406,7 @@
       "minecraft:unbreakable": {},
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§9Combat Exp Boost"
+        "text": "§9Rare Combat Growth Boost"
       },
       "minecraft:lore": [
         {
@@ -247434,7 +247434,7 @@
           "text": ""
         },
         {
-          "text": "§7Gives §a+40% §7pet exp for §aCombat§7."
+          "text": "§7Grants §d+45 Pet Growth§7 from §cCombat§7."
         },
         {
           "text": ""
@@ -291248,9 +291248,6 @@
         },
         {
           "text": "§8This item can be reforged!"
-        },
-        {
-          "text": "§8§l* §8Co-op Soulbound §8§l*"
         },
         {
           "text": "§a§lUNCOMMON CARNIVAL MASK"

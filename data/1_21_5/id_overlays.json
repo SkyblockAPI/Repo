@@ -1129,7 +1129,10 @@
         "name": "Iron Ingot",
         "id": "IRON_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Anomaly_Detector"
+    }
   },
   {
     "type": "item",
@@ -1823,7 +1826,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Autostep_Talisman"
+    }
   },
   {
     "type": "item",
@@ -2030,7 +2036,10 @@
         "name": "Raw Cod",
         "id": "RAW_FISH"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bait_Artifact"
+    }
   },
   {
     "type": "item",
@@ -2059,7 +2068,10 @@
         "name": "Raw Cod",
         "id": "RAW_FISH"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bait_Talisman"
+    }
   },
   {
     "type": "item",
@@ -3754,6 +3766,13 @@
   },
   {
     "type": "item",
+    "id": "BLADE_OIL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blade_Oil"
+    }
+  },
+  {
+    "type": "item",
     "id": "BLASTBERRY",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blastberry"
@@ -4313,6 +4332,13 @@
   },
   {
     "type": "item",
+    "id": "BLOOD_INJECTOR",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blood_Injector"
+    }
+  },
+  {
+    "type": "item",
     "id": "BLOOD_MOON_FISH_ORB",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blood_Moon_Fishing_Deployable_Skin"
@@ -4692,6 +4718,13 @@
   },
   {
     "type": "item",
+    "id": "BOWL_OF_FRESH_AIR",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bowl_of_Fresh_Air"
+    }
+  },
+  {
+    "type": "item",
     "id": "BOX_OF_FISHING_BAIT_BASIC",
     "requirements": [
       {
@@ -4701,7 +4734,10 @@
         "name": "Raw Cod",
         "id": "RAW_FISH"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Basic_Bait"
+    }
   },
   {
     "type": "item",
@@ -4714,7 +4750,24 @@
         "name": "Carrot",
         "id": "CARROT_ITEM"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Carrot_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Common_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_EPIC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Epic_Bait"
+    }
   },
   {
     "type": "item",
@@ -4727,7 +4780,10 @@
         "name": "Raw Salmon",
         "id": "RAW_FISH:1"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Fish_Bait"
+    }
   },
   {
     "type": "item",
@@ -4740,7 +4796,31 @@
         "name": "Ice",
         "id": "ICE"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Ice_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_LEGENDARY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Legendary_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_MYTHIC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Mythic_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Rare_Bait"
+    }
   },
   {
     "type": "item",
@@ -4753,7 +4833,24 @@
         "name": "Pumpkin",
         "id": "PUMPKIN"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Spooky_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Uncommon_Bait"
+    }
+  },
+  {
+    "type": "item",
+    "id": "BOX_OF_FISHING_BAIT_WHALE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Box_of_Whale_Bait"
+    }
   },
   {
     "type": "item",
@@ -8089,6 +8186,13 @@
   },
   {
     "type": "item",
+    "id": "CLOVER_CROWN",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Clover_Crown_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "CLOVER_HELMET",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Clover_Helmet"
@@ -8782,7 +8886,87 @@
         "name": "Raw Cod",
         "id": "RAW_FISH"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_12",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COD_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion"
+    }
   },
   {
     "type": "item",
@@ -8795,7 +8979,10 @@
         "name": "Raw Cod",
         "id": "RAW_FISH"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Sinker"
+    }
   },
   {
     "type": "item",
@@ -8877,6 +9064,13 @@
     "id": "COMMEMORATIVE_MASON_JAR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Commemorative_Mason_Jar"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COMMON_BAIT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Bait"
     }
   },
   {
@@ -9138,6 +9332,34 @@
   },
   {
     "type": "item",
+    "id": "COPPER_AXE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Axe"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_BLOCK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Block_of_Copper"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Chestplate"
+    }
+  },
+  {
+    "type": "item",
     "id": "COPPER_GENERATOR_1",
     "requirements": [
       {
@@ -9147,13 +9369,142 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_12",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_HOE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Hoe"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_INGOT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Ingot"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Leggings"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_PICKAXE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Pickaxe"
+    }
   },
   {
     "type": "item",
     "id": "COPPER_RING",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Ring"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_SPADE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Shovel"
+    }
+  },
+  {
+    "type": "item",
+    "id": "COPPER_SWORD",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Sword"
     }
   },
   {
@@ -9830,7 +10181,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Crossguard_Polish"
+    }
   },
   {
     "type": "item",
@@ -10999,7 +11353,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Diamond_Flesh"
+    }
   },
   {
     "type": "item",
@@ -13339,7 +13696,10 @@
         "name": "Emerald",
         "id": "EMERALD"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Talisman"
+    }
   },
   {
     "type": "item",
@@ -13923,7 +14283,10 @@
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cooked_Pufferfish"
+    }
   },
   {
     "type": "item",
@@ -13988,7 +14351,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Copper_Block"
+    }
   },
   {
     "type": "item",
@@ -14001,7 +14367,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Copper_Ingot"
+    }
   },
   {
     "type": "item",
@@ -14277,7 +14646,10 @@
         "name": "Sand",
         "id": "SAND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Glass"
+    }
   },
   {
     "type": "item",
@@ -14578,7 +14950,10 @@
         "name": "Ink Sac",
         "id": "INK_SACK"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ink_Puddle"
+    }
   },
   {
     "type": "item",
@@ -16270,7 +16645,10 @@
         "name": "Gold Ingot",
         "id": "GOLD_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Endless_Bushel"
+    }
   },
   {
     "type": "item",
@@ -16497,7 +16875,10 @@
         "name": "Lily Pad",
         "id": "WATER_LILY"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Hook"
+    }
   },
   {
     "type": "item",
@@ -16789,6 +17170,13 @@
   },
   {
     "type": "item",
+    "id": "ETHOLOGIST_ARTIFACT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Artifact"
+    }
+  },
+  {
+    "type": "item",
     "id": "EVERBURNING_FLAME",
     "requirements": [
       {
@@ -16824,6 +17212,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Everstretch_Lasso"
+    }
+  },
+  {
+    "type": "item",
+    "id": "EVER_REGENERATING_HEART",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ever_Regenerating_Heart"
     }
   },
   {
@@ -16890,7 +17285,10 @@
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_Ring"
+    }
   },
   {
     "type": "item",
@@ -17004,7 +17402,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Exposed_Pocket_Lightning_Rod"
+    }
   },
   {
     "type": "item",
@@ -18012,6 +18413,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Feather_Talisman"
+    }
+  },
+  {
+    "type": "item",
+    "id": "FELINE_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Feline_Blueprint_Scrap"
     }
   },
   {
@@ -19164,6 +19572,34 @@
   },
   {
     "type": "item",
+    "id": "FISH_AFFINITY_ARTIFACT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Artifact"
+    }
+  },
+  {
+    "type": "item",
+    "id": "FISH_AFFINITY_HEIRLOOM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Heirloom"
+    }
+  },
+  {
+    "type": "item",
+    "id": "FISH_AFFINITY_RELIC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Relic"
+    }
+  },
+  {
+    "type": "item",
+    "id": "FISH_AFFINITY_RING",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Ring"
+    }
+  },
+  {
+    "type": "item",
     "id": "FISH_AFFINITY_TALISMAN",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fish_Affinity_Talisman"
@@ -20033,6 +20469,13 @@
   },
   {
     "type": "item",
+    "id": "FOOLS_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fool%27s_Blueprint_Scrap"
+    }
+  },
+  {
+    "type": "item",
     "id": "FOOTPRINT_FOSSIL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Footprint_Fossil"
@@ -20230,6 +20673,13 @@
     "id": "FOUR_EYED_FISH",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Four-Eyed_Fish"
+    }
+  },
+  {
+    "type": "item",
+    "id": "FOUR_LEAF_CLOVER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Four-leaf_Clover"
     }
   },
   {
@@ -21163,6 +21613,13 @@
   },
   {
     "type": "item",
+    "id": "GENERATOR_UPGRADE_STONE_SVEN_12",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion_XII_Upgrade_Stone"
+    }
+  },
+  {
+    "type": "item",
     "id": "GENERATOR_UPGRADE_STONE_TARANTULA_12",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Minion_XII_Upgrade_Stone"
@@ -21437,6 +21894,13 @@
   },
   {
     "type": "item",
+    "id": "GIANT_ANDESITE_CHUNK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Andesite_Chunk"
+    }
+  },
+  {
+    "type": "item",
     "id": "GIANT_BOUNCY_BEACH_BALL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Bouncy_Beach_Ball"
@@ -21447,6 +21911,20 @@
     "id": "GIANT_CLEAVER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Cleaver"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GIANT_COPPER_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Copper_Engine"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GIANT_DOLPHIN_CHARM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Dolphin_Charm"
     }
   },
   {
@@ -21496,6 +21974,13 @@
     "id": "GIANT_HONEY_DIPPER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Honey_Dipper"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GIANT_IRON_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Giant_Iron_Engine"
     }
   },
   {
@@ -21934,6 +22419,13 @@
     "id": "GLISTENING_MELON_FLUX",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Glistening_Melon_Power_Orb_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GLISTENING_SCALE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Glistening_Scale"
     }
   },
   {
@@ -22950,6 +23442,13 @@
   },
   {
     "type": "item",
+    "id": "GOLD_GOLEM_PET_BLUEPRINT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Gold_Golem_Pet_Blueprint"
+    }
+  },
+  {
+    "type": "item",
     "id": "GOLD_HELMET",
     "vanilla": true
   },
@@ -23130,6 +23629,20 @@
   },
   {
     "type": "item",
+    "id": "GOLEMHEART",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Reassembled_Golemheart"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GOLEMHEART_CHAMBER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golemheart_Chamber"
+    }
+  },
+  {
+    "type": "item",
     "id": "GOLEM_ARMOR_BOOTS",
     "requirements": [
       {
@@ -23220,6 +23733,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Sword"
+    }
+  },
+  {
+    "type": "item",
+    "id": "GORDIAN_KNOT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Gordian_Knot"
     }
   },
   {
@@ -24382,7 +24902,10 @@
         "name": "Cobblestone",
         "id": "COBBLESTONE"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Haste_Talisman"
+    }
   },
   {
     "type": "item",
@@ -24496,6 +25019,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger"
+    }
+  },
+  {
+    "type": "item",
+    "id": "HEARTY_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hearty_Blueprint_Scrap"
     }
   },
   {
@@ -24947,6 +25477,13 @@
   },
   {
     "type": "item",
+    "id": "HIDDEN_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hidden_Blueprint_Scrap"
+    }
+  },
+  {
+    "type": "item",
     "id": "HIGHLANDS_FROG_BRONZE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Highlands_Frog"
@@ -24994,6 +25531,13 @@
     "id": "HIGH_CLASS_ARCHFIEND_DICE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/High_Class_Archfiend_Dice"
+    }
+  },
+  {
+    "type": "item",
+    "id": "HIGH_CLASS_ARCHFIEND_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/High_Class_Archfiend_Helmet"
     }
   },
   {
@@ -25872,6 +26416,13 @@
   },
   {
     "type": "item",
+    "id": "HYDRA_HEART",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hydra_Heart"
+    }
+  },
+  {
+    "type": "item",
     "id": "HYDRO_CAN_1000",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/HydroCan%E2%84%A2_1000"
@@ -26500,6 +27051,13 @@
     "id": "INFERNO_APEX",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Inferno_Apex"
+    }
+  },
+  {
+    "type": "item",
+    "id": "INFERNO_FRAGMENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Inferno_Fragment"
     }
   },
   {
@@ -28613,6 +29171,13 @@
   },
   {
     "type": "item",
+    "id": "LAPIS_LEGACY_DISC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Gunpowder_Mines_Legacy_Disc"
+    }
+  },
+  {
+    "type": "item",
     "id": "LAPIS_ORE",
     "vanilla": true
   },
@@ -28646,6 +29211,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Agronomy_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LARGE_ANDESITE_CHUNK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Andesite_Chunk"
     }
   },
   {
@@ -28708,6 +29280,20 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Combat_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LARGE_COPPER_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Copper_Engine"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LARGE_DOLPHIN_CHARM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Dolphin_Charm"
     }
   },
   {
@@ -28944,6 +29530,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Husbandry_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LARGE_IRON_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Large_Iron_Engine"
     }
   },
   {
@@ -29223,7 +29816,10 @@
         "name": "Lapis Lazuli",
         "id": "INK_SACK:4"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Lazulian_Brain"
+    }
   },
   {
     "type": "item",
@@ -29287,6 +29883,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Leaflet_Pants"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LEAFY_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Leafy_Blueprint_Scrap"
     }
   },
   {
@@ -29419,6 +30022,13 @@
     "id": "LEECH_BELT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Leech_Belt"
+    }
+  },
+  {
+    "type": "item",
+    "id": "LEECH_SUCKER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Leech_Sucker"
     }
   },
   {
@@ -29661,7 +30271,10 @@
         "name": "Redstone Dust",
         "id": "REDSTONE"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Liquid_Tuning"
+    }
   },
   {
     "type": "item",
@@ -29710,7 +30323,10 @@
         "name": "Gold Ingot",
         "id": "GOLD_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Living_Alloy"
+    }
   },
   {
     "type": "item",
@@ -30903,6 +31519,13 @@
   },
   {
     "type": "item",
+    "id": "MASSIVE_DOLPHIN_CHARM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Massive_Dolphin_Charm"
+    }
+  },
+  {
+    "type": "item",
     "id": "MASTERFUL_CRITTER_CAPSULE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Masterful_Critter_Capsule"
@@ -31129,6 +31752,13 @@
   },
   {
     "type": "item",
+    "id": "MEDIUM_ANDESITE_CHUNK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Andesite_Chunk"
+    }
+  },
+  {
+    "type": "item",
     "id": "MEDIUM_BACKPACK",
     "requirements": [
       {
@@ -31173,6 +31803,20 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Combat_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "MEDIUM_COPPER_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Copper_Engine"
+    }
+  },
+  {
+    "type": "item",
+    "id": "MEDIUM_DOLPHIN_CHARM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Dolphin_Charm"
     }
   },
   {
@@ -31315,6 +31959,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Husbandry_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "MEDIUM_IRON_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Medium_Iron_Engine"
     }
   },
   {
@@ -32130,15 +32781,6 @@
   {
     "type": "item",
     "id": "MINING_2_TRAVEL_SCROLL",
-    "requirements": [
-      {
-        "level": 5,
-        "rawString": "Redstone Dust V",
-        "type": "collection",
-        "name": "Redstone Dust",
-        "id": "REDSTONE"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Deep_Caverns"
     }
@@ -33484,6 +34126,13 @@
   },
   {
     "type": "item",
+    "id": "MYTHIC_BAIT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mythic_Bait"
+    }
+  },
+  {
+    "type": "item",
     "id": "MYTHOS_BELT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mythos_Belt"
@@ -33562,6 +34211,13 @@
     "id": "NANSORB_ARROW",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Nansorb_Arrow"
+    }
+  },
+  {
+    "type": "item",
+    "id": "NATURE_SPIRIT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Nature_Spirit"
     }
   },
   {
@@ -34705,7 +35361,10 @@
         "name": "Emerald",
         "id": "EMERALD"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ore_Laser"
+    }
   },
   {
     "type": "item",
@@ -34817,7 +35476,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Oxidized_Pocket_Lightning_Rod"
+    }
   },
   {
     "type": "item",
@@ -34830,7 +35492,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Oxidizing_Substance"
+    }
   },
   {
     "type": "item",
@@ -34924,6 +35589,20 @@
     "id": "PARK_JUNGLE_TRAVEL_SCROLL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Jungle_Island"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PARK_SOUL_CAVE_TRAVEL_SCROLL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Soul_Cave"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PARK_SPIRIT_CAVE_TRAVEL_SCROLL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Spirit_Cave"
     }
   },
   {
@@ -39683,7 +40362,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pocket_Lightning_Rod"
+    }
   },
   {
     "type": "item",
@@ -39718,6 +40400,13 @@
     "id": "POIGNANT_LUCKY_CLOVER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Poignant_Lucky_Clover"
+    }
+  },
+  {
+    "type": "item",
+    "id": "POINTY_EYE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pointy_Eye"
     }
   },
   {
@@ -40749,7 +41438,80 @@
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PUFFERFISH_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Minion"
+    }
   },
   {
     "type": "item",
@@ -41742,6 +42504,13 @@
   },
   {
     "type": "item",
+    "id": "RARE_BAIT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Bait"
+    }
+  },
+  {
+    "type": "item",
     "id": "RARE_DIAMOND",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Diamond"
@@ -41758,7 +42527,10 @@
         "name": "Lily Pad",
         "id": "WATER_LILY"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Hook"
+    }
   },
   {
     "type": "item",
@@ -41783,6 +42555,13 @@
     "type": "item",
     "id": "RAW_CHICKEN",
     "vanilla": true
+  },
+  {
+    "type": "item",
+    "id": "RAW_COPPER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Raw_Copper"
+    }
   },
   {
     "type": "item",
@@ -42254,7 +43033,10 @@
         "name": "Redstone Dust",
         "id": "REDSTONE"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Redstone_Repulsor"
+    }
   },
   {
     "type": "item",
@@ -42956,6 +43738,13 @@
   },
   {
     "type": "item",
+    "id": "RESONATING_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Resonating_Blueprint_Scrap"
+    }
+  },
+  {
+    "type": "item",
     "id": "RESPIRATION_ARTIFACT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_Artifact"
@@ -42973,6 +43762,20 @@
     "id": "RESPIRATION_TALISMAN",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_Talisman"
+    }
+  },
+  {
+    "type": "item",
+    "id": "RESTLESS_CAVE_PORTAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Restless_Cave"
+    }
+  },
+  {
+    "type": "item",
+    "id": "RESTLESS_CAVE_TRAVEL_SCROLL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_Restless_Cave"
     }
   },
   {
@@ -43104,6 +43907,13 @@
     "id": "REVENANT_FLESH",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Revenant_Flesh"
+    }
+  },
+  {
+    "type": "item",
+    "id": "REVENANT_FRAGMENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Revenant_Fragment"
     }
   },
   {
@@ -43474,6 +44284,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Ring"
+    }
+  },
+  {
+    "type": "item",
+    "id": "RIPPED_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ripped_Blueprint_Scrap"
     }
   },
   {
@@ -43957,6 +44774,13 @@
   },
   {
     "type": "item",
+    "id": "RUSTYS_MINECART",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rusty%27s_Minecart"
+    }
+  },
+  {
+    "type": "item",
     "id": "RUSTY_ANCHOR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Rusty_Anchor"
@@ -44109,7 +44933,80 @@
         "type": "unknown",
         "name": "Salmon"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SALMON_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Salmon_Minion"
+    }
   },
   {
     "type": "item",
@@ -46298,9 +47195,23 @@
   },
   {
     "type": "item",
+    "id": "SLAYENT_RING",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slayen%27t_Ring"
+    }
+  },
+  {
+    "type": "item",
     "id": "SLAYER_ENERGY_DRINK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Slayer%C2%A9_Energy_Drink"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SLAYER_PROMOTION",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slayer_Promotion"
     }
   },
   {
@@ -46370,7 +47281,10 @@
         "name": "Emerald",
         "id": "EMERALD"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slimerald"
+    }
   },
   {
     "type": "item",
@@ -46560,6 +47474,13 @@
   },
   {
     "type": "item",
+    "id": "SMALL_ANDESITE_CHUNK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Andesite_Chunk"
+    }
+  },
+  {
+    "type": "item",
     "id": "SMALL_BACKPACK",
     "requirements": [
       {
@@ -46604,6 +47525,20 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Combat_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SMALL_COPPER_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Copper_Engine"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SMALL_DOLPHIN_CHARM",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Dolphin_Charm"
     }
   },
   {
@@ -46730,6 +47665,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Husbandry_Sack"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SMALL_IRON_ENGINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Small_Iron_Engine"
     }
   },
   {
@@ -46877,7 +47819,10 @@
         "name": "Coal",
         "id": "COAL"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Smelting_Talisman"
+    }
   },
   {
     "type": "item",
@@ -47263,6 +48208,13 @@
     "id": "SOGGYBUD",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Soggybud"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SOGGY_SKULL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Soggy_Skull"
     }
   },
   {
@@ -47687,6 +48639,13 @@
   },
   {
     "type": "item",
+    "id": "SOUL_OF_THE_OMEGA",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Soul_of_the_Omega"
+    }
+  },
+  {
+    "type": "item",
     "id": "SOUL_SAND",
     "vanilla": true
   },
@@ -47713,6 +48672,13 @@
   },
   {
     "type": "item",
+    "id": "SPARE_WOOD_PICKAXE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Spare_Wooden_Pickaxe"
+    }
+  },
+  {
+    "type": "item",
     "id": "SPARKLING_AMULET",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sparkling_Amulet"
@@ -47729,7 +48695,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Speckled_Belt"
+    }
   },
   {
     "type": "item",
@@ -47742,7 +48711,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Speckled_Cloak"
+    }
   },
   {
     "type": "item",
@@ -47755,7 +48727,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Speckled_Gauntlet"
+    }
   },
   {
     "type": "item",
@@ -47773,7 +48748,10 @@
         "name": "Diamond",
         "id": "DIAMOND"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Speckled_Necklace"
+    }
   },
   {
     "type": "item",
@@ -48236,7 +49214,10 @@
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Ring"
+    }
   },
   {
     "type": "item",
@@ -48249,7 +49230,10 @@
         "name": "Pufferfish",
         "id": "RAW_FISH:3"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Spiked_Talisman"
+    }
   },
   {
     "type": "item",
@@ -48388,7 +49372,80 @@
         "name": "Sponge",
         "id": "SPONGE"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SPONGE_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sponge_Minion"
+    }
   },
   {
     "type": "item",
@@ -48767,7 +49824,80 @@
         "name": "Ink Sac",
         "id": "INK_SACK"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SQUID_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Squid_Minion"
+    }
   },
   {
     "type": "item",
@@ -49188,6 +50318,27 @@
   },
   {
     "type": "item",
+    "id": "STARRED_ANNIHILATION_CLOAK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Annihilation_Cloak"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_ATOMSPLIT_KATANA",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Atomsplit_Katana"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_AXE_OF_THE_SHREDDED",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Halberd_of_the_Shredded"
+    }
+  },
+  {
+    "type": "item",
     "id": "STARRED_BAT_WAND",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Spirit_Sceptre"
@@ -49237,9 +50388,51 @@
   },
   {
     "type": "item",
+    "id": "STARRED_FINAL_DESTINATION_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_FINAL_DESTINATION_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Chestplate"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_FINAL_DESTINATION_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_FINAL_DESTINATION_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Final_Destination_Leggings"
+    }
+  },
+  {
+    "type": "item",
     "id": "STARRED_GLACIAL_SCYTHE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Glacial_Scythe"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_HEARTFIRE_DAGGER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pyrochaos_Dagger"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_HEARTMAW_DAGGER",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Deathripper_Dagger"
     }
   },
   {
@@ -49275,6 +50468,76 @@
     "id": "STARRED_MIDAS_SWORD",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Midas%27_Sword"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_MOSQUITO_BOW",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mosquito_Shortbow"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_POOCH_SWORD",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_PRIMORDIAL_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primordial_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_PRIMORDIAL_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primordial_Chestplate"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_PRIMORDIAL_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primordial_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_PRIMORDIAL_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primordial_Leggings"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_REAPER_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_REAPER_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Chestplate"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_REAPER_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Leggings"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_REAPER_MASK",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Reaper_Mask"
     }
   },
   {
@@ -49335,9 +50598,30 @@
   },
   {
     "type": "item",
+    "id": "STARRED_STING",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sting"
+    }
+  },
+  {
+    "type": "item",
     "id": "STARRED_STONE_BLADE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Adaptive_Blade"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_TERMINATOR",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Terminator"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_THE_PRIMORDIAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/The_Primordial"
     }
   },
   {
@@ -49349,9 +50633,51 @@
   },
   {
     "type": "item",
+    "id": "STARRED_VENGEFUL_MONARCH_GLOVES",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace"
+    }
+  },
+  {
+    "type": "item",
     "id": "STARRED_VENOMS_TOUCH",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_WARDEN_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Warden_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_WOLFHOUND_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_WOLFHOUND_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Chestplate"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_WOLFHOUND_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STARRED_WOLFHOUND_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Leggings"
     }
   },
   {
@@ -49780,6 +51106,13 @@
     "id": "STRONG_SHIMMER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Shimmer_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STRONG_WOLF_CATALYST",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Strong_Wolf_Catalyst"
     }
   },
   {
@@ -50586,6 +51919,97 @@
   },
   {
     "type": "item",
+    "id": "SVEN_FRAGMENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Fragment"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_1",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_12",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SVEN_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion"
+    }
+  },
+  {
+    "type": "item",
     "id": "SWAMP_THE_FISH",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Swamp_the_Fish"
@@ -50950,6 +52374,13 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Fang"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TARANTULA_FRAGMENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Fragment"
     }
   },
   {
@@ -51714,6 +53145,13 @@
   },
   {
     "type": "item",
+    "id": "TIMED_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Timed_Blueprint_Scrap"
+    }
+  },
+  {
+    "type": "item",
     "id": "TIMESTALK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Timestalk"
@@ -52280,7 +53718,10 @@
         "name": "Emerald",
         "id": "EMERALD"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Trade_Token"
+    }
   },
   {
     "type": "item",
@@ -52510,7 +53951,80 @@
         "name": "Tropical Fish",
         "id": "RAW_FISH:2"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_10",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_11",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_2",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_3",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_4",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_5",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_6",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_7",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_8",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
+  },
+  {
+    "type": "item",
+    "id": "TROPICAL_FISH_GENERATOR_9",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tropical_Fish_Minion"
+    }
   },
   {
     "type": "item",
@@ -52812,6 +54326,13 @@
   },
   {
     "type": "item",
+    "id": "UNCOMMON_BAIT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Bait"
+    }
+  },
+  {
+    "type": "item",
     "id": "UNCOMMON_HOOK",
     "requirements": [
       {
@@ -52821,7 +54342,10 @@
         "name": "Lily Pad",
         "id": "WATER_LILY"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Hook"
+    }
   },
   {
     "type": "item",
@@ -53431,6 +54955,13 @@
   },
   {
     "type": "item",
+    "id": "VENGEFUL_MONARCH_GLOVES",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Vengeful_Monarch_Necklace"
+    }
+  },
+  {
+    "type": "item",
     "id": "VENOMS_TOUCH",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Venom%27s_Touch"
@@ -53691,6 +55222,20 @@
   },
   {
     "type": "item",
+    "id": "VOIDED_BLUEPRINT_SCRAP",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Voided_Blueprint_Scrap"
+    }
+  },
+  {
+    "type": "item",
+    "id": "VOIDGLOOM_FRAGMENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidgloom_Fragment"
+    }
+  },
+  {
+    "type": "item",
     "id": "VOIDLING_GENERATOR_1",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidling_Minion"
@@ -53933,6 +55478,13 @@
   },
   {
     "type": "item",
+    "id": "WALKER_SCUTE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Walker_Scute"
+    }
+  },
+  {
+    "type": "item",
     "id": "WALNUT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Walnut"
@@ -54142,6 +55694,13 @@
   },
   {
     "type": "item",
+    "id": "WATERMENS_ENCYCLOPEDIA",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Watermen%27s_Encyclopedia"
+    }
+  },
+  {
+    "type": "item",
     "id": "WATER_BUCKET",
     "vanilla": true
   },
@@ -54224,7 +55783,10 @@
         "name": "Copper Ingot",
         "id": "COPPER_INGOT"
       }
-    ]
+    ],
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Weathered_Pocket_Lightning_Rod"
+    }
   },
   {
     "type": "item",
@@ -55136,6 +56698,41 @@
   },
   {
     "type": "item",
+    "id": "WOLFHOUND_BOOTS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Boots"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WOLFHOUND_CHESTPLATE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Chestplate"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WOLFHOUND_HELMET",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Helmet"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WOLFHOUND_LEGGINGS",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolfhound_Leggings"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WOLF_ARTIFACT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Artifact"
+    }
+  },
+  {
+    "type": "item",
     "id": "WOLF_FUR_MIXIN",
     "requirements": [
       {
@@ -55154,6 +56751,13 @@
     "id": "WOLF_PAW",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Paw"
+    }
+  },
+  {
+    "type": "item",
+    "id": "WOLF_REPELLENT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Repellent"
     }
   },
   {
@@ -56551,6 +58155,46 @@
   },
   {
     "type": "pet",
+    "id": "COPPER_GOLEM",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "COPPER_GOLEM",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "COPPER_GOLEM",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "COPPER_GOLEM",
+    "tier": "EPIC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "COPPER_GOLEM",
+    "tier": "LEGENDARY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
     "id": "CROW",
     "tier": "COMMON",
     "requirements": [
@@ -56634,6 +58278,14 @@
     "type": "pet",
     "id": "DOLPHIN",
     "tier": "LEGENDARY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Dolphin_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "DOLPHIN",
+    "tier": "MYTHIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Dolphin_Pet"
     }
@@ -57117,6 +58769,38 @@
     "tier": "LEGENDARY",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golden_Dragon_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GOLD_GOLEM",
+    "tier": "SPECIAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Gold_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GOLEM",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GOLEM",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GOLEM",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
     }
   },
   {
@@ -59161,6 +60845,13 @@
   },
   {
     "type": "mob",
+    "id": "ANGLER_MARVIN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Angler_Marvin"
+    }
+  },
+  {
+    "type": "mob",
     "id": "ANGRY_ARCHEOLOGIST_MINIBOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Angry_Archaeologist"
@@ -59415,6 +61106,20 @@
   },
   {
     "type": "mob",
+    "id": "ASSISTANT_PICK_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Assistant_Pick"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "ASSISTANT_SMITH_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Assistant_Smith"
+    }
+  },
+  {
+    "type": "mob",
     "id": "ATOLL_CROAKER_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Atoll_Croaker"
@@ -59537,6 +61242,20 @@
     "id": "BANKER_BROADJAW_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Banker_Broadjaw"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "BANKER_JOHN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Banker_John"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "BANKER_POCKETS_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Banker_Pockets"
     }
   },
   {
@@ -59729,6 +61448,13 @@
   },
   {
     "type": "mob",
+    "id": "BLACKSMITH_ANDREW_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blacksmith_Andrew"
+    }
+  },
+  {
+    "type": "mob",
     "id": "BLACKSMITH_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blacksmith"
@@ -59742,6 +61468,13 @@
     "id": "BLACKSMITH_RIFT_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blacksmith"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "BLACKSMITH_WILLIAM_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blacksmith_William"
     }
   },
   {
@@ -59805,6 +61538,13 @@
     "id": "BONZO_BOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bonzo"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "BORED_PIGLIN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bored_Piglin"
     }
   },
   {
@@ -59937,9 +61677,23 @@
   },
   {
     "type": "mob",
+    "id": "BUTCHER_LEO_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher_Leo"
+    }
+  },
+  {
+    "type": "mob",
     "id": "BUTTERFLY_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Butterfly"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "BYEGONE_ELDER_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Byegone_Elder"
     }
   },
   {
@@ -60013,6 +61767,13 @@
     "id": "CARROT_KING_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Carrot_King"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "CARTOGRAPHER_JAMIE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cartographer_Jamie"
     }
   },
   {
@@ -60143,6 +61904,13 @@
   },
   {
     "type": "mob",
+    "id": "CLERIC_VEX_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cleric_Vex"
+    }
+  },
+  {
+    "type": "mob",
     "id": "CLERK_SERAPHINE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Clerk_Seraphine"
@@ -60189,6 +61957,20 @@
   },
   {
     "type": "mob",
+    "id": "CONTEMPLATIVE_PIGLIN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Contemplative_Piglin"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "COPPER_FORGER_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Forger"
+    }
+  },
+  {
+    "type": "mob",
     "id": "CORALOT_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Coralot"
@@ -60227,6 +62009,13 @@
     "id": "COW_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Cow"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "CRAFTER_CARRIE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Crafter_Carrie"
     }
   },
   {
@@ -60316,6 +62105,27 @@
     "id": "CRYPT_SOULEATER_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Crypt_Souleater"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "CULTIST_CALLUM_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cultist_Callum"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "CULTIST_SOWKD_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cultist_Sowkd"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "CULTIST_STEEYUL_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cultist_Steeyul"
     }
   },
   {
@@ -60462,6 +62272,13 @@
     "id": "DIAMOND_GOBLIN_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Diamond_Goblin"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "DIAMOND_MINER_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Diamond_Miner"
     }
   },
   {
@@ -60643,6 +62460,13 @@
   },
   {
     "type": "mob",
+    "id": "ELDER_PAIGE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Elder_Paige"
+    }
+  },
+  {
+    "type": "mob",
     "id": "ELECTION_WORKER_CREED_RIFT_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Election_Worker_Creed"
@@ -60737,6 +62561,13 @@
     "id": "EMBER_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ember"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "EMERALD_MINER_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Miner"
     }
   },
   {
@@ -60919,6 +62750,13 @@
   },
   {
     "type": "mob",
+    "id": "FARMER_JACK_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farmer_Jack"
+    }
+  },
+  {
+    "type": "mob",
     "id": "FARMER_JON_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Farmer_Jon"
@@ -61055,6 +62893,13 @@
   },
   {
     "type": "mob",
+    "id": "FISHERMAN_FELIX_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fisherman_Felix"
+    }
+  },
+  {
+    "type": "mob",
     "id": "FISHERMAN_GERALD_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fisherman_Gerald"
@@ -61107,6 +62952,13 @@
     "id": "FLEDGLING_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fledgling"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "FLETCHER_RYU_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fletcher_Ryu"
     }
   },
   {
@@ -61549,6 +63401,20 @@
   },
   {
     "type": "mob",
+    "id": "GOLEMSMITH_GABRIEL_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golemsmith_Gabriel"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "GOLEMSMITH_GERTRUDE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golemsmith_Gertrude"
+    }
+  },
+  {
+    "type": "mob",
     "id": "GOLEM_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem"
@@ -61909,6 +63775,13 @@
   },
   {
     "type": "mob",
+    "id": "HUB_GAME_UPDATE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Penelope"
+    }
+  },
+  {
+    "type": "mob",
     "id": "HUB_GUARDIAN_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hub_Guardian"
@@ -61926,6 +63799,13 @@
     "id": "HUNGRY_HIKER_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hungry_Hiker"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "HUNGRY_PIGLIN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hungry_Piglin"
     }
   },
   {
@@ -62314,6 +64194,13 @@
   },
   {
     "type": "mob",
+    "id": "KARL_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Karl"
+    }
+  },
+  {
+    "type": "mob",
     "id": "KAT_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Kat"
@@ -62530,6 +64417,13 @@
   },
   {
     "type": "mob",
+    "id": "LEATHERWORKER_LIAM_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Leatherworker_Liam"
+    }
+  },
+  {
+    "type": "mob",
     "id": "LEECH_SUPREME_BOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Leech_Supreme"
@@ -62547,6 +64441,13 @@
     "id": "LIAM_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Liam"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "LIBRARIAN_LYNN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Librarian_Lynn"
     }
   },
   {
@@ -63076,6 +64977,13 @@
   },
   {
     "type": "mob",
+    "id": "MINTRESS_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mintress"
+    }
+  },
+  {
+    "type": "mob",
     "id": "MIRIA_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Miria"
@@ -63297,6 +65205,13 @@
   },
   {
     "type": "mob",
+    "id": "NOVICE_NORMANDY_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Novice_Normandy"
+    }
+  },
+  {
+    "type": "mob",
     "id": "NURSE_SHARK_SC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Nurse_Shark"
@@ -63391,9 +65306,23 @@
   },
   {
     "type": "mob",
+    "id": "OLD_MAN_DUKE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Old_Man_Duke"
+    }
+  },
+  {
+    "type": "mob",
     "id": "OLD_MAN_GARRY_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Old_Man_Garry"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "OLD_MAN_LIMESTONE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Old_Man_Limestone"
     }
   },
   {
@@ -63560,6 +65489,13 @@
     "id": "PHASER_RIFT_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Phaser"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "PIGLIN_CHIEF_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Piglin_Chief"
     }
   },
   {
@@ -64346,6 +66282,13 @@
   },
   {
     "type": "mob",
+    "id": "SCRAPIN_SALLY_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scrapin%27_Sally"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SCRIBE_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scribe"
@@ -64524,6 +66467,13 @@
   },
   {
     "type": "mob",
+    "id": "SHEPHERD_STELLA_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Shepherd_Stella"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SHERRY_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sherry"
@@ -64694,6 +66644,13 @@
   },
   {
     "type": "mob",
+    "id": "SMELTER_SIENNA_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Smelter_Sienna"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SMITHMONGER_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Smithmonger"
@@ -64732,6 +66689,13 @@
     "id": "SNIPER_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Sniper"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "SNOTS_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Snots"
     }
   },
   {
@@ -64812,6 +66776,13 @@
     "id": "SPLITTER_SPIDER_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Splitter_Spider"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "SPOT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Spot"
     }
   },
   {
@@ -64900,6 +66871,13 @@
     "abiphone_callnames": [
       "stjerry"
     ]
+  },
+  {
+    "type": "mob",
+    "id": "SUNNY_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sunny"
+    }
   },
   {
     "type": "mob",
@@ -65209,6 +67187,13 @@
   },
   {
     "type": "mob",
+    "id": "THOMAS_PICKSON_JR_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Thomas_Pickson_Jr."
+    }
+  },
+  {
+    "type": "mob",
     "id": "THONDIN_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Thondin"
@@ -65321,6 +67306,13 @@
     "abiphone_callnames": [
       "tony"
     ]
+  },
+  {
+    "type": "mob",
+    "id": "TOOLSMITH_TOM_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Toolsmith_Tom"
+    }
   },
   {
     "type": "mob",
@@ -65563,6 +67555,13 @@
     "id": "VOIDCRAZED_MANIAC_MINIBOSS",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidcrazed_Maniac"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "VOIDFISHER_VICTOR_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidfisher_Victor"
     }
   },
   {
@@ -67536,6 +69535,62 @@
     "level": 5,
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bug_Blender"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 1,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 2,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 3,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 4,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 5,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 6,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
+    }
+  },
+  {
+    "type": "enchantment",
+    "id": "BUTCHER",
+    "level": 7,
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Butcher"
     }
   },
   {
@@ -74373,6 +76428,13 @@
     "id": "ATTRIBUTE_SHARD_FORTUNATE_MINER;1",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Flitter_Shard"
+    }
+  },
+  {
+    "type": "attribute",
+    "id": "ATTRIBUTE_SHARD_FRAGMENT_EXTRACT;1",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Packmaster_Shard"
     }
   },
   {

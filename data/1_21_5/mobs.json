@@ -1747,8 +1747,8 @@
           {
             "type": "pet",
             "pet": "TARANTULA",
-            "tier": "EPIC",
-            "chance": 0.02,
+            "tier": "COMMON",
+            "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -1848,8 +1848,8 @@
           {
             "type": "pet",
             "pet": "TARANTULA",
-            "tier": "LEGENDARY",
-            "chance": 0.02,
+            "tier": "COMMON",
+            "chance": 0.05,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -4057,17 +4057,8 @@
           {
             "type": "pet",
             "pet": "BAL",
-            "tier": "EPIC",
-            "chance": 0.000126,
-            "minAmount": 1,
-            "maxAmount": 1,
-            "condition": "per Hit"
-          },
-          {
-            "type": "pet",
-            "pet": "BAL",
-            "tier": "LEGENDARY",
-            "chance": 0.000054000000000000005,
+            "tier": "COMMON",
+            "chance": 0.00015,
             "minAmount": 1,
             "maxAmount": 1,
             "condition": "per Hit"
@@ -11565,16 +11556,8 @@
           {
             "type": "pet",
             "pet": "GHOUL",
-            "tier": "LEGENDARY",
-            "chance": 0.00001,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "GHOUL",
-            "tier": "EPIC",
-            "chance": 0.00003,
+            "tier": "COMMON",
+            "chance": 0.000025,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -22887,16 +22870,8 @@
           {
             "type": "pet",
             "pet": "GHOUL",
-            "tier": "EPIC",
-            "chance": 0.0002,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "GHOUL",
-            "tier": "LEGENDARY",
-            "chance": 0.00005,
+            "tier": "COMMON",
+            "chance": 0.001,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -26699,7 +26674,7 @@
             "maxAmount": 1
           },
           {
-            "id": "PARK_CAVE_TRAVEL_SCROLL",
+            "id": "PARK_SOUL_CAVE_TRAVEL_SCROLL",
             "chance": 0.00025,
             "minAmount": 1,
             "maxAmount": 1
@@ -41517,16 +41492,16 @@
     "lootTables": [
       {
         "name": "Pack Spirit",
-        "mobLevel": 43,
-        "xp": 47,
-        "combatXp": 64,
+        "mobLevel": 51,
+        "xp": 56,
+        "combatXp": 76,
         "drops": [
           {
             "type": "currency",
             "currency": "coin",
             "chance": 1,
-            "minAmount": 14,
-            "maxAmount": 14
+            "minAmount": 17,
+            "maxAmount": 17
           },
           {
             "id": "LOG_2:1",
@@ -49441,24 +49416,8 @@
           {
             "type": "pet",
             "pet": "SCATHA",
-            "tier": "RARE",
-            "chance": 0.006,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "SCATHA",
-            "tier": "EPIC",
-            "chance": 0.003,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "SCATHA",
-            "tier": "LEGENDARY",
-            "chance": 0.001,
+            "tier": "COMMON",
+            "chance": 0.0075,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -53408,8 +53367,8 @@
           {
             "type": "pet",
             "pet": "SLUG",
-            "tier": "EPIC",
-            "chance": 0.01,
+            "tier": "COMMON",
+            "chance": 0.02,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -53424,14 +53383,6 @@
             "chance": 0.00375,
             "minAmount": 3,
             "maxAmount": 3
-          },
-          {
-            "type": "pet",
-            "pet": "SLUG",
-            "tier": "LEGENDARY",
-            "chance": 0.002,
-            "minAmount": 1,
-            "maxAmount": 1
           },
           {
             "id": "DYE_DUNG",
@@ -60056,30 +60007,14 @@
           {
             "type": "pet",
             "pet": "FLYING_FISH",
-            "tier": "RARE",
-            "chance": 0.04,
+            "tier": "COMMON",
+            "chance": 0.05,
             "minAmount": 1,
             "maxAmount": 1
           },
           {
             "id": "MANGCORE",
             "chance": 0.025,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "FLYING_FISH",
-            "tier": "EPIC",
-            "chance": 0.02,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "FLYING_FISH",
-            "tier": "LEGENDARY",
-            "chance": 0.005,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -65754,7 +65689,7 @@
       {
         "name": "Wild Spirit",
         "mobLevel": 51,
-        "xp": 76,
+        "xp": 56,
         "combatXp": 76,
         "drops": [
           {
@@ -65777,7 +65712,7 @@
             "maxAmount": 1
           },
           {
-            "id": "PARK_CAVE_TRAVEL_SCROLL",
+            "id": "PARK_SPIRIT_CAVE_TRAVEL_SCROLL",
             "chance": 0.00025,
             "minAmount": 1,
             "maxAmount": 1
@@ -65785,16 +65720,8 @@
           {
             "type": "pet",
             "pet": "HOUND",
-            "tier": "EPIC",
-            "chance": 0.0001,
-            "minAmount": 1,
-            "maxAmount": 1
-          },
-          {
-            "type": "pet",
-            "pet": "HOUND",
-            "tier": "EPIC",
-            "chance": 0.00003,
+            "tier": "COMMON",
+            "chance": 0.00025,
             "minAmount": 1,
             "maxAmount": 1
           },
