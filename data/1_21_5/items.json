@@ -6781,18 +6781,6 @@
           "text": ""
         },
         {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
-        },
-        {
-          "text": ""
-        },
-        {
           "text": "§8Tiered Bonus: Deepness Within (0/4)"
         },
         {
@@ -6858,18 +6846,6 @@
           "text": ""
         },
         {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
-        },
-        {
-          "text": ""
-        },
-        {
           "text": "§8Tiered Bonus: Deepness Within (0/4)"
         },
         {
@@ -6923,18 +6899,6 @@
         },
         {
           "text": "§7Sea Creature Chance: §3+0.5%"
-        },
-        {
-          "text": ""
-        },
-        {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
         },
         {
           "text": ""
@@ -7005,18 +6969,6 @@
           "text": ""
         },
         {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
-        },
-        {
-          "text": ""
-        },
-        {
           "text": "§8Tiered Bonus: Deepness Within (0/4)"
         },
         {
@@ -7070,18 +7022,6 @@
         },
         {
           "text": "§7Sea Creature Chance: §3+0.5%"
-        },
-        {
-          "text": ""
-        },
-        {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
         },
         {
           "text": ""
@@ -7221,18 +7161,6 @@
           "text": ""
         },
         {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
-        },
-        {
-          "text": ""
-        },
-        {
           "text": "§8Tiered Bonus: Deepness Within (0/4)"
         },
         {
@@ -7291,18 +7219,6 @@
           "text": ""
         },
         {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
-        },
-        {
-          "text": ""
-        },
-        {
           "text": "§8Tiered Bonus: Deepness Within (0/4)"
         },
         {
@@ -7356,18 +7272,6 @@
         },
         {
           "text": "§7Sea Creature Chance: §3+0.5%"
-        },
-        {
-          "text": ""
-        },
-        {
-          "text": "§8Tiered Bonus: Depth Champion (0/8)"
-        },
-        {
-          "text": "§7Reduces the damage taken from §3Sea"
-        },
-        {
-          "text": "§3Creatures §7by §a3%§7."
         },
         {
           "text": ""
@@ -31639,6 +31543,46 @@
     }
   },
   {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "BOOGER_THE_FISH"
+      },
+      "minecraft:custom_name": {
+        "text": "§cBooger the Fish"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7That was quite the sneeze!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§c§lSPECIAL"
+        }
+      ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/booger_the_fish",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:special"
+    }
+  },
+  {
     "id": "minecraft:book",
     "components": {
       "minecraft:custom_data": {
@@ -34005,22 +33949,10 @@
           "text": "§7• §aRusty Coin"
         },
         {
-          "text": "§7• §9Busted Belt Buckle"
-        },
-        {
           "text": "§7• §5Old Leather Boot"
         },
         {
-          "text": ""
-        },
-        {
-          "text": "§8§oFound dumped around the corner by"
-        },
-        {
-          "text": "§8§othe raffle box. Unclear if it was"
-        },
-        {
-          "text": "§8§ointended to be used as a reward."
+          "text": "§7• §9Busted Belt Buckle"
         },
         {
           "text": ""
@@ -67630,7 +67562,7 @@
           "text": ""
         },
         {
-          "text": "§7Saves §a75% §7of your §6Coins §7on death,"
+          "text": "§7Saves §a95% §7of your §6Coins §7on death,"
         },
         {
           "text": "§7but is even more fragile!"
@@ -102817,7 +102749,7 @@
           "text": ""
         },
         {
-          "text": "§4❣ §cRequires §aGold Ingot Collection X§c."
+          "text": "§4❣ §cRequires §aGold Ingot Collection IX§c."
         },
         {
           "text": "§6§lLEGENDARY"
@@ -154448,7 +154380,7 @@
           "text": "§7Damage: §c+15"
         },
         {
-          "text": "§7Mining Speed: §6+250"
+          "text": "§7Mining Speed: §6+150"
         },
         {
           "text": ""
@@ -194582,10 +194514,7 @@
           "text": ""
         },
         {
-          "text": "§7Mining Speed: §6+100"
-        },
-        {
-          "text": "§7Mining Fortune: §6+10"
+          "text": "§7Mining Speed: §6+50"
         },
         {
           "text": ""
@@ -248653,7 +248582,7 @@
       },
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§aHardened Scales"
+        "text": "§aDiamond Scales"
       },
       "minecraft:lore": [
         {
@@ -262839,7 +262768,7 @@
         "id": "PET_SKIN_IRON_GOLEM_CLAY"
       },
       "minecraft:custom_name": {
-        "text": "§5Clay Golem Skin"
+        "text": "§5Clay Iron Golem Skin"
       },
       "minecraft:lore": [
         {
@@ -262861,7 +262790,7 @@
           "text": ""
         },
         {
-          "text": "§7This skin can only be applied to"
+          "text": "§7This skin can only be applied to §aIron"
         },
         {
           "text": "§aGolem§7 pets."
@@ -262894,7 +262823,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -268063,6 +267992,92 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "PET_SKIN_PENGUIN_SLED"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Sled Penguin Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Consumed on use"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Pet skins change the look and"
+        },
+        {
+          "text": "§7particle trail of your pet but only"
+        },
+        {
+          "text": "§7one skin can be active at a time!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can only be applied to"
+        },
+        {
+          "text": "§aPenguin§7 pets."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aThis skin will allow you to swap"
+        },
+        {
+          "text": "§abetween 21 sled-riding penguins!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click on your summoned pet to"
+        },
+        {
+          "text": "§eapply this skin!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1NTkzODcyNywKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIyZmYzM2Y1OGIxYjAwOTI2ZWNmNTMzNjMxNDI4YmQ0Yzk3NzY2Mzc2ZmViNGZlM2UwZDQyMzM0MmU4YmZiYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
     }
   },
   {
@@ -338281,6 +338296,65 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "id": "SNOWGLOBE_GREENHOUSE_SKIN"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Snowglobe Greenhouse Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Consume this item to unlock the"
+        },
+        {
+          "text": "§6Snowglobe Greenhouse Skin §7on §aThe"
+        },
+        {
+          "text": "§aGarden§7!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eClick to consume!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1Njk0OTY4NiwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZWNhNjY4NTllNzBmZGJmOWM5MmM0NTNjYTY2Y2MyMjUyYTYxMjJlYjM5NTUzZWQ3MmU2ZmViZjU3MDFjNzUyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
         "id": "SNOWMAN"
       },
       "minecraft:custom_name": {
@@ -408153,7 +408227,7 @@
           "text": "§7Damage: §c+15"
         },
         {
-          "text": "§7Mining Speed: §6+70"
+          "text": "§7Mining Speed: §6+25"
         },
         {
           "text": ""

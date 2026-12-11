@@ -8540,34 +8540,6 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "WATER_LILY",
-        "count": 1
-      },
-      {
-        "id": "CLAY_BALL",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      1,
-      1
-    ],
-    "result": {
-      "id": "BLOBFISH_HAT",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
         "id": "COVEN_SEAL",
         "count": 16
       },
@@ -10293,6 +10265,21 @@
   },
   {
     "type": "shop",
+    "npc": "BUILDER_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 50
+      }
+    ],
+    "result": {
+      "id": "STONE_BRIDGE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
     "npc": "BULVAR_NPC",
     "inputs": [
       {
@@ -10334,6 +10321,29 @@
     ],
     "result": {
       "id": "OBSIDIAN_GENERATOR_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "BULVAR_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 2000000
+      },
+      {
+        "id": "ENCHANTED_COPPER_BLOCK",
+        "count": 16
+      },
+      {
+        "id": "COPPER_GENERATOR_11",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "COPPER_GENERATOR_12",
       "count": 1
     }
   },
@@ -14113,34 +14123,6 @@
     ],
     "result": {
       "id": "CLAY_GENERATOR_9",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "GOLD_INGOT",
-        "count": 1
-      },
-      {
-        "id": "STICK",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      -1,
-      1,
-      0,
-      -1,
-      1,
-      -1
-    ],
-    "result": {
-      "id": "CLEAVER",
       "count": 1
     }
   },
@@ -23860,11 +23842,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG",
+        "id": "COAL:1",
         "count": 32
       }
     ],
@@ -23873,147 +23851,7 @@
       0,
       -1,
       0,
-      1,
       0,
-      -1,
-      0,
-      -1
-    ],
-    "result": {
-      "id": "ENCHANTED_CHARCOAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG:1",
-        "count": 32
-      }
-    ],
-    "pattern": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "result": {
-      "id": "ENCHANTED_CHARCOAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG:2",
-        "count": 32
-      }
-    ],
-    "pattern": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "result": {
-      "id": "ENCHANTED_CHARCOAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG:3",
-        "count": 32
-      }
-    ],
-    "pattern": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "result": {
-      "id": "ENCHANTED_CHARCOAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG_2",
-        "count": 32
-      }
-    ],
-    "pattern": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
-      0,
-      -1,
-      0,
-      -1
-    ],
-    "result": {
-      "id": "ENCHANTED_CHARCOAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "COAL",
-        "count": 32
-      },
-      {
-        "id": "LOG_2:1",
-        "count": 32
-      }
-    ],
-    "pattern": [
-      -1,
-      0,
-      -1,
-      0,
-      1,
       0,
       -1,
       0,
@@ -34088,10 +33926,6 @@
         "count": 8
       },
       {
-        "id": "GOLD_INGOT",
-        "count": 81
-      },
-      {
         "id": "GOLEMHEART",
         "count": 1
       }
@@ -34100,8 +33934,8 @@
       0,
       0,
       0,
+      0,
       1,
-      2,
       0,
       0,
       0,
@@ -37499,141 +37333,6 @@
     }
   },
   {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 110
-      }
-    ],
-    "result": {
-      "id": "GOLD_INGOT",
-      "count": 20
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "GOLD_HELMET",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 16
-      }
-    ],
-    "result": {
-      "id": "GOLD_CHESTPLATE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 14
-      }
-    ],
-    "result": {
-      "id": "GOLD_LEGGINGS",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 9
-      }
-    ],
-    "result": {
-      "id": "GOLD_BOOTS",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 80
-      }
-    ],
-    "result": {
-      "id": "FANCY_SWORD",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "GOLD_SPADE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "GOLD_PICKAXE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "GOLD_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "GOLD_AXE",
-      "count": 1
-    }
-  },
-  {
     "type": "crafting",
     "keys": [
       {
@@ -38457,10 +38156,18 @@
     "inputs": [
       {
         "id": "GOLEMHEART",
-        "count": 4
+        "count": 3
       },
       {
-        "id": "ENCHANTED_COPPER_INGOT",
+        "id": "COPPER_INGOT",
+        "count": 64
+      },
+      {
+        "id": "IRON_INGOT",
+        "count": 64
+      },
+      {
+        "id": "GOLD_INGOT",
         "count": 64
       }
     ],
@@ -38603,7 +38310,7 @@
     "result": {
       "type": "pet",
       "pet": "GOLD_GOLEM",
-      "tier": "SPECIAL",
+      "tier": "ULTIMATE",
       "count": 1
     }
   },
@@ -45645,96 +45352,6 @@
     }
   },
   {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 110
-      }
-    ],
-    "result": {
-      "id": "IRON_INGOT",
-      "count": 20
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10
-      }
-    ],
-    "result": {
-      "id": "CHAINMAIL_HELMET",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 16
-      }
-    ],
-    "result": {
-      "id": "CHAINMAIL_CHESTPLATE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 14
-      }
-    ],
-    "result": {
-      "id": "CHAINMAIL_LEGGINGS",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 9
-      }
-    ],
-    "result": {
-      "id": "CHAINMAIL_BOOTS",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "IRON_FORGER_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 60
-      }
-    ],
-    "result": {
-      "id": "IRON_PICKAXE",
-      "count": 1
-    }
-  },
-  {
     "type": "crafting",
     "keys": [
       {
@@ -48977,7 +48594,7 @@
     "keys": [
       {
         "id": "GOLD_INGOT",
-        "count": 64
+        "count": 16
       },
       {
         "id": "ROOKIE_PICKAXE",
@@ -52281,21 +51898,6 @@
     "result": {
       "id": "TORCH",
       "count": 64
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "LUMINA_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 10000
-      }
-    ],
-    "result": {
-      "id": "LANTERN",
-      "count": 1
     }
   },
   {
@@ -62675,6 +62277,21 @@
       {
         "type": "currency",
         "currency": "COIN",
+        "count": 8000
+      }
+    ],
+    "result": {
+      "id": "CLEAVER",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "OPHELIA_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
         "count": 80000
       },
       {
@@ -62785,12 +62402,12 @@
       {
         "type": "currency",
         "currency": "COIN",
-        "count": 200
+        "count": 5
       }
     ],
     "result": {
       "id": "ARROW",
-      "count": 20
+      "count": 1
     }
   },
   {
@@ -67826,12 +67443,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_COPPER_BLOCK",
-        "count": 1
-      },
-      {
         "id": "ENCHANTED_COPPER_INGOT",
-        "count": 1
+        "count": 16
       }
     ],
     "pattern": [
@@ -67839,10 +67452,10 @@
       0,
       -1,
       -1,
-      1,
+      0,
       -1,
       -1,
-      1,
+      0,
       -1
     ],
     "result": {
@@ -89782,34 +89395,6 @@
     ],
     "result": {
       "id": "STONE_AXE",
-      "count": 1
-    }
-  },
-  {
-    "type": "crafting",
-    "keys": [
-      {
-        "id": "SMOOTH_BRICK",
-        "count": 8
-      },
-      {
-        "id": "EGG",
-        "count": 1
-      }
-    ],
-    "pattern": [
-      0,
-      0,
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0
-    ],
-    "result": {
-      "id": "STONE_BRIDGE",
       "count": 1
     }
   },

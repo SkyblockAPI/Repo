@@ -1835,7 +1835,7 @@
     "type": "item",
     "id": "AUTO_RECOMBOBULATOR",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Auto_Recombobulator_3000"
     }
   },
   {
@@ -4226,15 +4226,6 @@
   {
     "type": "item",
     "id": "BLOBFISH_HAT",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Lily Pad II",
-        "type": "collection",
-        "name": "Lily Pad",
-        "id": "WATER_LILY"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Blobfish_Hat"
     }
@@ -5136,7 +5127,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Budget_Hopper"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golden_Hopper"
     }
   },
   {
@@ -8170,15 +8161,6 @@
   {
     "type": "item",
     "id": "CLEAVER",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Gold Ingot II",
-        "type": "collection",
-        "name": "Gold Ingot",
-        "id": "GOLD_INGOT"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Cleaver"
     }
@@ -9333,7 +9315,7 @@
     "type": "item",
     "id": "COPPER_ARTIFACT",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Brass_Artifact"
     }
   },
   {
@@ -9496,7 +9478,7 @@
     "type": "item",
     "id": "COPPER_RING",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Ring"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Brass_Ring"
     }
   },
   {
@@ -9517,7 +9499,7 @@
     "type": "item",
     "id": "COPPER_TALISMAN",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Copper_Talisman"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Brass_Talisman"
     }
   },
   {
@@ -10638,7 +10620,7 @@
     "type": "item",
     "id": "DARK_BAIT",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Dark_Bait"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Bait"
     }
   },
   {
@@ -11831,7 +11813,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Dirt_Bottle"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bottle_of_Sand"
     }
   },
   {
@@ -13400,7 +13382,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Boots"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Boots"
     }
   },
   {
@@ -13416,7 +13398,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Chestplate"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Chestplate"
     }
   },
   {
@@ -13432,7 +13414,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Helmet"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Helmet"
     }
   },
   {
@@ -13448,7 +13430,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Leggings"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Emerald_Leggings"
     }
   },
   {
@@ -14097,15 +14079,6 @@
   {
     "type": "item",
     "id": "ENCHANTED_CHARCOAL",
-    "requirements": [
-      {
-        "level": 5,
-        "rawString": "Coal V",
-        "type": "collection",
-        "name": "Coal",
-        "id": "COAL"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Charcoal"
     }
@@ -14139,7 +14112,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay_Block"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay"
     }
   },
   {
@@ -14893,7 +14866,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Hopper"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Golden_Hopper"
     }
   },
   {
@@ -16680,7 +16653,7 @@
     "type": "item",
     "id": "ENDSTONE_ROSE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/End_Stone_Rose"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wilted_Rose"
     }
   },
   {
@@ -21586,7 +21559,7 @@
     "type": "item",
     "id": "GENERATOR_UPGRADE_STONE_FISHING_12",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion_XII_Upgrade_Stone"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion_XII_Upgrade_Stone"
     }
   },
   {
@@ -23675,7 +23648,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Boots"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Boots"
     }
   },
   {
@@ -23691,7 +23664,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Chestplate"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Chestplate"
     }
   },
   {
@@ -23707,7 +23680,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Helmet"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Helmet"
     }
   },
   {
@@ -23723,7 +23696,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Leggings"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Leggings"
     }
   },
   {
@@ -26365,7 +26338,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hunter_Ring"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Ring"
     }
   },
   {
@@ -26379,7 +26352,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hunter_Talisman"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Talisman"
     }
   },
   {
@@ -28935,7 +28908,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Armor_Boots"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Boots"
     }
   },
   {
@@ -29213,7 +29186,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Lapis_Pickaxe"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golemheart_Extractor"
     }
   },
   {
@@ -30168,7 +30141,7 @@
     "type": "item",
     "id": "LIGHT_BAIT",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Light_Bait"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Legendary_Bait"
     }
   },
   {
@@ -32768,7 +32741,7 @@
     "type": "item",
     "id": "MINING_1_TRAVEL_SCROLL",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Gold_Mine"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Golemforge"
     }
   },
   {
@@ -32877,7 +32850,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Minnow_Bait"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
     }
   },
   {
@@ -37068,28 +37041,28 @@
     "type": "item",
     "id": "PET_ITEM_COMBAT_SKILL_BOOST_COMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Combat_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_COMBAT_SKILL_BOOST_EPIC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Combat_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_COMBAT_SKILL_BOOST_RARE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Combat_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Combat_Growth_Boost"
     }
   },
   {
@@ -37110,56 +37083,56 @@
     "type": "item",
     "id": "PET_ITEM_FARMING_SKILL_BOOST_COMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Farming_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FARMING_SKILL_BOOST_EPIC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Farming_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Farming_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FARMING_SKILL_BOOST_UNCOMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Farming_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FISHING_SKILL_BOOST_COMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Fishing_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FISHING_SKILL_BOOST_EPIC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Fishing_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FISHING_SKILL_BOOST_RARE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Fishing_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FISHING_SKILL_BOOST_UNCOMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Fishing_Growth_Boost"
     }
   },
   {
@@ -37173,28 +37146,28 @@
     "type": "item",
     "id": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FORAGING_SKILL_BOOST_EPIC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Epic_Foraging_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FORAGING_SKILL_BOOST_RARE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Foraging_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_FORAGING_SKILL_BOOST_UNCOMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Foraging_Growth_Boost"
     }
   },
   {
@@ -37210,7 +37183,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hardened_Scales"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Diamond_Scales"
     }
   },
   {
@@ -37238,21 +37211,21 @@
     "type": "item",
     "id": "PET_ITEM_MINING_SKILL_BOOST_COMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Common_Mining_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_MINING_SKILL_BOOST_RARE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rare_Mining_Growth_Boost"
     }
   },
   {
     "type": "item",
     "id": "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Mining_Growth_Boost"
     }
   },
   {
@@ -40046,7 +40019,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pigman_Sword"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Piglin_Sword"
     }
   },
   {
@@ -41516,17 +41489,8 @@
   {
     "type": "item",
     "id": "PUFFERFISH_HAT",
-    "requirements": [
-      {
-        "level": 3,
-        "rawString": "Pufferfish III",
-        "type": "collection",
-        "name": "Pufferfish",
-        "id": "RAW_FISH:3"
-      }
-    ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Mask"
     }
   },
   {
@@ -41542,7 +41506,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Hat"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Pufferfish_Mask"
     }
   },
   {
@@ -44457,7 +44421,7 @@
       }
     ],
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golemheart_Ripper"
     }
   },
   {
@@ -50944,15 +50908,6 @@
   {
     "type": "item",
     "id": "STONE_BRIDGE",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Cobblestone II",
-        "type": "collection",
-        "name": "Cobblestone",
-        "id": "COBBLESTONE"
-      }
-    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Stone_Platform"
     }
@@ -53108,7 +53063,7 @@
     "type": "item",
     "id": "THUNDER_IN_A_BOTTLE_EMPTY",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_Bottle"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_in_a_Bottle"
     }
   },
   {
@@ -57921,6 +57876,30 @@
   {
     "type": "pet",
     "id": "BAL",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "BAL",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "BAL",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "BAL",
     "tier": "EPIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Bal_Pet"
@@ -58613,6 +58592,22 @@
   {
     "type": "pet",
     "id": "FLYING_FISH",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "FLYING_FISH",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "FLYING_FISH",
     "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Flying_Fish_Pet"
@@ -58712,6 +58707,14 @@
     "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Frost_Wisp_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GHOUL",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
     }
   },
   {
@@ -58887,7 +58890,7 @@
     "id": "GOLEM",
     "tier": "EPIC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Pet"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
     }
   },
   {
@@ -58895,7 +58898,7 @@
     "id": "GOLEM",
     "tier": "LEGENDARY",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Golem_Pet"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
     }
   },
   {
@@ -59143,6 +59146,22 @@
     "type": "pet",
     "id": "HOUND",
     "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "HOUND",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "HOUND",
+    "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Hound_Pet"
     }
@@ -59994,6 +60013,14 @@
   {
     "type": "pet",
     "id": "SCATHA",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "SCATHA",
     "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
@@ -60253,6 +60280,30 @@
   {
     "type": "pet",
     "id": "SLUG",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "SLUG",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "SLUG",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "SLUG",
     "tier": "EPIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Slug_Pet"
@@ -60465,6 +60516,14 @@
     "tier": "LEGENDARY",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Subzero_Wisp_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "TARANTULA",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
     }
   },
   {
@@ -61278,7 +61337,7 @@
     "type": "mob",
     "id": "BAHA_NPC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Captain_Baha"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Baha"
     }
   },
   {
@@ -63524,7 +63583,7 @@
     "type": "mob",
     "id": "GRAVEYARD_ZOMBIE_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Crypt_Ghoul"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Graveyard_Zombie"
     }
   },
   {
@@ -64533,7 +64592,7 @@
     "type": "mob",
     "id": "LIBRARIAN_NPC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Librarian"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Master_Librarian"
     }
   },
   {
@@ -65895,7 +65954,7 @@
     "type": "mob",
     "id": "REDSTONE_PIGLIN_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Redstone_Pigman"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Redstone_Piglin"
     }
   },
   {
@@ -66335,7 +66394,7 @@
     "type": "mob",
     "id": "SCORPIUS_LAWYER_NPC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Lawyer"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scorpius%27_Ex-Lawyer"
     }
   },
   {
@@ -66704,7 +66763,7 @@
     "type": "mob",
     "id": "SLIME_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slime_(Private_Island)"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slime"
     }
   },
   {
@@ -67870,7 +67929,7 @@
     "type": "mob",
     "id": "WITHER_HUSK_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wither_Guard"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wither_Husk"
     }
   },
   {
@@ -68006,7 +68065,7 @@
     "type": "mob",
     "id": "ZEALOT_SPECIAL_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Zealot"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Special_Zealot"
     }
   },
   {

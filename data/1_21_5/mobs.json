@@ -3046,7 +3046,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -4594,7 +4594,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -5946,7 +5946,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -6445,7 +6445,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -6529,7 +6529,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -6568,7 +6568,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -7980,10 +7980,10 @@
     "island": "mining_3",
     "position": {
       "x": -16,
-      "y": 203,
+      "y": 201,
       "z": -99
     },
-    "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSJ9fX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkNThlNGJmOTU2NTMyMWViYjAyZTBjMTYwZTBiM2E5NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTEwNzk1NTA1fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -8003,13 +8003,8 @@
           "properties": [
             {
               "name": "textures",
-              "value": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSJ9fX0="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkNThlNGJmOTU2NTMyMWViYjAyZTBjMTYwZTBiM2E5NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTEwNzk1NTA1fQ=="
             }
-          ]
-        },
-        "minecraft:tooltip_display": {
-          "hidden_components": [
-            "minecraft:dyed_color"
           ]
         }
       }
@@ -9940,7 +9935,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -13280,7 +13275,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 4.0000000000000003e-7,
+            "chance": 8.000000000000001e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -16044,7 +16039,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 3e-7,
+            "chance": 6e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -16071,7 +16066,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -16174,7 +16169,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00003,
+            "chance": 0.00006,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -18432,7 +18427,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -18698,7 +18693,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -20917,7 +20912,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 4.0000000000000003e-7,
+            "chance": 8.000000000000001e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -22783,7 +22778,7 @@
           },
           {
             "id": "GOLDEN_POWDER",
-            "chance": 0.001,
+            "chance": 0.005,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -25460,7 +25455,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -29648,7 +29643,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -31599,7 +31594,7 @@
           "id": "LIBRARIAN_NPC"
         },
         "minecraft:custom_name": {
-          "text": "§9Librarian (NPC)"
+          "text": "§9Master Librarian (NPC)"
         },
         "minecraft:lore": [
           {
@@ -31616,7 +31611,7 @@
         }
       }
     },
-    "name": "Librarian",
+    "name": "Master Librarian",
     "type": "NPC"
   },
   "LIFT_OPERATOR_NPC": {
@@ -33858,7 +33853,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -34001,7 +33996,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -34094,7 +34089,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -34133,7 +34128,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -34241,7 +34236,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -35220,7 +35215,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -35651,7 +35646,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 4.0000000000000003e-7,
+            "chance": 8.000000000000001e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -38593,7 +38588,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -38868,7 +38863,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -39594,7 +39589,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 6e-7,
+            "chance": 0.0000012,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -40379,7 +40374,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 3e-7,
+            "chance": 6e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -40789,7 +40784,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -41063,11 +41058,11 @@
     ]
   },
   "OPHELIA_NPC": {
-    "island": "dungeon_hub",
+    "island": "hub",
     "position": {
-      "x": -64,
-      "y": 123,
-      "z": -7
+      "x": -94,
+      "y": 31,
+      "z": -121
     },
     "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFhNGI4MjdhOWE4NWM0ZWZjMTQ3ZmM1OWQwZGE2ODhlYmU3ZTI2ZDI1OGI1NTNjMDQxZGEyZWQ2ZWM4YjZiOCJ9fX0=",
     "itemId": "minecraft:player_head",
@@ -43898,7 +43893,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -45354,9 +45349,9 @@
     "lootTables": [
       {
         "name": "Redstone Piglin",
-        "mobLevel": 8,
-        "xp": 8,
-        "combatXp": 12,
+        "mobLevel": 6,
+        "xp": 6,
+        "combatXp": 9,
         "drops": [
           {
             "type": "currency",
@@ -49909,7 +49904,7 @@
         },
         "minecraft:lore": [
           {
-            "text": "§7Mob Types: §9 Aquatic§7, §a Animal"
+            "text": "§7Mob Types: §9 Aquatic§7, §4 Arthropod"
           },
           {
             "text": ""
@@ -50379,7 +50374,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 3e-7,
+            "chance": 6e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -53454,7 +53449,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 4.0000000000000003e-7,
+            "chance": 8.000000000000001e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -56156,7 +56151,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -56529,7 +56524,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 2.0000000000000002e-7,
+            "chance": 4.0000000000000003e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -62585,7 +62580,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -62806,7 +62801,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 0.000004,
+            "chance": 0.000008,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -63905,7 +63900,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 6e-7,
+            "chance": 0.0000012,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -63992,7 +63987,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 6e-7,
+            "chance": 0.0000012,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -65890,7 +65885,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -66521,7 +66516,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -66617,7 +66612,7 @@
           },
           {
             "id": "DYE_CYCLAMEN",
-            "chance": 1.0000000000000001e-7,
+            "chance": 2.0000000000000002e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -67462,7 +67457,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00001,
+            "chance": 0.00002,
             "minAmount": 1,
             "maxAmount": 1
           }
@@ -67650,7 +67645,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 3e-7,
+            "chance": 6e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -67736,7 +67731,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 3e-7,
+            "chance": 6e-7,
             "minAmount": 1,
             "maxAmount": 1
           },
@@ -67825,7 +67820,7 @@
           },
           {
             "id": "DYE_PEARLESCENT",
-            "chance": 0.00003,
+            "chance": 0.00006,
             "minAmount": 1,
             "maxAmount": 1
           }
