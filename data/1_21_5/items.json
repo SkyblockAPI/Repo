@@ -6087,7 +6087,7 @@
           "text": "§7Grants §6+25 Mining Fortune §7while in"
         },
         {
-          "text": "§7the §5Crystal Hollows§7."
+          "text": "§7the  §5Crystal Hollows§7."
         },
         {
           "text": ""
@@ -9057,13 +9057,13 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Place this at the §5Altar §7in §4Arachne's"
+          "text": "§7Place this at the §5Altar §7in "
         },
         {
-          "text": "§4Sanctuary §7to call forth the true"
+          "text": "§4Arachne's Sanctuary §7to call forth"
         },
         {
-          "text": "§7strength of §4Arachne§7."
+          "text": "§7the true strength of §4Arachne§7."
         },
         {
           "text": ""
@@ -9090,7 +9090,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -9334,7 +9334,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Place §a4 §7of these at the §5Altar §7in"
+          "text": "§7Place §a4 §7of these at the §5Altar §7in "
         },
         {
           "text": "§4Arachne's Sanctuary §7to summon her."
@@ -11509,7 +11509,7 @@
           "text": ""
         },
         {
-          "text": "§8• §7In the §5Crystal Hollows§7: the"
+          "text": "§8• §7In the  §5Crystal Hollows§7: the"
         },
         {
           "text": "§aentrance §7you spawned in."
@@ -11518,10 +11518,13 @@
           "text": ""
         },
         {
-          "text": "§8• §7In the §bGlacite Tunnels §7or §bGlacite"
+          "text": "§8• §7In the  §bGlacite Tunnels §7or "
         },
         {
-          "text": "§bMineshafts§7: the §6Dwarven Base Camp§7."
+          "text": "§bGlacite Mineshafts§7: the  §6Dwarven"
+        },
+        {
+          "text": "§6Base Camp§7."
         },
         {
           "text": ""
@@ -23689,7 +23692,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -25850,10 +25853,10 @@
           "text": ""
         },
         {
-          "text": "§7Whenever you gain bits, grants a §b10%"
+          "text": "§7Whenever you gain §bBits§7, you have a"
         },
         {
-          "text": "§7chance to gain double!"
+          "text": "§a10% §7chance to gain double!"
         },
         {
           "text": ""
@@ -68699,7 +68702,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+22.5 Pet Growth§7."
+          "text": "§7Grants §d+30 Pet Growth§7."
         },
         {
           "text": ""
@@ -82156,7 +82159,7 @@
           "text": "§7Grants §5+0.25 Pristine §7and §e+2.5"
         },
         {
-          "text": "§eGemstone Spread §7while inside the"
+          "text": "§eGemstone Spread §7while inside the "
         },
         {
           "text": "§bGlacite Mineshafts§7."
@@ -87307,7 +87310,7 @@
           "text": "§7Earn §2+15% ᠅ Mithril Powder §7from"
         },
         {
-          "text": "§bMining Events §7in the §2Dwarven Mines§7."
+          "text": "§bMining Events §7in the  §2Dwarven Mines§7."
         },
         {
           "text": ""
@@ -110509,7 +110512,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "EXPERIENCE_RING"
@@ -110543,14 +110546,7 @@
           "text": "§9§lRARE ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "eyJ0aW1lc3RhbXAiOjE1ODU3NjY0NDM5MTYsInByb2ZpbGVJZCI6ImIwZDRiMjhiYzFkNzQ4ODlhZjBlODY2MWNlZTk2YWFiIiwicHJvZmlsZU5hbWUiOiJNaW5lU2tpbl9vcmciLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3NjliYmI5ZmIyMzE2ODA4MTMxZTZjMmQwMmNlMTRlM2FhYjY3NGRlYjRiNTU4YmIyNjVjMzE0MWQxOTliMDgifX19"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/experience_ring",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -116099,10 +116095,10 @@
           "text": "§7Leads you to the nearest §5Fallen Star §7while in"
         },
         {
-          "text": "§7the §2Dwarven Mines§7."
+          "text": "§7the  §2Dwarven Mines§7."
         },
         {
-          "text": "§8Mana Cost: §b18"
+          "text": "§8Mana Cost: §b20"
         },
         {
           "text": ""
@@ -120516,7 +120512,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply this §9Sinker §7to a"
@@ -124081,6 +124077,9 @@
           "text": "§7This skin can be applied to §6Final"
         },
         {
+          "text": "§6Destination Helmet§7 and §6 Final"
+        },
+        {
           "text": "§6Destination Helmet§7."
         },
         {
@@ -124108,7 +124107,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -135875,10 +135874,10 @@
           "text": "§7Every §bSkyBlock §7day, a random region"
         },
         {
-          "text": "§7in §aThe Park §7is selected. While in that"
+          "text": "§7in  §aThe Park §7is selected. While in"
         },
         {
-          "text": "§7region, gain:"
+          "text": "§7that region, gain:"
         },
         {
           "text": "§6+20 Foraging Fortune"
@@ -135890,7 +135889,7 @@
           "text": ""
         },
         {
-          "text": "§7Today's region: §aJungle Island"
+          "text": "§7Today's region:  §aSavanna Woodland"
         },
         {
           "text": ""
@@ -135920,7 +135919,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -145336,10 +145335,10 @@
           "text": ""
         },
         {
-          "text": "§7Grants §3+5☯ Mining Wisdom §7on §cJerry's"
+          "text": "§7Grants §3+5☯ Mining Wisdom §7on "
         },
         {
-          "text": "§cWorkshop§7."
+          "text": "§cJerry's Workshop§7."
         },
         {
           "text": ""
@@ -165222,6 +165221,7 @@
       "minecraft:custom_data": {
         "id": "HELIX_CHOPPER"
       },
+      "minecraft:unbreakable": {},
       "minecraft:custom_name": {
         "text": "§5Helix Chopper"
       },
@@ -165251,7 +165251,7 @@
           "text": "§7Gains §21 Sweep §7every §a20,000 Logs"
         },
         {
-          "text": "§7cut on §2Galatea§7. §8(max 40)"
+          "text": "§7cut on  §2Galatea§7. §8(max 40)"
         },
         {
           "text": "§7Current Bonus: §2+0"
@@ -170877,7 +170877,7 @@
           "text": "§7imbues you with the ability to"
         },
         {
-          "text": "§7overcome the heat death of the"
+          "text": "§7overcome the heat death of the "
         },
         {
           "text": "§6Blazing Volcano§7."
@@ -170901,7 +170901,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -189189,7 +189189,7 @@
           "text": "§7Gives a chance to drop §aSludge Juice"
         },
         {
-          "text": "§7when mining in the §2Jungle §7of the"
+          "text": "§7when mining in the  §2Jungle §7of the "
         },
         {
           "text": "§5Crystal Hollows§7."
@@ -215382,7 +215382,7 @@
           "text": "§7this item is dependent on the price"
         },
         {
-          "text": "§7paid for it at the §5Dark Auction§7!"
+          "text": "§7paid for it at the  §5Dark Auction§7!"
         },
         {
           "text": "§7The maximum bonus of this item is §c120"
@@ -217723,10 +217723,10 @@
           "text": "§7Grants §6+30 Mining Speed §7and §6+5"
         },
         {
-          "text": "§6Mining Fortune §7while in the §2Dwarven"
+          "text": "§6Mining Fortune §7while in the "
         },
         {
-          "text": "§2Mines§7."
+          "text": "§2Dwarven Mines§7."
         },
         {
           "text": ""
@@ -217802,10 +217802,10 @@
           "text": "§7Grants §6+30 Mining Speed §7and §6+5"
         },
         {
-          "text": "§6Mining Fortune §7while in the §2Dwarven"
+          "text": "§6Mining Fortune §7while in the "
         },
         {
-          "text": "§2Mines§7."
+          "text": "§2Dwarven Mines§7."
         },
         {
           "text": ""
@@ -218356,10 +218356,10 @@
           "text": "§7Grants §6+30 Mining Speed §7and §6+5"
         },
         {
-          "text": "§6Mining Fortune §7while in the §2Dwarven"
+          "text": "§6Mining Fortune §7while in the "
         },
         {
-          "text": "§2Mines§7."
+          "text": "§2Dwarven Mines§7."
         },
         {
           "text": ""
@@ -219470,10 +219470,10 @@
           "text": "§7Grants §6+30 Mining Speed §7and §6+5"
         },
         {
-          "text": "§6Mining Fortune §7while in the §2Dwarven"
+          "text": "§6Mining Fortune §7while in the "
         },
         {
-          "text": "§2Mines§7."
+          "text": "§2Dwarven Mines§7."
         },
         {
           "text": ""
@@ -247941,7 +247941,7 @@
           "text": ""
         },
         {
-          "text": "§7Grants §d+10 Pet Growth§7 from §bFishing§7."
+          "text": "§7Grants §d+15 Pet Growth§7 from §bFishing§7."
         },
         {
           "text": ""
@@ -283758,7 +283758,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -285603,19 +285603,19 @@
           "text": ""
         },
         {
-          "text": "§7Your potato minions farm §a5% §7faster"
+          "text": "§7While on your  §bPrivate Island§7,"
         },
         {
-          "text": "§7while wearing on your island."
+          "text": "§aPotato Minions §7work §a5% §7faster."
         },
         {
           "text": ""
         },
         {
-          "text": "§8Forged by the Potato King after"
+          "text": "§8§oForged by the Potato King after"
         },
         {
-          "text": "§8winning the Great Potato War."
+          "text": "§8§owinning the Great Potato War."
         },
         {
           "text": ""
@@ -297708,16 +297708,10 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Health: §c+125"
+          "text": "§7Health: §c+75"
         },
         {
           "text": "§7Defense: §a+40"
-        },
-        {
-          "text": "§7Strength: §c+20"
-        },
-        {
-          "text": "§7Crit Damage: §9+15%"
         },
         {
           "text": "§7Intelligence: §b+5"
@@ -297732,7 +297726,7 @@
           "text": "§7and §9+15 Crit Damage §7while on the"
         },
         {
-          "text": "§cCrimson Isle§7."
+          "text": "§7 §cCrimson Isle§7."
         },
         {
           "text": ""
@@ -297779,16 +297773,10 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Health: §c+225"
+          "text": "§7Health: §c+175"
         },
         {
           "text": "§7Defense: §a+60"
-        },
-        {
-          "text": "§7Strength: §c+20"
-        },
-        {
-          "text": "§7Crit Damage: §9+15%"
         },
         {
           "text": "§7Intelligence: §b+5"
@@ -297803,7 +297791,7 @@
           "text": "§7and §9+15 Crit Damage §7while on the"
         },
         {
-          "text": "§cCrimson Isle§7."
+          "text": "§7 §cCrimson Isle§7."
         },
         {
           "text": ""
@@ -297849,16 +297837,10 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Health: §c+150"
+          "text": "§7Health: §c+100"
         },
         {
           "text": "§7Defense: §a+45"
-        },
-        {
-          "text": "§7Strength: §c+20"
-        },
-        {
-          "text": "§7Crit Damage: §9+15%"
         },
         {
           "text": "§7Intelligence: §b+15"
@@ -297873,7 +297855,7 @@
           "text": "§7and §9+15 Crit Damage §7while on the"
         },
         {
-          "text": "§cCrimson Isle§7."
+          "text": "§7 §cCrimson Isle§7."
         },
         {
           "text": ""
@@ -297927,16 +297909,10 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Health: §c+200"
+          "text": "§7Health: §c+150"
         },
         {
           "text": "§7Defense: §a+55"
-        },
-        {
-          "text": "§7Strength: §c+20"
-        },
-        {
-          "text": "§7Crit Damage: §9+15%"
         },
         {
           "text": "§7Intelligence: §b+5"
@@ -297951,7 +297927,7 @@
           "text": "§7and §9+15 Crit Damage §7while on the"
         },
         {
-          "text": "§cCrimson Isle§7."
+          "text": "§7 §cCrimson Isle§7."
         },
         {
           "text": ""
@@ -300367,7 +300343,7 @@
           "text": "§7This skin can be applied to §6Reaper"
         },
         {
-          "text": "§6Mask§7."
+          "text": "§6Mask§7 and §6 Reaper Mask§7."
         },
         {
           "text": ""
@@ -300400,7 +300376,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -300591,10 +300567,10 @@
           "text": "§6Ability: Ancient Recall §e§lRIGHT CLICK"
         },
         {
-          "text": "§7When in the §5Crystal Hollows §7allows you to save"
+          "text": "§7When in the  §5Crystal Hollows §7allows you to"
         },
         {
-          "text": "§7and §dwarp §7back to a §bsaved location§7."
+          "text": "§7save and §dwarp §7back to a §bsaved location§7."
         },
         {
           "text": ""
@@ -300615,7 +300591,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -318554,7 +318530,7 @@
           "text": "§7Grants §6+25 Mining Fortune §7while in"
         },
         {
-          "text": "§7the §5Crystal Hollows§7."
+          "text": "§7the  §5Crystal Hollows§7."
         },
         {
           "text": ""
@@ -327217,7 +327193,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply this §9Line §7to a Fishing"
@@ -338622,7 +338598,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -338871,7 +338847,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -339814,7 +339790,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -339976,7 +339952,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -340192,7 +340168,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -340209,7 +340185,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -340275,7 +340251,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -340292,7 +340268,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -340357,7 +340333,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -340381,7 +340357,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -340447,7 +340423,7 @@
           "text": "§7All stats of this armor piece are"
         },
         {
-          "text": "§7doubled while on §cJerry's Workshop§7!"
+          "text": "§7doubled while on  §cJerry's Workshop§7!"
         },
         {
           "text": ""
@@ -340464,7 +340440,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -361097,13 +361073,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -361729,7 +361703,7 @@
           "text": ""
         },
         {
-          "text": "§7Talk to §2Roddy §7in the §2Backwater"
+          "text": "§7Talk to §2Roddy §7in the  §2Backwater"
         },
         {
           "text": "§2Bayou §7to apply parts to this rod."
@@ -370173,7 +370147,7 @@
           "text": "§7Found within the deepest depths of"
         },
         {
-          "text": "§7the §bGlacite Tunnels§7. Place in the"
+          "text": "§7the  §bGlacite Tunnels§7. Place in the"
         },
         {
           "text": "§6Fossil Excavator §7to begin excavating!"
@@ -388964,7 +388938,7 @@
           "text": ""
         },
         {
-          "text": "§7Adds particles matching your §f+ §7color"
+          "text": "§7Adds particles matching your §5+ §7color"
         },
         {
           "text": "§7to your pet and yourself, defaulting"
@@ -393445,7 +393419,7 @@
           "text": "§7Experience potions:"
         },
         {
-          "text": " §a+20% §7experience orbs."
+          "text": " §a+20% XP Orbs"
         },
         {
           "text": " §3+10☯ Combat Wisdom"

@@ -4535,6 +4535,13 @@
   },
   {
     "type": "item",
+    "id": "BOOGER_THE_FISH",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Booger_the_Fish"
+    }
+  },
+  {
+    "type": "item",
     "id": "BOOK",
     "vanilla": true,
     "wiki": {
@@ -6380,6 +6387,13 @@
     "id": "CANDY_CANE_CHAIR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Candy_Cane_Bench"
+    }
+  },
+  {
+    "type": "item",
+    "id": "CANDY_CANE_SUPERIOR_DRAGON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Candy_Cane_Superior_Dragon_Skin"
     }
   },
   {
@@ -38879,6 +38893,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_ORCHID_MANTIS_PETAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Petal_Orchid_Mantis_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_PARROT_BUCCANEER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Buccaneer_Parrot_Skin"
@@ -38917,6 +38938,13 @@
     "id": "PET_SKIN_PENGUIN_BABY_EMPEROR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Baby_Emperor_Penguin_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PET_SKIN_PENGUIN_SLED",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sled_Penguin_Skin"
     }
   },
   {
@@ -39610,6 +39638,13 @@
     "id": "PET_SKIN_SNAIL_CAKE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Cake_Snail_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PET_SKIN_SNAIL_DECORATED_SHELL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Decorated_Shell_Snail_Skin"
     }
   },
   {
@@ -47954,6 +47989,13 @@
     "id": "SNOWGLOBE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Snowglobe"
+    }
+  },
+  {
+    "type": "item",
+    "id": "SNOWGLOBE_GREENHOUSE_SKIN",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Snowglobe_Greenhouse_Skin"
     }
   },
   {
@@ -63301,6 +63343,13 @@
   },
   {
     "type": "mob",
+    "id": "GENEROW_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Generow"
+    }
+  },
+  {
+    "type": "mob",
     "id": "GEONATHAN_GREATFORGE_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Geonathan_Greatforge"
@@ -63570,6 +63619,13 @@
     "id": "GRANDMA_WOLF_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Grandma_Wolf"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "GRANDPA_WOLF_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Grandpa_Wolf"
     }
   },
   {
@@ -65987,6 +66043,13 @@
   },
   {
     "type": "mob",
+    "id": "RESEARCHER_JADE_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Researcher_Jade"
+    }
+  },
+  {
+    "type": "mob",
     "id": "RESEARCHER_JESSICA_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Researcher_Jessica"
@@ -66845,6 +66908,13 @@
   },
   {
     "type": "mob",
+    "id": "SORHEN_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sor%27Hen"
+    }
+  },
+  {
+    "type": "mob",
     "id": "SOUL_OF_THE_ALPHA_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Soul_of_the_Alpha"
@@ -67430,13 +67500,6 @@
   },
   {
     "type": "mob",
-    "id": "TONY_NPC",
-    "abiphone_callnames": [
-      "tony"
-    ]
-  },
-  {
-    "type": "mob",
     "id": "TONY_SHOP_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tony"
@@ -67846,6 +67909,13 @@
     "id": "WEAVER_SPIDER_MONSTER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Weaver_Spider"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "WEIRD_WIZARD_RIFT_NPC",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Wizard_But_Weird"
     }
   },
   {
