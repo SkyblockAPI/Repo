@@ -56075,111 +56075,6 @@
     }
   },
   {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1
-      }
-    ],
-    "result": {
-      "id": "SPARE_WOOD_PICKAXE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 15
-      }
-    ],
-    "result": {
-      "id": "STONE_PICKAXE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 250
-      }
-    ],
-    "result": {
-      "id": "BEGINNER_MINING_SACK",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 3
-      }
-    ],
-    "result": {
-      "id": "COBBLESTONE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 2
-      }
-    ],
-    "result": {
-      "id": "STONE",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 4
-      }
-    ],
-    "result": {
-      "id": "COAL",
-      "count": 1
-    }
-  },
-  {
-    "type": "shop",
-    "npc": "MINE_MERCHANT_NPC",
-    "inputs": [
-      {
-        "type": "currency",
-        "currency": "COIN",
-        "count": 1
-      }
-    ],
-    "result": {
-      "id": "STICK",
-      "count": 1
-    }
-  },
-  {
     "type": "crafting",
     "keys": [
       {
@@ -56204,6 +56099,111 @@
     ],
     "result": {
       "id": "MINE_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "SPARE_WOOD_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 15
+      }
+    ],
+    "result": {
+      "id": "STONE_PICKAXE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 250
+      }
+    ],
+    "result": {
+      "id": "BEGINNER_MINING_SACK",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 3
+      }
+    ],
+    "result": {
+      "id": "COBBLESTONE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 2
+      }
+    ],
+    "result": {
+      "id": "STONE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 4
+      }
+    ],
+    "result": {
+      "id": "COAL",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "MINING_MERCHANT_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COIN",
+        "count": 1
+      }
+    ],
+    "result": {
+      "id": "STICK",
       "count": 1
     }
   },

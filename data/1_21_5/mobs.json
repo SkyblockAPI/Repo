@@ -211,11 +211,11 @@
   "ADVENTURER_SAUL_NPC": {
     "island": "dungeon_hub",
     "position": {
-      "x": -52,
-      "y": 120,
-      "z": -9
+      "x": -55,
+      "y": 119,
+      "z": -4
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk4YmMyYzUzZmYyZDQwNjZkZGRiMWNmYjc0NmQ1ZDU2ZTE1NjA2ZTQ0MjRiZDFlN2JjODE1NWY5OWIzY2UwNmYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThiYzJjNTNmZjJkNDA2NmRkZGIxY2ZiNzQ2ZDVkNTZlMTU2MDZlNDQyNGJkMWU3YmM4MTU1Zjk5YjNjZTA2ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOGFmZWRhYjExNjYyM2Y4YjY5ZTc0Yzg3M2JiNGFlNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTU0MTcyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -235,7 +235,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThiYzJjNTNmZjJkNDA2NmRkZGIxY2ZiNzQ2ZDVkNTZlMTU2MDZlNDQyNGJkMWU3YmM4MTU1Zjk5YjNjZTA2ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3Nzc3YWEyNTNhMjIyNDMwOTg1MTIwMTNhODdjMTIwMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MDMzNjc2fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOThiYzJjNTNmZjJkNDA2NmRkZGIxY2ZiNzQ2ZDVkNTZlMTU2MDZlNDQyNGJkMWU3YmM4MTU1Zjk5YjNjZTA2ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOGFmZWRhYjExNjYyM2Y4YjY5ZTc0Yzg3M2JiNGFlNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTU0MTcyfQ=="
             }
           ]
         }
@@ -2040,11 +2040,11 @@
   "ARCHAEOLOGIST_NPC": {
     "island": "combat_1",
     "position": {
-      "x": -360,
-      "y": 112,
+      "x": -361,
+      "y": 111,
       "z": -290
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY4NWU4M2EwOTk1MWEyYzJkYjc4MzYwYmM5NTQ2YmIwZDQ1NDk3NWI1ZTVhMzQ0Y2ExZGFmZjQwOGE2N2U5ZjEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg1ZTgzYTA5OTUxYTJjMmRiNzgzNjBiYzk1NDZiYjBkNDU0OTc1YjVlNWEzNDRjYTFkYWZmNDA4YTY3ZTlmMSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQyNjNmOTlkNTAyOTVmOTRmNDk0NTIyMWJiY2QxZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTI1MDg5fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -2064,7 +2064,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg1ZTgzYTA5OTUxYTJjMmRiNzgzNjBiYzk1NDZiYjBkNDU0OTc1YjVlNWEzNDRjYTFkYWZmNDA4YTY3ZTlmMSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmZDVkZjE4Njc2ZGYyNDlmYjc0M2IwZGQ5NjkwOTcxYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODk0MjExfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg1ZTgzYTA5OTUxYTJjMmRiNzgzNjBiYzk1NDZiYjBkNDU0OTc1YjVlNWEzNDRjYTFkYWZmNDA4YTY3ZTlmMSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQyNjNmOTlkNTAyOTVmOTRmNDk0NTIyMWJiY2QxZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTI1MDg5fQ=="
             }
           ]
         }
@@ -3097,9 +3097,10 @@
       "y": 79,
       "z": -256
     },
-    "itemId": "minecraft:armor_stand",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEyYzcyNzdiMzU4NzgxYzdiYmQ3YjA3MGY3ZjIyYWMwOWI3ZTU1MTkzYzBhYjg4MDBmYmMwZDYyNDM2OGU2OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzY0ZjNmNWUxZDgyMzA5YmY5N2UxYjBmMWE4OGVkZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjI4MzcyfQ==",
+    "itemId": "minecraft:player_head",
     "item": {
-      "id": "minecraft:armor_stand",
+      "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
           "id": "ASSISTANT_SMITH_NPC"
@@ -3111,7 +3112,15 @@
           {
             "text": ""
           }
-        ]
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEyYzcyNzdiMzU4NzgxYzdiYmQ3YjA3MGY3ZjIyYWMwOWI3ZTU1MTkzYzBhYjg4MDBmYmMwZDYyNDM2OGU2OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzY0ZjNmNWUxZDgyMzA5YmY5N2UxYjBmMWE4OGVkZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjI4MzcyfQ=="
+            }
+          ]
+        }
       }
     },
     "name": "Assistant Smith",
@@ -4197,7 +4206,7 @@
       "y": 77,
       "z": 44
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjdjMmE0Yjc5YTVhYjIwMTc4MmRmOTQ1MDhmNDZmZTNmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODE2NzgzODQ3ODB9",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImZiNWY0MjliZDExNDIxMTFiNmU2ZmZlYTZkMGQwYjk4IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NjAwMDI1MjN9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -4217,7 +4226,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjdjMmE0Yjc5YTVhYjIwMTc4MmRmOTQ1MDhmNDZmZTNmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODE2NzgzODQ3ODB9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTkzNjQ3ODEyMWZiNzQ5NGQ0ZDBlNGRmZmYxYjU0ZmE4ODg3ZDUxYmI4OTcyM2E4M2ViMDkyZDQ4NmY5ZWI0IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImZiNWY0MjliZDExNDIxMTFiNmU2ZmZlYTZkMGQwYjk4IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NjAwMDI1MjN9"
             }
           ]
         }
@@ -4480,6 +4489,12 @@
     ]
   },
   "BARBARIAN_DUKE_X_MINIBOSS": {
+    "island": "crimson_isle",
+    "position": {
+      "x": -536,
+      "y": 116,
+      "z": -904
+    },
     "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY0MTI0OTYyNTU3NSwKICAicHJvZmlsZUlkIiA6ICIyNzZlMDQ2YjI0MDM0M2VkOTk2NmU0OTRlN2U2Y2IzNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJBRFJBTlM3MTAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVlOWZjN2MxODFlMmY2MzBmNmIxYWY4NWQ0OTUxMzU5Y2FmY2ZhODJmZjVlYTNiYzI4M2UwZTYwODhjNmU1NCIKICAgIH0KICB9Cn0",
     "itemId": "minecraft:player_head",
     "item": {
@@ -5792,42 +5807,6 @@
     "name": "Belanor",
     "type": "NPC"
   },
-  "BESTIARY_NPC": {
-    "island": "combat_1",
-    "position": {
-      "x": -272,
-      "y": 113,
-      "z": -197
-    },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFlZjUxNzk5OGI5ZDkzZjYyZDAwNTY3Y2Y2YmM2ODg1MWEzNGJkOTlmMzcwNjk4ZjhiNmQ2MmQ5ZGU0YzNlNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYWU3YjRlNmUxYzMyYzM2YTRkOGM1MWJkNTQ1ZmIwYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODY1OTY5fQ==",
-    "itemId": "minecraft:player_head",
-    "item": {
-      "id": "minecraft:player_head",
-      "components": {
-        "minecraft:custom_data": {
-          "id": "BESTIARY_NPC"
-        },
-        "minecraft:custom_name": {
-          "text": "§9Bestiary (NPC)"
-        },
-        "minecraft:lore": [
-          {
-            "text": ""
-          }
-        ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFlZjUxNzk5OGI5ZDkzZjYyZDAwNTY3Y2Y2YmM2ODg1MWEzNGJkOTlmMzcwNjk4ZjhiNmQ2MmQ5ZGU0YzNlNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYWU3YjRlNmUxYzMyYzM2YTRkOGM1MWJkNTQ1ZmIwYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODY1OTY5fQ=="
-            }
-          ]
-        }
-      }
-    },
-    "name": "Bestiary",
-    "type": "NPC"
-  },
   "BETH_NPC": {
     "island": "farming_1",
     "position": {
@@ -5835,7 +5814,7 @@
       "y": 77,
       "z": -359
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkMzlkMDNlZThlZDJmOWRhMDFmZDdhNzBiZmVlNzUyIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NDM1OTZ9",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJlNTY3YjQzNDM1ZDJlNTRiMjRkN2E5NGJkMTc5ZmY3IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg3MDI5MzV9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -5855,7 +5834,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkMzlkMDNlZThlZDJmOWRhMDFmZDdhNzBiZmVlNzUyIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NDM1OTZ9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2FiYjJjMDQ2MzVhMjliMDhlMTYxZDg1OWIxMWJkYWRiNzVhMjlkM2M2NGRmN2U4NGExMDhjMzdmN2Y4M2MwIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJlNTY3YjQzNDM1ZDJlNTRiMjRkN2E5NGJkMTc5ZmY3IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg3MDI5MzV9"
             }
           ]
         }
@@ -8378,7 +8357,7 @@
       "y": 71,
       "z": 6
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzM2YmRiMThiNTEyYzE4ODllOTFlNDVlMDBlYWIwYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODA3MjU0fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4ZmUwNjA5MWM3ZmQyNzM1YWQ3MWRjNjAxYmFkNTlmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NDMwMTEwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -8398,7 +8377,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzM2YmRiMThiNTEyYzE4ODllOTFlNDVlMDBlYWIwYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODA3MjU0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGRjYTk3MTUzYzRlOThiZjVkNjIwZmFjZTE5ZGY5ZGUxMDRiYjYwZjg4NDQxYTY5OTY1ODA4MTA2MTNlZWY0NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4ZmUwNjA5MWM3ZmQyNzM1YWQ3MWRjNjAxYmFkNTlmMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NDMwMTEwfQ=="
             }
           ]
         }
@@ -10122,11 +10101,11 @@
   "COLD_ENJOYER_NPC": {
     "island": "mining_3",
     "position": {
-      "x": -15,
-      "y": 137,
+      "x": -16,
+      "y": 136,
       "z": 217
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM4YTJmYjA2ZDQ3Nzc2MDY2OTQ0ODdmNWI2ZjI5MDc2ZmY2YzA5Y2Y0NTE5MWI5YjE2Njk2Y2Q5OTYxYTg4NzYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhhMmZiMDZkNDc3NzYwNjY5NDQ4N2Y1YjZmMjkwNzZmZjZjMDljZjQ1MTkxYjliMTY2OTZjZDk5NjFhODg3NiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2ODNkZDRiZjVkZDgyNDhmYTRiOTZhNjJkMjJmNWQ3NCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODczMDI4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -10146,7 +10125,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM4YTJmYjA2ZDQ3Nzc2MDY2OTQ0ODdmNWI2ZjI5MDc2ZmY2YzA5Y2Y0NTE5MWI5YjE2Njk2Y2Q5OTYxYTg4NzYifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzhhMmZiMDZkNDc3NzYwNjY5NDQ4N2Y1YjZmMjkwNzZmZjZjMDljZjQ1MTkxYjliMTY2OTZjZDk5NjFhODg3NiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2ODNkZDRiZjVkZDgyNDhmYTRiOTZhNjJkMjJmNWQ3NCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODczMDI4fQ=="
             }
           ]
         }
@@ -11355,11 +11334,11 @@
   "CROESUS_NPC": {
     "island": "dungeon_hub",
     "position": {
-      "x": -21,
-      "y": 121,
-      "z": -13
+      "x": -28,
+      "y": 119,
+      "z": 35
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FiOGU2M2FiYzBlYzJkMDI4OTAwMjg3YWM3ZTcxZGJmNDQ3ZWU3MDkxYzlmZjA3ODVmYTE5ZTg4MGIzMDgxNSJ9fX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI4ZTYzYWJjMGVjMmQwMjg5MDAyODdhYzdlNzFkYmY0NDdlZTcwOTFjOWZmMDc4NWZhMTllODgwYjMwODE1IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkZjdmMGY5MTE5OTIyNDZiMTYwN2M0YWExM2U1YWQ2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTgwMjU0MDd9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -11379,7 +11358,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI4ZTYzYWJjMGVjMmQwMjg5MDAyODdhYzdlNzFkYmY0NDdlZTcwOTFjOWZmMDc4NWZhMTllODgwYjMwODE1IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjFiMDBjZjY5NzQ0YzJiMTJiMDU0NjMzZWZkYjdkNTVkIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3NTE5MDUwNDYxNDB9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWI4ZTYzYWJjMGVjMmQwMjg5MDAyODdhYzdlNzFkYmY0NDdlZTcwOTFjOWZmMDc4NWZhMTllODgwYjMwODE1IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkZjdmMGY5MTE5OTIyNDZiMTYwN2M0YWExM2U1YWQ2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTgwMjU0MDd9"
             }
           ]
         }
@@ -11730,9 +11709,10 @@
       "y": 108,
       "z": -494
     },
-    "itemId": "minecraft:armor_stand",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYzNzAyYmRmZGJkYzI1NDViZWIwYmQ1MjUwZTQyOTk2NTAzMDQyODE2MTBjNDRmMDk5MGY5YTQ3ZWEwMGE1YSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmM2M0OGE5NjdjMmYyYTJlYmE2N2E0NTIwZWUyNWZiYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjEwNzE0fQ==",
+    "itemId": "minecraft:player_head",
     "item": {
-      "id": "minecraft:armor_stand",
+      "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
           "id": "CULTIST_SOWKD_NPC"
@@ -11744,7 +11724,15 @@
           {
             "text": ""
           }
-        ]
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODYzNzAyYmRmZGJkYzI1NDViZWIwYmQ1MjUwZTQyOTk2NTAzMDQyODE2MTBjNDRmMDk5MGY5YTQ3ZWEwMGE1YSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmM2M0OGE5NjdjMmYyYTJlYmE2N2E0NTIwZWUyNWZiYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MjEwNzE0fQ=="
+            }
+          ]
+        }
       }
     },
     "name": "Cultist Sowkd",
@@ -13951,10 +13939,10 @@
     "island": "mining_3",
     "position": {
       "x": 28,
-      "y": 121,
-      "z": 239
+      "y": 120,
+      "z": 238
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdmZjEyY2MxMzdmMjAxODRkYjdiMGMyOWNlZTBkMWJlMjliY2FmMmNiZTUwNzAxYmQxMjkzYmQ1MDJlNjNiMGYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZmMTJjYzEzN2YyMDE4NGRiN2IwYzI5Y2VlMGQxYmUyOWJjYWYyY2JlNTA3MDFiZDEyOTNiZDUwMmU2M2IwZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmN2M0MDFmMzdlYTYyZmFjOWViOTE5NGE5ZTNjMDI1ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODM3MjM4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -13974,7 +13962,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdmZjEyY2MxMzdmMjAxODRkYjdiMGMyOWNlZTBkMWJlMjliY2FmMmNiZTUwNzAxYmQxMjkzYmQ1MDJlNjNiMGYifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ZmMTJjYzEzN2YyMDE4NGRiN2IwYzI5Y2VlMGQxYmUyOWJjYWYyY2JlNTA3MDFiZDEyOTNiZDUwMmU2M2IwZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmN2M0MDFmMzdlYTYyZmFjOWViOTE5NGE5ZTNjMDI1ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODM3MjM4fQ=="
             }
           ]
         }
@@ -14021,11 +14009,11 @@
   "DULIN_NPC": {
     "island": "mining_3",
     "position": {
-      "x": 16,
-      "y": 129,
-      "z": 207
+      "x": 15,
+      "y": 128,
+      "z": 206
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY3NGMxMjRhMmQ1NDM1OWMyZmRkMDg2Mjk4ODcwNjYwODkzNWU2MGVmNzQ1ODg2N2E5MGJlMDEyMjM3ZjVkZjgifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc0YzEyNGEyZDU0MzU5YzJmZGQwODYyOTg4NzA2NjA4OTM1ZTYwZWY3NDU4ODY3YTkwYmUwMTIyMzdmNWRmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmN2VkODc0MDg1NDUyMzQ1ODA3ZWE5NjVmZGU2MDgxNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODc3Mzg2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -14045,7 +14033,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzY3NGMxMjRhMmQ1NDM1OWMyZmRkMDg2Mjk4ODcwNjYwODkzNWU2MGVmNzQ1ODg2N2E5MGJlMDEyMjM3ZjVkZjgifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc0YzEyNGEyZDU0MzU5YzJmZGQwODYyOTg4NzA2NjA4OTM1ZTYwZWY3NDU4ODY3YTkwYmUwMTIyMzdmNWRmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmN2VkODc0MDg1NDUyMzQ1ODA3ZWE5NjVmZGU2MDgxNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODc3Mzg2fQ=="
             }
           ]
         }
@@ -15510,11 +15498,11 @@
   "EMISSARY_LISSANDRA_NPC": {
     "island": "mining_3",
     "position": {
-      "x": 3,
-      "y": 122,
-      "z": 238
+      "x": 2,
+      "y": 121,
+      "z": 237
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQzODk0ZGNhMmMyNzk3NWYzMTY0MzFiYmI1NGE2ZWM1MWZmNDdiZWYyMzk5MTUxMTNhNDMzMmIxYTJlZDk0N2EifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM4OTRkY2EyYzI3OTc1ZjMxNjQzMWJiYjU0YTZlYzUxZmY0N2JlZjIzOTkxNTExM2E0MzMyYjFhMmVkOTQ3YSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmU5ZGU4ZmViNzIyOTBjOGRjMGZmMDY5NzIxNjIxNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODEwMzMzfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -15534,7 +15522,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzQzODk0ZGNhMmMyNzk3NWYzMTY0MzFiYmI1NGE2ZWM1MWZmNDdiZWYyMzk5MTUxMTNhNDMzMmIxYTJlZDk0N2EifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM4OTRkY2EyYzI3OTc1ZjMxNjQzMWJiYjU0YTZlYzUxZmY0N2JlZjIzOTkxNTExM2E0MzMyYjFhMmVkOTQ3YSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmU5ZGU4ZmViNzIyOTBjOGRjMGZmMDY5NzIxNjIxNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODEwMzMzfQ=="
             }
           ]
         }
@@ -15546,11 +15534,11 @@
   "EMISSARY_SISKO_NPC": {
     "island": "crystal_hollows",
     "position": {
-      "x": 496,
-      "y": 107,
-      "z": 557
+      "x": 495,
+      "y": 106,
+      "z": 556
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhlYmY5Y2FjNWFiNDc5MDNlMWQyZDRjMjRmNjg1YTY2N2YyMDVmOWE2MTc3ZjZhNzYyMWY4NDcxOWU0ODc0NjUifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGViZjljYWM1YWI0NzkwM2UxZDJkNGMyNGY2ODVhNjY3ZjIwNWY5YTYxNzdmNmE3NjIxZjg0NzE5ZTQ4NzQ2NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyN2ViM2M3MGJhZTAyODFmODE3NWU2ODU2NmYyOTdjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDM2NDcwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -15570,7 +15558,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGViZjljYWM1YWI0NzkwM2UxZDJkNGMyNGY2ODVhNjY3ZjIwNWY5YTYxNzdmNmE3NjIxZjg0NzE5ZTQ4NzQ2NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNmE2NTM1NGRhNzIyNjcyOTczYTVjOTY4NGRmMmY4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODQyODYyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGViZjljYWM1YWI0NzkwM2UxZDJkNGMyNGY2ODVhNjY3ZjIwNWY5YTYxNzdmNmE3NjIxZjg0NzE5ZTQ4NzQ2NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyN2ViM2M3MGJhZTAyODFmODE3NWU2ODU2NmYyOTdjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDM2NDcwfQ=="
             }
           ]
         }
@@ -16841,11 +16829,11 @@
   "FARMER_JON_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 168,
-      "y": 92,
-      "z": -598
+      "x": 167,
+      "y": 91,
+      "z": -599
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4MjkwNGQzYzRmY2U4MjkxNzE4ZGFlOTA5OTVlMTM3Mzg3MWNiNjllMjI4Y2MyMDQ0OTU2MjBhMWEwZWM1MGEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgyOTA0ZDNjNGZjZTgyOTE3MThkYWU5MDk5NWUxMzczODcxY2I2OWUyMjhjYzIwNDQ5NTYyMGExYTBlYzUwYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzgwMzVhM2NhODAyZmE5YjlkODQzNjkwMDk5ODQ2NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzE4NDAwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -16865,7 +16853,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgyOTA0ZDNjNGZjZTgyOTE3MThkYWU5MDk5NWUxMzczODcxY2I2OWUyMjhjYzIwNDQ5NTYyMGExYTBlYzUwYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NjJjNjU3N2E1OWYyNDU2OTFjYmI4NjBjZjIxOGRmNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTEyODMwfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjgyOTA0ZDNjNGZjZTgyOTE3MThkYWU5MDk5NWUxMzczODcxY2I2OWUyMjhjYzIwNDQ5NTYyMGExYTBlYzUwYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwYzgwMzVhM2NhODAyZmE5YjlkODQzNjkwMDk5ODQ2NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzE4NDAwfQ=="
             }
           ]
         }
@@ -17025,7 +17013,7 @@
       "y": 73,
       "z": -131
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNTVjMWQ3MzFkMTgyMmFmOTdlOGYzMjNmY2ZkMDNjNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2ODM3MzEzOTM5fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjMTJiNDg2MTJkZDcyMjg3YWEwNWQ5NWQ2NWZkZjI1ZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3Njk4NDUwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -17045,7 +17033,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyNTVjMWQ3MzFkMTgyMmFmOTdlOGYzMjNmY2ZkMDNjNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2ODM3MzEzOTM5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU1NGY2YzRmODFiMGEwYzg5MzUzMDYyOTk1Mjk0YmI2YWE3NTViMzJmZDE2NjI5NDk3N2I4ZDZkNDVhNDliYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjMTJiNDg2MTJkZDcyMjg3YWEwNWQ5NWQ2NWZkZjI1ZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3Njk4NDUwfQ=="
             }
           ]
         }
@@ -19368,7 +19356,7 @@
       "y": 125,
       "z": 299
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlOTA2Zjk3OTJlODc1MmRmNGU0MGE3NzdmY2Y1MDgxZGE3NWRkMGM0NmJkY2U3ODllMjEzMmM0OGE3NmFlYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NWI1NTI0M2UyYTYyMDRmODgwMTQzOTM0NjFmYzk3YiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc3MDE0OTQ4MjMyfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlOTA2Zjk3OTJlODc1MmRmNGU0MGE3NzdmY2Y1MDgxZGE3NWRkMGM0NmJkY2U3ODllMjEzMmM0OGE3NmFlYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0ODhmYzdiYzZlMjIyMWQyYTNhMjZhNjNkYmRmZTAxOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODk5ODEzfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -19388,7 +19376,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlOTA2Zjk3OTJlODc1MmRmNGU0MGE3NzdmY2Y1MDgxZGE3NWRkMGM0NmJkY2U3ODllMjEzMmM0OGE3NmFlYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NWI1NTI0M2UyYTYyMDRmODgwMTQzOTM0NjFmYzk3YiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc3MDE0OTQ4MjMyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDJlOTA2Zjk3OTJlODc1MmRmNGU0MGE3NzdmY2Y1MDgxZGE3NWRkMGM0NmJkY2U3ODllMjEzMmM0OGE3NmFlYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0ODhmYzdiYzZlMjIyMWQyYTNhMjZhNjNkYmRmZTAxOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODk5ODEzfQ=="
             }
           ]
         }
@@ -19701,7 +19689,7 @@
       "y": 77,
       "z": -381
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjAzYzJkNjVhOTI4NjJjZjk5NDk5NWI4ODc3YTFhNzhmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NTA0Mjd9",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJjZmNlYmExNDYwNDJhM2Q5MTYwODU3YTJiNzY1ZGNiIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg2OTY0NTB9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -19721,7 +19709,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6IjAzYzJkNjVhOTI4NjJjZjk5NDk5NWI4ODc3YTFhNzhmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3ODQzNTk3NTA0Mjd9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzM1YTIwZjU3ODBjNjY3YzVmNTc2YmE2MzA3ZGI2MWIzNWEzYzlmM2FkYzZhODY1NDU0NzI1ZjRlNzdhMTEyIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJjZmNlYmExNDYwNDJhM2Q5MTYwODU3YTJiNzY1ZGNiIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTg2OTY0NTB9"
             }
           ]
         }
@@ -19941,7 +19929,7 @@
       "y": 76,
       "z": 92
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTExMjI3Mjg2NGQyYzRiYmQ0ODRhYTAxZjg3M2UwYSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4MzcwMDg1fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjRjZjJmNzU5NGMyMDA5YjA1ODBlYWYyZjBhNTM2MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTc5MjU3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -19961,7 +19949,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmOTExMjI3Mjg2NGQyYzRiYmQ0ODRhYTAxZjg3M2UwYSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4MzcwMDg1fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTE2Zjk2Yzc1NmRlZmVlNjM5MDg5YjcwMjkwMTQzMTA3MjRkZjBlZjMwYzc1MTBmMmQ3MmFjOWUwZGFjZjdkMyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjRjZjJmNzU5NGMyMDA5YjA1ODBlYWYyZjBhNTM2MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTc5MjU3fQ=="
             }
           ]
         }
@@ -20166,7 +20154,7 @@
       "y": 84,
       "z": -1
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlODM4ZmU5YTFiYTIyNGJhYjlmZTMzODE3ZWMwZDI2MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc1NDM3NDc3OTk0fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMzZlZGJhOTkyNzUyZjIwODAxNDdmZjU1ZDU5ODViMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTkwMDY2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -20186,7 +20174,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlODM4ZmU5YTFiYTIyNGJhYjlmZTMzODE3ZWMwZDI2MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc1NDM3NDc3OTk0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTlhOWViMWZiYTU2Y2Q0NjIxYTVmN2Y2Mjk3OTNjYzFkMzYxODA4N2VlYTM2ZTE4YTUwYjVjOWFkYjNkNmE4NyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMzZlZGJhOTkyNzUyZjIwODAxNDdmZjU1ZDU5ODViMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTkwMDY2fQ=="
             }
           ]
         }
@@ -20620,11 +20608,11 @@
   "GARY_NPC": {
     "island": "winter",
     "position": {
-      "x": 54,
-      "y": 104,
-      "z": 57
+      "x": 53,
+      "y": 103,
+      "z": 56
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2IwZTJlZjhiNDdkNjNkYmEzNzU1ODgxMTgxOGQxY2I2MjkzYWQwZTMyODRjMDIwNTFjY2ZjNGQ5MTE4MzliYmYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBlMmVmOGI0N2Q2M2RiYTM3NTU4ODExODE4ZDFjYjYyOTNhZDBlMzI4NGMwMjA1MWNjZmM0ZDkxMTgzOWJiZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4MDU5Y2QwMjRiYjcyNGU0YTEwMWUxMGI0ODNmOWM0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDEyNTA2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -20644,7 +20632,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2IwZTJlZjhiNDdkNjNkYmEzNzU1ODgxMTgxOGQxY2I2MjkzYWQwZTMyODRjMDIwNTFjY2ZjNGQ5MTE4MzliYmYifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjBlMmVmOGI0N2Q2M2RiYTM3NTU4ODExODE4ZDFjYjYyOTNhZDBlMzI4NGMwMjA1MWNjZmM0ZDkxMTgzOWJiZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4MDU5Y2QwMjRiYjcyNGU0YTEwMWUxMGI0ODNmOWM0ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDEyNTA2fQ=="
             }
           ]
         }
@@ -20696,7 +20684,7 @@
       "y": 106,
       "z": 513
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhMTAxOGRjYTUxMzgyZjNmYjMwNjljMzI0MDBlYjE1MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzkxMzg1NDY2MTU5fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGMwY2ZhYmJmZjYyNjU1ODBmYWVhZjJjZjRkNDk3ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDQzMTUxfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -20716,7 +20704,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhMTAxOGRjYTUxMzgyZjNmYjMwNjljMzI0MDBlYjE1MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzkxMzg1NDY2MTU5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU0MjAxNWQwYmZhODU1Zjk5ZDA5YWYwNmYzMjc5MGQ5ZTM5MzgzOTYxNzY2ZDhlMmM4ZjE2MDQ1ODUyNDViOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGMwY2ZhYmJmZjYyNjU1ODBmYWVhZjJjZjRkNDk3ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDQzMTUxfQ=="
             }
           ]
         }
@@ -20725,14 +20713,50 @@
     "name": "Gemma",
     "type": "NPC"
   },
+  "GENEROW_NPC": {
+    "island": "winter",
+    "position": {
+      "x": -11,
+      "y": 76,
+      "z": 93
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEwMGRkYTU3ZTliMjY1MzFiNDA5OWEwYThmYzUyNmVlOGNiODU5MWU2Zjk1YWM5MTUxZmI4NGRlNGNlMmY5MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjZTg2OGNkNDRjY2IyZGU4OTJlYmVkYzA5OWNlZGZmNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgxMjE1fQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "GENEROW_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Generow (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": "§8Only appears during §fDecember§8."
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGEwMGRkYTU3ZTliMjY1MzFiNDA5OWEwYThmYzUyNmVlOGNiODU5MWU2Zjk1YWM5MTUxZmI4NGRlNGNlMmY5MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjZTg2OGNkNDRjY2IyZGU4OTJlYmVkYzA5OWNlZGZmNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgxMjE1fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Generow",
+    "type": "NPC"
+  },
   "GEONATHAN_GREATFORGE_NPC": {
     "island": "crystal_hollows",
     "position": {
-      "x": 531,
-      "y": 107,
-      "z": 557
+      "x": 530,
+      "y": 106,
+      "z": 556
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIxM2NmMGNhNzlhMzYxMWI4ZTA1ZmU5ZTI2NGZiMmJmOGQyN2U0NjRkYzEyZGM2ZTk1ZGQwYWUwYzMzNWE1NjEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwY2IwYTYxMzZjODMyYzIxODk4NThhM2ZjZmY0ZjViYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDMyNTk3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -20752,7 +20776,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIxYjNiNjIyMWU3YjAyOTM1YmY4NTAyYmQ0MGVkNTM3NiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODQ2MjU0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjEzY2YwY2E3OWEzNjExYjhlMDVmZTllMjY0ZmIyYmY4ZDI3ZTQ2NGRjMTJkYzZlOTVkZDBhZTBjMzM1YTU2MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwY2IwYTYxMzZjODMyYzIxODk4NThhM2ZjZmY0ZjViYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MDMyNTk3fQ=="
             }
           ]
         }
@@ -23492,11 +23516,11 @@
   "GRANDMA_WOLF_NPC": {
     "island": "combat_1",
     "position": {
-      "x": -281,
-      "y": 123,
-      "z": -190
+      "x": -282,
+      "y": 122,
+      "z": -191
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgzOTE5M2MwOWJjYWQ5ZDFmOTAxYWZlZjRlMmMwY2FkODNhYWUxYTU3MDMzNWMzZWNiYzdkMDVmZGUxOTg3OTUifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM5MTkzYzA5YmNhZDlkMWY5MDFhZmVmNGUyYzBjYWQ4M2FhZTFhNTcwMzM1YzNlY2JjN2QwNWZkZTE5ODc5NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NTZhY2U5NDdmZmUyYWYxODNjOGFlZGRiOWYwY2JhMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTUxNTY3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -23516,13 +23540,49 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM5MTkzYzA5YmNhZDlkMWY5MDFhZmVmNGUyYzBjYWQ4M2FhZTFhNTcwMzM1YzNlY2JjN2QwNWZkZTE5ODc5NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NzVjYjRiMjg3MTAyMGM1ODYzYmZlNWYwYjc1NTA5YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODg2ODc3fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM5MTkzYzA5YmNhZDlkMWY5MDFhZmVmNGUyYzBjYWQ4M2FhZTFhNTcwMzM1YzNlY2JjN2QwNWZkZTE5ODc5NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NTZhY2U5NDdmZmUyYWYxODNjOGFlZGRiOWYwY2JhMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTUxNTY3fQ=="
             }
           ]
         }
       }
     },
     "name": "Grandma Wolf",
+    "type": "NPC"
+  },
+  "GRANDPA_WOLF_NPC": {
+    "island": "mining_3",
+    "position": {
+      "x": -56,
+      "y": 125,
+      "z": 331
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWUyY2E1NzZiMDY4NDJiMjAyYmZhNTJlOTQyZTMxM2RiYThmYjBjYjQ0ZDkyNzZmNTZhMTMxZTA3OTA2YzFiOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjYjQyYjA1ZTFhOTEyZGQ4OTIzMmVhMjAwMGU2Y2ViYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3OTM4ODcyfQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "GRANDPA_WOLF_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Grandpa Wolf (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWUyY2E1NzZiMDY4NDJiMjAyYmZhNTJlOTQyZTMxM2RiYThmYjBjYjQ0ZDkyNzZmNTZhMTMxZTA3OTA2YzFiOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjYjQyYjA1ZTFhOTEyZGQ4OTIzMmVhMjAwMGU2Y2ViYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3OTM4ODcyfQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Grandpa Wolf",
     "type": "NPC"
   },
   "GRAVEYARD_ZOMBIE_MONSTER": {
@@ -24529,11 +24589,11 @@
   "GUBER_NPC": {
     "island": "combat_3",
     "position": {
-      "x": -494,
-      "y": 122,
-      "z": -241
+      "x": -495,
+      "y": 121,
+      "z": -242
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhmY2M1M2E4NjBjNGQ2MjFiYjc1ZmM4NmI5N2IxMmNiM2Q2ZDk3N2Y4ZWI5ODNlNzQ1OGY1ZTI2MWIzZDEyNzkifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZjYzUzYTg2MGM0ZDYyMWJiNzVmYzg2Yjk3YjEyY2IzZDZkOTc3ZjhlYjk4M2U3NDU4ZjVlMjYxYjNkMTI3OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhOWYyMDQxMjUyZjgyNzBiODI2YjFhYWQ3ODQyMDA5YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDE0MjA4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -24553,7 +24613,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZjYzUzYTg2MGM0ZDYyMWJiNzVmYzg2Yjk3YjEyY2IzZDZkOTc3ZjhlYjk4M2U3NDU4ZjVlMjYxYjNkMTI3OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzNTFkNTM4NmJmZDMyODEyOTUzNWJiZTZmZDFmODVhNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU4MDEzOTgyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGZjYzUzYTg2MGM0ZDYyMWJiNzVmYzg2Yjk3YjEyY2IzZDZkOTc3ZjhlYjk4M2U3NDU4ZjVlMjYxYjNkMTI3OSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhOWYyMDQxMjUyZjgyNzBiODI2YjFhYWQ3ODQyMDA5YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDE0MjA4fQ=="
             }
           ]
         }
@@ -24601,11 +24661,11 @@
   "GULLIVER_NPC": {
     "island": "winter",
     "position": {
-      "x": 69,
-      "y": 106,
-      "z": 34
+      "x": 68,
+      "y": 105,
+      "z": 33
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg3NzkxYWNkNDg2OGI1ZjJiMmMxNzU2YWY5M2I1M2RlMTIwYmRmNzMyYjA1NmJhZDYwMjcyNjVkYmIxMTM1ZjUifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc3OTFhY2Q0ODY4YjVmMmIyYzE3NTZhZjkzYjUzZGUxMjBiZGY3MzJiMDU2YmFkNjAyNzI2NWRiYjExMzVmNSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGY0YzQ1NjE5OWMyZTY3YjAyOTRjM2FiOTc1NGQwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDI3OTg2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -24625,7 +24685,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg3NzkxYWNkNDg2OGI1ZjJiMmMxNzU2YWY5M2I1M2RlMTIwYmRmNzMyYjA1NmJhZDYwMjcyNjVkYmIxMTM1ZjUifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODc3OTFhY2Q0ODY4YjVmMmIyYzE3NTZhZjkzYjUzZGUxMjBiZGY3MzJiMDU2YmFkNjAyNzI2NWRiYjExMzVmNSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2NGY0YzQ1NjE5OWMyZTY3YjAyOTRjM2FiOTc1NGQwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDI3OTg2fQ=="
             }
           ]
         }
@@ -25189,11 +25249,11 @@
   "HATTIE_NPC": {
     "island": "fishing_1",
     "position": {
-      "x": 18,
-      "y": 72,
-      "z": 15
+      "x": 17,
+      "y": 71,
+      "z": 14
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E4NzQxZTFiZTdjY2VlN2E3YjY2ZDE5YWMwZjZmNDM2ZmFlNjhkNGFkZjNlNzVkMjBmNTk1MjIxYzIyOTMwMSJ9fX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTg3NDFlMWJlN2NjZWU3YTdiNjZkMTlhYzBmNmY0MzZmYWU2OGQ0YWRmM2U3NWQyMGY1OTUyMjFjMjI5MzAxIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImI0MjgzMjBmMDIzMDI3OWY4ZmE2MDJjNmNiMTBmMzYwIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkzNTcxODV9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -25213,7 +25273,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTg3NDFlMWJlN2NjZWU3YTdiNjZkMTlhYzBmNmY0MzZmYWU2OGQ0YWRmM2U3NWQyMGY1OTUyMjFjMjI5MzAxIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImJkY2Q2M2FkYTM5ODJkMjg4MWM3ZjhjN2JlZDU4MzhkIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3NTIxNTg1NTkyNDN9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTg3NDFlMWJlN2NjZWU3YTdiNjZkMTlhYzBmNmY0MzZmYWU2OGQ0YWRmM2U3NWQyMGY1OTUyMjFjMjI5MzAxIiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImI0MjgzMjBmMDIzMDI3OWY4ZmE2MDJjNmNiMTBmMzYwIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkzNTcxODV9"
             }
           ]
         }
@@ -25225,11 +25285,11 @@
   "HAYMITCH_NPC": {
     "island": "combat_1",
     "position": {
-      "x": -202,
-      "y": 84,
-      "z": -236
+      "x": -203,
+      "y": 83,
+      "z": -237
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg2YjlmNTZiODE3Njc2ZDUxMzU1NjU4NGIzMmJiOWM2YWEwZGRkNTEyZDFkMWFhZGZlNmE1OGEyOTA1MmZlZjgifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZiOWY1NmI4MTc2NzZkNTEzNTU2NTg0YjMyYmI5YzZhYTBkZGQ1MTJkMWQxYWFkZmU2YTU4YTI5MDUyZmVmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzM3Mjg5YTZmZDIyZTgzYTQzZGQ3ZWJkYTEyZmYxOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTY1MjMxfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -25249,7 +25309,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZiOWY1NmI4MTc2NzZkNTEzNTU2NTg0YjMyYmI5YzZhYTBkZGQ1MTJkMWQxYWFkZmU2YTU4YTI5MDUyZmVmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2OWY5ZTZhNTBkOTkyMWUyYWQ2ZjZlMmEzYTQxMWI2ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODYwMDM4fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZiOWY1NmI4MTc2NzZkNTEzNTU2NTg0YjMyYmI5YzZhYTBkZGQ1MTJkMWQxYWFkZmU2YTU4YTI5MDUyZmVmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMzM3Mjg5YTZmZDIyZTgzYTQzZGQ3ZWJkYTEyZmYxOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTY1MjMxfQ=="
             }
           ]
         }
@@ -25483,7 +25543,7 @@
       "y": 62,
       "z": -31
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmFiZjlhODA4M2YyNTg0OGI2ZjdmM2MwZmFkNjczMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4NDg2MTE2fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1MTZkMjVjZDM4ZjMyM2RkOGI5NTM4YzFhMzA3MjQwZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDQxMDcyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -25503,7 +25563,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmFiZjlhODA4M2YyNTg0OGI2ZjdmM2MwZmFkNjczMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4NDg2MTE2fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjA1ZmIxYmYyMjI1NDE2ODdmMjZkMDBjZGI2NDI4NWVkZDUzOTZjNWUyOWI2NTc2ZTRlYjExZGVhMjgwMjY3ZiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1MTZkMjVjZDM4ZjMyM2RkOGI5NTM4YzFhMzA3MjQwZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDQxMDcyfQ=="
             }
           ]
         }
@@ -26339,7 +26399,12 @@
   },
   "HOODED_OCCULTIST_NPC": {
     "island": "foraging_3",
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMDJhZDU4YjQ1OTIyYjY5OTMzODFhMDIyZTIzMjdmYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg1NDg5NzA4NDIzfQ==",
+    "position": {
+      "x": -686,
+      "y": 17,
+      "z": 232
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZjUwYjJkZmZmODgyNTk1OTNkYmUzNTM5MWQ4YTA1OSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4OTY5MjQ0fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -26359,7 +26424,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMDJhZDU4YjQ1OTIyYjY5OTMzODFhMDIyZTIzMjdmYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg1NDg5NzA4NDIzfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODU5OTEyZDM2NzhhMWViY2MwN2U5ZGU3M2YxMGViYjRmNTYxMzY2M2U3NjU0NmM0MTYxYTVmMjliYjE2ODI4OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZjUwYjJkZmZmODgyNTk1OTNkYmUzNTM5MWQ4YTA1OSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4OTY5MjQ0fQ=="
             }
           ]
         }
@@ -26758,11 +26823,11 @@
   "HUB_SELECTOR_NPC": {
     "island": "hub",
     "position": {
-      "x": -10,
-      "y": 71,
-      "z": -67
+      "x": -6,
+      "y": 69,
+      "z": -23
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUzMTRkMjc4NDRlYWRlYTU1MDM1ZTM1MDU3NWExOWVhMGU0NGMxNTVlMDhiZGNhYTEwOTFlYTExNDNiNmVkODMifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMxNGQyNzg0NGVhZGVhNTUwMzVlMzUwNTc1YTE5ZWEwZTQ0YzE1NWUwOGJkY2FhMTA5MWVhMTE0M2I2ZWQ4MyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5NjkxM2I1MWFkNjEyYmVhOWM5MDdmZDk0YTRhNDJmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3ODA3NTEwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -26782,13 +26847,8 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUzMTRkMjc4NDRlYWRlYTU1MDM1ZTM1MDU3NWExOWVhMGU0NGMxNTVlMDhiZGNhYTEwOTFlYTExNDNiNmVkODMifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMxNGQyNzg0NGVhZGVhNTUwMzVlMzUwNTc1YTE5ZWEwZTQ0YzE1NWUwOGJkY2FhMTA5MWVhMTE0M2I2ZWQ4MyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5NjkxM2I1MWFkNjEyYmVhOWM5MDdmZDk0YTRhNDJmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3ODA3NTEwfQ=="
             }
-          ]
-        },
-        "minecraft:tooltip_display": {
-          "hidden_components": [
-            "minecraft:dyed_color"
           ]
         }
       }
@@ -26803,7 +26863,7 @@
       "y": 77,
       "z": -375
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmU2OTMwMjBmYjEyMDdlOTNkZTY0Nzk0Njk4NDY4ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzUzOTIwfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhNTRkMGI3ZDhhZDEyMjQwOTBlZTdiMGM3NDg5ZTNiMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzA1ODgwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -26823,7 +26883,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmU2OTMwMjBmYjEyMDdlOTNkZTY0Nzk0Njk4NDY4ZSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzUzOTIwfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDZmOWI5YjYyNDA0YzVjZjk0YzM4NWM3ZjFjODZhZGRlMGQ5YWVmOWE5Y2QyOWUyYWI1ODNmYTFkZTYzZjQyNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhNTRkMGI3ZDhhZDEyMjQwOTBlZTdiMGM3NDg5ZTNiMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzA1ODgwfQ=="
             }
           ]
         }
@@ -26862,11 +26922,11 @@
   "HUNTER_AVA_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 320,
-      "y": 103,
-      "z": -470
+      "x": 319,
+      "y": 102,
+      "z": -471
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E3ZGM5NGZiNzE2NWY3NDcwZmYyNTU3YmQzYmNkYTU3OThkZDNmYWZiOTk5MTUwNGZjY2ZhZDcyMWNjNDIyNjIifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTdkYzk0ZmI3MTY1Zjc0NzBmZjI1NTdiZDNiY2RhNTc5OGRkM2ZhZmI5OTkxNTA0ZmNjZmFkNzIxY2M0MjI2MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0N2YyOWM1ZWYxM2EyMmVjOWNlZTA5YjA3YWRlZDI2NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzQ2MzI3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -26886,7 +26946,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTdkYzk0ZmI3MTY1Zjc0NzBmZjI1NTdiZDNiY2RhNTc5OGRkM2ZhZmI5OTkxNTA0ZmNjZmFkNzIxY2M0MjI2MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYmQ1MzZmMzgwYzUyZGUwYjZjMjNhZWUzMDkxZjViOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTYxNjUwfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTdkYzk0ZmI3MTY1Zjc0NzBmZjI1NTdiZDNiY2RhNTc5OGRkM2ZhZmI5OTkxNTA0ZmNjZmFkNzIxY2M0MjI2MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0N2YyOWM1ZWYxM2EyMmVjOWNlZTA5YjA3YWRlZDI2NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzQ2MzI3fQ=="
             }
           ]
         }
@@ -27283,7 +27343,13 @@
     "type": "NPC"
   },
   "HUSBANDRY_MERCHANT_NPC": {
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3NzYzNGM1YjlmNzQyODNiYmQ0M2ZiN2U0NThmNjVmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MTU5MjUzNjQyfQ==",
+    "island": "farming_1",
+    "position": {
+      "x": 116,
+      "y": 73,
+      "z": -256
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0ODhjMzhmNjFiOWYyMWZlYTFhN2ZiZWMxMmVlZmI3NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njg5NjQ1fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -27303,7 +27369,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3NzYzNGM1YjlmNzQyODNiYmQ0M2ZiN2U0NThmNjVmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MTU5MjUzNjQyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTRkZDcwOGYzZjY0ODFhZDUyMmRhMTg3ODQzMjNhNmM1ZjQwZTI5NWZmM2NkODk4ZjZlZWU2NDFhZjRmNGYxOSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0ODhjMzhmNjFiOWYyMWZlYTFhN2ZiZWMxMmVlZmI3NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njg5NjQ1fQ=="
             }
           ]
         }
@@ -27553,7 +27619,7 @@
       "y": 94,
       "z": -285
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkZmNkNDJkYjRlOWIyZTkyYjc4ZjA1NWZmZjYyYzc3YiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNzUyNzUxMDgxfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmZjZmZmNWEyZDcyMjYzYjdmYTNiMWRjNWIzNmU2YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTU3ODgwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -27573,7 +27639,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNDJhNWJiY2Q0NjYyYWJhOWFlMzM1ZTNiZDRhYjM4NCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzU0NDM4MjcxOTMzfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTAxMzAyNzFjODE2ZTM2YWIxN2Y4ZWY1ZWYwNjMwNGM4Y2JkYTk1MjMwNzg4Mjg1NDEyYmY1MzQ2NmIwNzAzNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMmZjZmZmNWEyZDcyMjYzYjdmYTNiMWRjNWIzNmU2YyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTU3ODgwfQ=="
             }
           ]
         }
@@ -29215,7 +29281,7 @@
       "y": 74,
       "z": -10
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOTFhNGM3MDkzMzgyODRhOWIxZDlkM2I1ODJiNmUwMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODcwNDA4fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMjczY2IwODUxMjcyZWM2OGU2YzZiZmMyZmQ2MTdjMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzQ3MDEyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -29235,7 +29301,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOTFhNGM3MDkzMzgyODRhOWIxZDlkM2I1ODJiNmUwMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc4MTIyODcwNDA4fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzJhMzY1OWU2Yjk5NjQ2ZjJkNGFiMWM3YjNhMWM5MjExM2JiZDk3YjczZGY5MTlhZTAxNGJlZGE4N2I4ZGFhYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzMjczY2IwODUxMjcyZWM2OGU2YzZiZmMyZmQ2MTdjMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzQ3MDEyfQ=="
             }
           ]
         }
@@ -29504,11 +29570,11 @@
   "JUNKER_JOEL_NPC": {
     "island": "fishing_1",
     "position": {
-      "x": 7,
-      "y": 73,
-      "z": 5
+      "x": 6,
+      "y": 72,
+      "z": 4
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FhNDUwM2U3ZjE2MTk4NWQwMjczMWEzMDY3MzVhZTk0ZTQwN2M3OTBmNWViNDdiNjMxMTkwNzdkZDg4MzQ3NmIifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0NTAzZTdmMTYxOTg1ZDAyNzMxYTMwNjczNWFlOTRlNDA3Yzc5MGY1ZWI0N2I2MzExOTA3N2RkODgzNDc2YiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MjllMjlmNDMwZGUyYmYwODM2NmJkYzM4ZWFlOWFhMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzUzNzE4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -29528,7 +29594,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0NTAzZTdmMTYxOTg1ZDAyNzMxYTMwNjczNWFlOTRlNDA3Yzc5MGY1ZWI0N2I2MzExOTA3N2RkODgzNDc2YiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmMzkyZGU1ZmY5MjMyOThmYTRlZDY5Y2Q2MGY3YTZjNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU4NTQwNTcyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE0NTAzZTdmMTYxOTg1ZDAyNzMxYTMwNjczNWFlOTRlNDA3Yzc5MGY1ZWI0N2I2MzExOTA3N2RkODgzNDc2YiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MjllMjlmNDMwZGUyYmYwODM2NmJkYzM4ZWFlOWFhMSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzUzNzE4fQ=="
             }
           ]
         }
@@ -33314,7 +33380,7 @@
       "y": 81,
       "z": 50
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMmUyZjdmOGFjNTkyY2ZiYjFhNzFhNDFlY2M3ZWVkNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4Nzg3NjM0fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiYjgyMmUyM2Y2YmMyYzQzYmM5ZmYzNDk3NjFhZDAwMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDA2Njc4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -33334,7 +33400,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMmUyZjdmOGFjNTkyY2ZiYjFhNzFhNDFlY2M3ZWVkNSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNjc4Nzg3NjM0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmVhODY0N2E2MWRhMjUwOTFlNzE3N2VhZDg4Mjk5ZDdkN2I5NGJiNDM5MjQwNDAxYjJlN2EyZGU4M2Q2OTM4NSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiYjgyMmUyM2Y2YmMyYzQzYmM5ZmYzNDk3NjFhZDAwMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTYwMDA2Njc4fQ=="
             }
           ]
         }
@@ -34509,11 +34575,11 @@
   "MALIK_NPC": {
     "island": "dungeon_hub",
     "position": {
-      "x": -63,
-      "y": 122,
-      "z": 6
+      "x": -50,
+      "y": 119,
+      "z": 10
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FkMjY1YjAwNGI0MTAwNTJmZjE1YmMwOWFjOGM0OGU4ZWYwY2E5YWE2NmYzN2I0NDY0NDE3NTY2N2YxNGY2MDYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWQyNjViMDA0YjQxMDA1MmZmMTViYzA5YWM4YzQ4ZThlZjBjYTlhYTY2ZjM3YjQ0NjQ0MTc1NjY3ZjE0ZjYwNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQ0YWE4YThhOTcyYmUwYTUzMzY0ZjQ2N2UzZTE1NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTYxOTk3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -34533,7 +34599,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWQyNjViMDA0YjQxMDA1MmZmMTViYzA5YWM4YzQ4ZThlZjBjYTlhYTY2ZjM3YjQ0NjQ0MTc1NjY3ZjE0ZjYwNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiMTM2M2JjYTY2YTYyOTRiODU2NGRiNTFlMjY1YmRhNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MDQxMzg1fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWQyNjViMDA0YjQxMDA1MmZmMTViYzA5YWM4YzQ4ZThlZjBjYTlhYTY2ZjM3YjQ0NjQ0MTc1NjY3ZjE0ZjYwNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzOWQ0YWE4YThhOTcyYmUwYTUzMzY0ZjQ2N2UzZTE1NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU3OTYxOTk3fQ=="
             }
           ]
         }
@@ -35001,7 +35067,7 @@
       "y": 77,
       "z": -356
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1Mzg3YTU5Y2M0YzEyN2Y0OGYxYWZjZjI1YzY1NDYwNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzQ2MTE5fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MmU2NDgxZjBmMDAyNTE5YTFmNjU4MDVlNTU1ZWQyZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njk5NjU1fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -35021,7 +35087,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1Mzg3YTU5Y2M0YzEyN2Y0OGYxYWZjZjI1YzY1NDYwNCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzg0MzU5NzQ2MTE5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjYjQyOTYyODVlMzMxYTkzNjAzMDA3MmJlNzE2ZmNiNGI3YmEzZTNmNTQ0Nzc5MzI5NGMwM2VlZTFjOTI3YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI2MmU2NDgxZjBmMDAyNTE5YTFmNjU4MDVlNTU1ZWQyZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4Njk5NjU1fQ=="
             }
           ]
         }
@@ -35506,7 +35572,7 @@
       "y": 94,
       "z": -285
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1N2UyNWE1ZjE1ZjkyZDliODE5ZjE1YjZhZGQ4ZDUwMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzgxNzUyNzQ5OTEwfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYTM3NGFlMWNjZTcyZDhhOTJlZDVjYTI0NWU3OWJmMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTYwNzkwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -35526,7 +35592,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMDRmYmY5NDZmZTMyMjZiOTA4ZWEwMjFjZGRhYmVkYyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzU0NDM4MjcwNjc0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0Nzc2ZGM1YzQ2MzA3YjFmMWI3MzBkMzU5NmNjMzM4MzhhZTkwNjM0ZjgxMDBkYTU5OGJjY2ZlMzc0NjZmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYTM3NGFlMWNjZTcyZDhhOTJlZDVjYTI0NWU3OWJmMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTYwNzkwfQ=="
             }
           ]
         }
@@ -36188,23 +36254,23 @@
       }
     ]
   },
-  "MINE_MERCHANT_NPC": {
+  "MINING_MERCHANT_NPC": {
     "island": "hub",
     "position": {
       "x": 14,
       "y": 63,
       "z": -114
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZTUzZjdmZmQxMjkyY2ZjOTQyMGJmNjI0ZGI2ZjhhZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzcxOTU3ODIwMjMyfQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjY2IwNWVjNzJiYWIyYWM4YWU2YTgxODdlZTlkMDAwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NzIyMDc1fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
       "components": {
         "minecraft:custom_data": {
-          "id": "MINE_MERCHANT_NPC"
+          "id": "MINING_MERCHANT_NPC"
         },
         "minecraft:custom_name": {
-          "text": "§9Mine Merchant (NPC)"
+          "text": "§9Mining Merchant (NPC)"
         },
         "minecraft:lore": [
           {
@@ -36215,13 +36281,13 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzZTUzZjdmZmQxMjkyY2ZjOTQyMGJmNjI0ZGI2ZjhhZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzcxOTU3ODIwMjMyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA4OTkwNjU2NDkyZDcyMmE4ZWE4OTZiODE2ZDAxOTExMzY4YjM4N2EyYWM0YmM3NGY3MGEwYWVkZDdlYjdmOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjY2IwNWVjNzJiYWIyYWM4YWU2YTgxODdlZTlkMDAwOCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5NzIyMDc1fQ=="
             }
           ]
         }
       }
     },
-    "name": "Mine Merchant",
+    "name": "Mining Merchant",
     "type": "NPC"
   },
   "MINOS_CHAMPION_MONSTER": {
@@ -41058,13 +41124,13 @@
     ]
   },
   "OPHELIA_NPC": {
-    "island": "hub",
+    "island": "dungeon_hub",
     "position": {
-      "x": -94,
-      "y": 31,
-      "z": -121
+      "x": -50,
+      "y": 119,
+      "z": -10
     },
-    "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGFhNGI4MjdhOWE4NWM0ZWZjMTQ3ZmM1OWQwZGE2ODhlYmU3ZTI2ZDI1OGI1NTNjMDQxZGEyZWQ2ZWM4YjZiOCJ9fX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM1N2UzMzk4ZGFlYjMyZDhkODJhMzM5NGY5MzgxZGUyYTU3ZjY0Mzg5NmVkZTBkYjlhNjU2YTcwNjhjNzg5IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6Ijg3NTA0NTU1Yjc5ODJiNWRiZWI4YWI3ZGJlMTMzZTc2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkyNDA1ODV9",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -41084,7 +41150,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM1N2UzMzk4ZGFlYjMyZDhkODJhMzM5NGY5MzgxZGUyYTU3ZjY0Mzg5NmVkZTBkYjlhNjU2YTcwNjhjNzg5IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6ImE2M2E3MGY5YTZkNDJkMDBhYzdlOTI5OGNiMjk5MjJmIiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3NTE5MDUwMzY3OTR9"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM1N2UzMzk4ZGFlYjMyZDhkODJhMzM5NGY5MzgxZGUyYTU3ZjY0Mzg5NmVkZTBkYjlhNjU2YTcwNjhjNzg5IiwibWV0YWRhdGEiOnt9fX0sInByb2ZpbGVJZCI6Ijg3NTA0NTU1Yjc5ODJiNWRiZWI4YWI3ZGJlMTMzZTc2IiwicHJvZmlsZU5hbWUiOiJuZWE4OSIsImlzUHVibGljIjp0cnVlLCJ0aW1lc3RhbXAiOjE3OTY5NTkyNDA1ODV9"
             }
           ]
         }
@@ -41784,10 +41850,10 @@
     "island": "combat_3",
     "position": {
       "x": -505,
-      "y": 103,
+      "y": 101,
       "z": -285
     },
-    "texture": "e3RleHR1cmVzOntTS0lOOnt1cmw6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2EyYTRlZGU4ZWU5YzYyZTJlMTQ4ZTE1ZTdkNmViN2EzNDliOTA2OTdlN2UyNmRlNWY1M2I5NzY0ZjMzNWFlZCJ9fX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdmN2I1MWNhNjk2NmJlMmRlY2ZlYjNkNTg1ZDJkNjU0MTkzYjAzY2I4YzEzNjU4YTQzNjliNTkxNGRmZTg2YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzY2QwNjNkODFkMjcyMWEzOGJkZWQ0MWZhOWNlNWNmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDAzNDQwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -41807,7 +41873,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdmN2I1MWNhNjk2NmJlMmRlY2ZlYjNkNTg1ZDJkNjU0MTkzYjAzY2I4YzEzNjU4YTQzNjliNTkxNGRmZTg2YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhMTNiZTc5OGM5NzgyYTQ1YTc2OTQzZjUxZjJiYTU5NyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU4MDEwNDg5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzdmN2I1MWNhNjk2NmJlMmRlY2ZlYjNkNTg1ZDJkNjU0MTkzYjAzY2I4YzEzNjU4YTQzNjliNTkxNGRmZTg2YyIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzY2QwNjNkODFkMjcyMWEzOGJkZWQ0MWZhOWNlNWNmNiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDAzNDQwfQ=="
             }
           ]
         }
@@ -45542,7 +45608,7 @@
       "y": 128,
       "z": 236
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTVlYzVlMmQ1NTcyM2M5ODdjZTYwYjg5MTEzN2VlMzk5NTk4ZTE1ZWY5MTBjNzU0MmQzYzMxNmZlYzY2MjY0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MzBmOTg4YmNhMTYyYmIzOTZiYzAyMDNkNGYzMWU5MSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc3MDE0NDIzOTU3fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTVlYzVlMmQ1NTcyM2M5ODdjZTYwYjg5MTEzN2VlMzk5NTk4ZTE1ZWY5MTBjNzU0MmQzYzMxNmZlYzY2MjY0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0NDdiYTk5ODQ0ZjIyN2ZjOGQ1MjJhNTNiYThmOWY4MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODYzNDMxfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -45562,7 +45628,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTVlYzVlMmQ1NTcyM2M5ODdjZTYwYjg5MTEzN2VlMzk5NTk4ZTE1ZWY5MTBjNzU0MmQzYzMxNmZlYzY2MjY0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MzBmOTg4YmNhMTYyYmIzOTZiYzAyMDNkNGYzMWU5MSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzc3MDE0NDIzOTU3fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTVlYzVlMmQ1NTcyM2M5ODdjZTYwYjg5MTEzN2VlMzk5NTk4ZTE1ZWY5MTBjNzU0MmQzYzMxNmZlYzY2MjY0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0NDdiYTk5ODQ0ZjIyN2ZjOGQ1MjJhNTNiYThmOWY4MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODYzNDMxfQ=="
             }
           ]
         }
@@ -45641,6 +45707,42 @@
       }
     },
     "name": "Researcher Gilbert",
+    "type": "NPC"
+  },
+  "RESEARCHER_JADE_NPC": {
+    "island": "mining_3",
+    "position": {
+      "x": 35,
+      "y": 120,
+      "z": 228
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJkNjdkNmU5OWM0ZjVjYWVjM2FjZDdjZGZjNmNkZjZhMjg1M2Q1ZWQ2ZDU0Y2RmODMzODM3NTMyMmQ5ZmUxNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0N2M1ZTBjYmYwNmQyOTQ4ODg3MTg1NmQxMWM2MDA4MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODQ0ODU3fQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "RESEARCHER_JADE_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Researcher Jade (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjJkNjdkNmU5OWM0ZjVjYWVjM2FjZDdjZGZjNmNkZjZhMjg1M2Q1ZWQ2ZDU0Y2RmODMzODM3NTMyMmQ5ZmUxNCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0N2M1ZTBjYmYwNmQyOTQ4ODg3MTg1NmQxMWM2MDA4MyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODQ0ODU3fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Researcher Jade",
     "type": "NPC"
   },
   "RESEARCHER_JESSICA_NPC": {
@@ -46901,7 +47003,7 @@
       "y": 71,
       "z": -324
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIxYWYyNmIwYzkzY2UyOTFmYjlhYTI4ZjY2ZGRkNTNiMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzU2NjUwMjIzNzc4fQ==",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NGE3ODNiOTdiNmMyNjNmYWJjZDM1MTQzNWNkOGVjOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTcxMjk0fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -46921,7 +47023,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIxYWYyNmIwYzkzY2UyOTFmYjlhYTI4ZjY2ZGRkNTNiMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzU2NjUwMjIzNzc4fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIzOTZiMGFkMzUyYjI1MzExMzljOWRjNGNlZjlhMzIzNTBjN2NjMTRlZDdiY2ZjNTE4NWNlMTVhN2E3ZDVlYiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1NGE3ODNiOTdiNmMyNjNmYWJjZDM1MTQzNWNkOGVjOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTcxMjk0fQ=="
             }
           ]
         }
@@ -47559,11 +47661,11 @@
   "RODDY_NPC": {
     "island": "fishing_1",
     "position": {
-      "x": 22,
-      "y": 79,
-      "z": -23
+      "x": 23,
+      "y": 78,
+      "z": -25
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3Y2FkOWYyN2Q3NGRlM2U1OWYyYTUxN2QwNGEyODJlMmNmODZlNGM1ZTQwNjM5ZGFlY2E3YjFhYWU3ZjVhNzEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTdjYWQ5ZjI3ZDc0ZGUzZTU5ZjJhNTE3ZDA0YTI4MmUyY2Y4NmU0YzVlNDA2MzlkYWVjYTdiMWFhZTdmNWE3MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyZjM2NDI5NjFkYjkyOTBjODk1YjNmOTFjMjFjNjBmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzY1MzU2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -47583,7 +47685,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTdjYWQ5ZjI3ZDc0ZGUzZTU5ZjJhNTE3ZDA0YTI4MmUyY2Y4NmU0YzVlNDA2MzlkYWVjYTdiMWFhZTdmNWE3MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiYzAyODQzYzczMTIyMjlmYTU5MTA3MDZhOWJlNDlmMyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU4NTQ5NDg1fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTdjYWQ5ZjI3ZDc0ZGUzZTU5ZjJhNTE3ZDA0YTI4MmUyY2Y4NmU0YzVlNDA2MzlkYWVjYTdiMWFhZTdmNWE3MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyZjM2NDI5NjFkYjkyOTBjODk1YjNmOTFjMjFjNjBmZCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5MzY1MzU2fQ=="
             }
           ]
         }
@@ -49447,10 +49549,10 @@
     "island": "mining_3",
     "position": {
       "x": 10,
-      "y": 122,
+      "y": 121,
       "z": 245
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUxMDkxNTE0MDFkZTkzM2Q3OTNlYjNkYjljNGY5ZDlmNmM5ZTUyODdkZmE2YjY4MDkyMWNiNGQxM2JlNDliYzgifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEwOTE1MTQwMWRlOTMzZDc5M2ViM2RiOWM0ZjlkOWY2YzllNTI4N2RmYTZiNjgwOTIxY2I0ZDEzYmU0OWJjOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjZGUxMTY3ODU2NDIyYjNjYTI0N2EyYTY1NzQwM2M4NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODA4MDUwfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -49470,7 +49572,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzUxMDkxNTE0MDFkZTkzM2Q3OTNlYjNkYjljNGY5ZDlmNmM5ZTUyODdkZmE2YjY4MDkyMWNiNGQxM2JlNDliYzgifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTEwOTE1MTQwMWRlOTMzZDc5M2ViM2RiOWM0ZjlkOWY2YzllNTI4N2RmYTZiNjgwOTIxY2I0ZDEzYmU0OWJjOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjZGUxMTY3ODU2NDIyYjNjYTI0N2EyYTY1NzQwM2M4NSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODA4MDUwfQ=="
             }
           ]
         }
@@ -49482,11 +49584,11 @@
   "SCOUT_SCARDIUS_NPC": {
     "island": "mining_3",
     "position": {
-      "x": -16,
-      "y": 122,
-      "z": 233
+      "x": -17,
+      "y": 121,
+      "z": 232
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRjMTVkZWNkNTY5ZTA5OTAwYjAwZmRiMWMzMmJkYWE3YzE1YzMxZThiMjQ0OTM4ODc1YjExZGEzOTNhYWEwZmEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMxNWRlY2Q1NjllMDk5MDBiMDBmZGIxYzMyYmRhYTdjMTVjMzFlOGIyNDQ5Mzg4NzViMTFkYTM5M2FhYTBmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0Y2U4YTczNTZkMmQyMWNkOGZlOTFhMmIyZDMyYzc4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODEyNTU1fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -49506,7 +49608,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzRjMTVkZWNkNTY5ZTA5OTAwYjAwZmRiMWMzMmJkYWE3YzE1YzMxZThiMjQ0OTM4ODc1YjExZGEzOTNhYWEwZmEifX19"
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGMxNWRlY2Q1NjllMDk5MDBiMDBmZGIxYzMyYmRhYTdjMTVjMzFlOGIyNDQ5Mzg4NzViMTFkYTM5M2FhYTBmYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI0Y2U4YTczNTZkMmQyMWNkOGZlOTFhMmIyZDMyYzc4MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODEyNTU1fQ=="
             }
           ]
         }
@@ -50823,11 +50925,11 @@
   "SHAGGY_NPC": {
     "island": "combat_1",
     "position": {
-      "x": -278,
-      "y": 122,
-      "z": -182
+      "x": -279,
+      "y": 121,
+      "z": -183
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI1OGY4OGRjYmQyYWYxMTBjNzdjZmZhYTAwZWFiN2E0OTljMDAxMzNlNjE1NzU1OTlkOWUwNmU2MWI4YTI0YTYifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjU4Zjg4ZGNiZDJhZjExMGM3N2NmZmFhMDBlYWI3YTQ5OWMwMDEzM2U2MTU3NTU5OWQ5ZTA2ZTYxYjhhMjRhNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiNDlkNjBjZTJkM2IyNzE3YmFhM2M5MDZmYThlMzhhMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTQ5NjI3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -50847,7 +50949,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjU4Zjg4ZGNiZDJhZjExMGM3N2NmZmFhMDBlYWI3YTQ5OWMwMDEzM2U2MTU3NTU5OWQ5ZTA2ZTYxYjhhMjRhNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIwMWY0NGUwOWFmMjcyZDY0OTg3ODk5ZDBlNDM2NTQ1ZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3ODg1MzYyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjU4Zjg4ZGNiZDJhZjExMGM3N2NmZmFhMDBlYWI3YTQ5OWMwMDEzM2U2MTU3NTU5OWQ5ZTA2ZTYxYjhhMjRhNiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJiNDlkNjBjZTJkM2IyNzE3YmFhM2M5MDZmYThlMzhhMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NTQ5NjI3fQ=="
             }
           ]
         }
@@ -51134,11 +51236,11 @@
   "SHEPHERD_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 389,
-      "y": 86,
-      "z": -372
+      "x": 388,
+      "y": 85,
+      "z": -373
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdhOGFiMjI2N2FlNDQzZTgzYjA1ZTNhOGQ2N2I4Yjc2MGFkZmFhZDMzNWM5MDQ3MzM4YzBlMTc3NGE2NWMzNzIifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E4YWIyMjY3YWU0NDNlODNiMDVlM2E4ZDY3YjhiNzYwYWRmYWFkMzM1YzkwNDczMzhjMGUxNzc0YTY1YzM3MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMWIxMGVhMGE5ZmYyNmU2OWVmOGEyNWZiMmI5N2E2MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzUyMDUyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -51158,7 +51260,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E4YWIyMjY3YWU0NDNlODNiMDVlM2E4ZDY3YjhiNzYwYWRmYWFkMzM1YzkwNDczMzhjMGUxNzc0YTY1YzM3MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIzNThmNzI2NTYyNmQyYzViYjhkMzY5ZjEzNDdkODlhMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTcxNzg1fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2E4YWIyMjY3YWU0NDNlODNiMDVlM2E4ZDY3YjhiNzYwYWRmYWFkMzM1YzkwNDczMzhjMGUxNzc0YTY1YzM3MiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMWIxMGVhMGE5ZmYyNmU2OWVmOGEyNWZiMmI5N2E2MCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzUyMDUyfQ=="
             }
           ]
         }
@@ -51198,13 +51300,12 @@
     "island": "winter",
     "position": {
       "x": 6,
-      "y": 77,
+      "y": 76,
       "z": 95
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTExMzY2MTZkOGM0YTg3YTU0Y2U3OGE5N2I1NTE2MTBjMmIyYzhmNmQ0MTBiYzM4Yjg1OGY5NzRiMTEzYjIwOCJ9fX0=",
-    "itemId": "minecraft:player_head",
+    "itemId": "minecraft:snow_golem_spawn_egg",
     "item": {
-      "id": "minecraft:player_head",
+      "id": "minecraft:snow_golem_spawn_egg",
       "components": {
         "minecraft:custom_data": {
           "id": "SHERRY_NPC"
@@ -51216,20 +51317,7 @@
           {
             "text": ""
           }
-        ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTExMzY2MTZkOGM0YTg3YTU0Y2U3OGE5N2I1NTE2MTBjMmIyYzhmNmQ0MTBiYzM4Yjg1OGY5NzRiMTEzYjIwOCJ9fX0="
-            }
-          ]
-        },
-        "minecraft:tooltip_display": {
-          "hidden_components": [
-            "minecraft:dyed_color"
-          ]
-        }
+        ]
       }
     },
     "name": "Sherry",
@@ -53999,6 +54087,37 @@
     "name": "Sorcerer Okron",
     "type": "Rift NPC"
   },
+  "SORHEN_NPC": {
+    "island": "mining_3",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDI3MDAwN2U1MjhkMGU5OWRlZWJkZTA2MWEwOGUxYTIzNGM2ZGRlMmU4MGRhOGY4MGNlOWZkMmY3NTVmZGJkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmQxMmU3M2IxZmEyYTU4OTU5NGYwNzEyNDA2ODg0OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODI1Nzg1fQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "SORHEN_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Sor'Hen (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDI3MDAwN2U1MjhkMGU5OWRlZWJkZTA2MWEwOGUxYTIzNGM2ZGRlMmU4MGRhOGY4MGNlOWZkMmY3NTVmZGJkYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJjNmQxMmU3M2IxZmEyYTU4OTU5NGYwNzEyNDA2ODg0OCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk3MDM3ODI1Nzg1fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Sor'Hen",
+    "type": "NPC"
+  },
   "SOUL_OF_THE_ALPHA_MONSTER": {
     "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc1MDIxNjEzMjYzMSwKICAicHJvZmlsZUlkIiA6ICJmNTBjOGRkN2FiN2Y0ZmUyYWI4ZGI1M2NjYzRiYWQxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYWNoYWRvVF9UIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE3ZGRjNTFmYWViZGE4YThlOTEwMWE5MDBlMWFlZjMzNzgxOWE4ZDBlM2U5MTU2NjBmNmYzN2RmOWEzOThhNDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
     "itemId": "minecraft:player_head",
@@ -54581,10 +54700,10 @@
     "island": "combat_1",
     "position": {
       "x": -299,
-      "y": 64,
+      "y": 62,
       "z": -195
     },
-    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY2ODAwNDQ4MzAyMiwKICAicHJvZmlsZUlkIiA6ICJkYmQyYjU4N2VjMWY0ZTgxYTNkOGFlODM5OWJiMDFjMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJjYXRzaW5zcGFjZWUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIKICAgIH0KICB9Cn0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjY1OGRiNTdjNTYyYzA2YmNlMmFiYzBlZjljYTM1YSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NjAzMDUxfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -54604,7 +54723,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI4ZTE3NWI2MWE0ODgyYThjOWJiMzQzNDNhOTVhOTBiZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU3OTQwNTEyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGVmNDBhMzg3NDJkMThkMzMwNDFmYWUwZTQzYmIzNDA1YzIxZTU3NmY2MzIxYmJlZTA2MzZlNzIxNGQ2ZWZmMiIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlZjY1OGRiNTdjNTYyYzA2YmNlMmFiYzBlZjljYTM1YSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NjAzMDUxfQ=="
             }
           ]
         }
@@ -56202,7 +56321,7 @@
       "y": 76,
       "z": 92
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE2OTJlNjJiNDExMTRjNWIxYTVlOWUzNmMwNjc5ODI3OGViNmE1MTI2ZGMyNmRkYjE2NmQyMDIxZmUwZmEwMGUiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiZTZiMTg4ZDRlOWE0MjUzOTliYzFhMjM3ZTUzNjA5YjgiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MTY3ODM1MzM1N30=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY5MmU2MmI0MTExNGM1YjFhNWU5ZTM2YzA2Nzk4Mjc4ZWI2YTUxMjZkYzI2ZGRiMTY2ZDIwMjFmZTBmYTAwZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMjJhNGY1YmIxOTQyOWI4YWIxNDdiN2NlNTlkNGJkMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgyOTk4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -56222,7 +56341,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE2OTJlNjJiNDExMTRjNWIxYTVlOWUzNmMwNjc5ODI3OGViNmE1MTI2ZGMyNmRkYjE2NmQyMDIxZmUwZmEwMGUiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiZTZiMTg4ZDRlOWE0MjUzOTliYzFhMjM3ZTUzNjA5YjgiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MTY3ODM1MzM1N30="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTY5MmU2MmI0MTExNGM1YjFhNWU5ZTM2YzA2Nzk4Mjc4ZWI2YTUxMjZkYzI2ZGRiMTY2ZDIwMjFmZTBmYTAwZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJkMjJhNGY1YmIxOTQyOWI4YWIxNDdiN2NlNTlkNGJkMCIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTgyOTk4fQ=="
             }
           ]
         }
@@ -58193,7 +58312,7 @@
       "y": 104,
       "z": -549
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiM2JjOTFiM2QxZGQ5MmExMDg3M2ZiN2RkNTlhOTk3YmMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MjUwNDA4NDgyN30=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNjY4YTk2MGQ0ZTZlMjVmOTgyZDliOGU0YjY0MDRmZDUiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc5Njk1ODczNTQyMH0=",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -58213,7 +58332,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiM2JjOTFiM2QxZGQ5MmExMDg3M2ZiN2RkNTlhOTk3YmMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc4MjUwNDA4NDgyN30="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVlNzhlNGI4ZTk4MGZiODY4YzdkOGJjNWI4YTlhZmQ1MjJlNjVhZmRlNWQ0NWRlMGRkNzU1MDhlYTVkOTE3OGQiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNjY4YTk2MGQ0ZTZlMjVmOTgyZDliOGU0YjY0MDRmZDUiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc5Njk1ODczNTQyMH0="
             }
           ]
         }
@@ -58297,11 +58416,11 @@
   "TAMMY_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 285,
-      "y": 105,
-      "z": -544
+      "x": 284,
+      "y": 104,
+      "z": -545
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NlZGM2ZTc3MmQ1MGU2MzU1NmJmZGU5MTRlNzg1Yzc1NDg5MzYxZmNjNzk4NTE2NGM0MGIzMDBlN2Y5MWJjMDgifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYzZlNzcyZDUwZTYzNTU2YmZkZTkxNGU3ODVjNzU0ODkzNjFmY2M3OTg1MTY0YzQwYjMwMGU3ZjkxYmMwOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1YmU4NDVkNGI4MmEyZWQyYTQ3Nzc4ODkzZDhlNzYzYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMyNjIyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -58321,7 +58440,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYzZlNzcyZDUwZTYzNTU2YmZkZTkxNGU3ODVjNzU0ODkzNjFmY2M3OTg1MTY0YzQwYjMwMGU3ZjkxYmMwOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhOGIyMGM0NjRiNzUyNTE1OTRhODcwMWM4MDFiNTk0OSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTIwNjAyfQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2VkYzZlNzcyZDUwZTYzNTU2YmZkZTkxNGU3ODVjNzU0ODkzNjFmY2M3OTg1MTY0YzQwYjMwMGU3ZjkxYmMwOCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI1YmU4NDVkNGI4MmEyZWQyYTQ3Nzc4ODkzZDhlNzYzYiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMyNjIyfQ=="
             }
           ]
         }
@@ -59700,7 +59819,7 @@
       "y": 78,
       "z": 25
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzljM2I3MjI0MmYzOGIxNWMxMzEyZmFjODRlN2NjNzMzMjkyMzZkMjAyMThlMGFiNzhkMDhlMmFjNDc4MDZhNDgiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNWU2MWUwNDk2MTMwMmY5MGEyNmFkMTQ3MzU4M2E3MzMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc3NDk3MTIxMTc3MX0=",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWMzYjcyMjQyZjM4YjE1YzEzMTJmYWM4NGU3Y2M3MzMyOTIzNmQyMDIxOGUwYWI3OGQwOGUyYWM0NzgwNmE0OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzJmNGM2ODM3OGUyNzhhOTdlMjI1NDkwZTgwODJjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTk0MDIyfQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -59720,7 +59839,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzljM2I3MjI0MmYzOGIxNWMxMzEyZmFjODRlN2NjNzMzMjkyMzZkMjAyMThlMGFiNzhkMDhlMmFjNDc4MDZhNDgiLCJtZXRhZGF0YSI6e319fSwicHJvZmlsZUlkIjoiNWU2MWUwNDk2MTMwMmY5MGEyNmFkMTQ3MzU4M2E3MzMiLCJwcm9maWxlTmFtZSI6Im5lYTg5IiwiaXNQdWJsaWMiOnRydWUsInRpbWVzdGFtcCI6MTc3NDk3MTIxMTc3MX0="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWMzYjcyMjQyZjM4YjE1YzEzMTJmYWM4NGU3Y2M3MzMyOTIzNmQyMDIxOGUwYWI3OGQwOGUyYWM0NzgwNmE0OCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmYzJmNGM2ODM3OGUyNzhhOTdlMjI1NDkwZTgwODJjNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU5OTk0MDIyfQ=="
             }
           ]
         }
@@ -61229,6 +61348,42 @@
     "name": "Tom",
     "type": "NPC"
   },
+  "TONY_NPC": {
+    "island": "farming_1",
+    "position": {
+      "x": 278,
+      "y": 104,
+      "z": -545
+    },
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQzNGZjZjc3MjYzMWI4MThkMmM2YWZiODc4ZTM5MzM3NjcwN2EyYjU3MDE5YjVmZjg3MGQ2OTUyZmRkZDExYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjkwZjgxYTQzYjIyMzI2YmZhMjUzZTc3M2I3ZDczNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzM4NTc5fQ==",
+    "itemId": "minecraft:player_head",
+    "item": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:custom_data": {
+          "id": "TONY_NPC"
+        },
+        "minecraft:custom_name": {
+          "text": "§9Tony (NPC)"
+        },
+        "minecraft:lore": [
+          {
+            "text": ""
+          }
+        ],
+        "minecraft:profile": {
+          "properties": [
+            {
+              "name": "textures",
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWQzNGZjZjc3MjYzMWI4MThkMmM2YWZiODc4ZTM5MzM3NjcwN2EyYjU3MDE5YjVmZjg3MGQ2OTUyZmRkZDExYSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI3MjkwZjgxYTQzYjIyMzI2YmZhMjUzZTc3M2I3ZDczNyIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzM4NTc5fQ=="
+            }
+          ]
+        }
+      }
+    },
+    "name": "Tony",
+    "type": "NPC"
+  },
   "TONY_SHOP_NPC": {
     "island": "farming_1",
     "position": {
@@ -61738,11 +61893,11 @@
   "TREASURE_HUNTER_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 201,
-      "y": 93,
+      "x": 200,
+      "y": 92,
       "z": -437
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VlYWY0M2M3NDc0OTdlMjBmZTA2NjdkNjc4MTBhYTFmM2NiMGFlYjk2ZmNjOTRiN2NlMThmNWQxNjVjODI4NGQifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVhZjQzYzc0NzQ5N2UyMGZlMDY2N2Q2NzgxMGFhMWYzY2IwYWViOTZmY2M5NGI3Y2UxOGY1ZDE2NWM4Mjg0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5Mzg0MjMxNjgxNDIyYzc0ODNmMmQ5MjQwNmE4NzE5MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzEyMDQ3fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -61762,7 +61917,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVhZjQzYzc0NzQ5N2UyMGZlMDY2N2Q2NzgxMGFhMWYzY2IwYWViOTZmY2M5NGI3Y2UxOGY1ZDE2NWM4Mjg0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlOTM5MWM0Yzg4ZWEyNTExYTQ1NTEyYTU4ODJhYmUzOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTAzMjQ1fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWVhZjQzYzc0NzQ5N2UyMGZlMDY2N2Q2NzgxMGFhMWYzY2IwYWViOTZmY2M5NGI3Y2UxOGY1ZDE2NWM4Mjg0ZCIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiI5Mzg0MjMxNjgxNDIyYzc0ODNmMmQ5MjQwNmE4NzE5MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzEyMDQ3fQ=="
             }
           ]
         }
@@ -61810,11 +61965,11 @@
   "TREVOR_NPC": {
     "island": "farming_1",
     "position": {
-      "x": 282,
-      "y": 105,
-      "z": -542
+      "x": 281,
+      "y": 104,
+      "z": -543
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYxMDJmODIxNDg0NjFjZWQxZjdiNjJlMzI2ZWIyZGIzYTk0YTMzY2JhODFkNDI4MTQ1MmFmNGQ4YWVjYTQ5OTEifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEwMmY4MjE0ODQ2MWNlZDFmN2I2MmUzMjZlYjJkYjNhOTRhMzNjYmE4MWQ0MjgxNDUyYWY0ZDhhZWNhNDk5MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMGNiZGU5ZGEzNmUyYjQxYmQ3Y2VjOWI0MzQzN2NkOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMwNzM2fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -61834,7 +61989,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEwMmY4MjE0ODQ2MWNlZDFmN2I2MmUzMjZlYjJkYjNhOTRhMzNjYmE4MWQ0MjgxNDUyYWY0ZDhhZWNhNDk5MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJmNmQ4NGE5OGFjY2QyZTU0YjJhNjkwYmVkYTM5NGM5MiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUxOTA1MTIyMDY5fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjEwMmY4MjE0ODQ2MWNlZDFmN2I2MmUzMjZlYjJkYjNhOTRhMzNjYmE4MWQ0MjgxNDUyYWY0ZDhhZWNhNDk5MSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiIyMGNiZGU5ZGEzNmUyYjQxYmQ3Y2VjOWI0MzQzN2NkOSIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NzMwNzM2fQ=="
             }
           ]
         }
@@ -62125,10 +62280,10 @@
     "island": "combat_3",
     "position": {
       "x": -597,
-      "y": 6,
+      "y": 5,
       "z": -272
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYzYzRlZGQxYzI3ZGIzMTYyZTkyZjg3MDgxMGZjZTM2NDZkY2JmOGVmNWViYjQ2ZjJkZGFkNWQ4ODQyNWUyZWUifX19",
+    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNjNGVkZDFjMjdkYjMxNjJlOTJmODcwODEwZmNlMzY0NmRjYmY4ZWY1ZWJiNDZmMmRkYWQ1ZDg4NDI1ZTJlZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNzUwMGEwMGE0NzYyMDA1YmM0YjNlNWU4YWE0MTkwMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDM2MTk4fQ==",
     "itemId": "minecraft:player_head",
     "item": {
       "id": "minecraft:player_head",
@@ -62148,7 +62303,7 @@
           "properties": [
             {
               "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNjNGVkZDFjMjdkYjMxNjJlOTJmODcwODEwZmNlMzY0NmRjYmY4ZWY1ZWJiNDZmMmRkYWQ1ZDg4NDI1ZTJlZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJhYTE4M2Q2NTUwMDEyOWM2YTM3MzI1ZjkwY2Y0YTYwZiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzUyMTU4MDQwOTY0fQ=="
+              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNjNGVkZDFjMjdkYjMxNjJlOTJmODcwODEwZmNlMzY0NmRjYmY4ZWY1ZWJiNDZmMmRkYWQ1ZDg4NDI1ZTJlZSIsIm1ldGFkYXRhIjp7fX19LCJwcm9maWxlSWQiOiJlNzUwMGEwMGE0NzYyMDA1YmM0YjNlNWU4YWE0MTkwMiIsInByb2ZpbGVOYW1lIjoibmVhODkiLCJpc1B1YmxpYyI6dHJ1ZSwidGltZXN0YW1wIjoxNzk2OTU4NDM2MTk4fQ=="
             }
           ]
         }
@@ -65184,7 +65339,7 @@
           "id": "WEIRD_WIZARD_RIFT_NPC"
         },
         "minecraft:custom_name": {
-          "text": "§fWizard but §dWeird (Rift NPC)"
+          "text": "§fWizard But §dWeird (Rift NPC)"
         },
         "minecraft:lore": [
           {
@@ -65201,7 +65356,7 @@
         }
       }
     },
-    "name": "Wizard but §dWeird",
+    "name": "Wizard But §dWeird",
     "type": "Rift NPC"
   },
   "WEREWOLF_SC": {
@@ -65677,13 +65832,12 @@
     "island": "farming_1",
     "position": {
       "x": 102,
-      "y": 83,
+      "y": 82,
       "z": -283
     },
-    "texture": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ==",
-    "itemId": "minecraft:player_head",
+    "itemId": "minecraft:villager_spawn_egg",
     "item": {
-      "id": "minecraft:player_head",
+      "id": "minecraft:villager_spawn_egg",
       "components": {
         "minecraft:custom_data": {
           "id": "WINDMILL_OPERATOR_NPC"
@@ -65695,15 +65849,7 @@
           {
             "text": ""
           }
-        ],
-        "minecraft:profile": {
-          "properties": [
-            {
-              "name": "textures",
-              "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHBzOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzgyMmQ4ZTc1MWM4ZjJmZDRjODk0MmM0NGJkYjJmNWNhNGQ4YWU4ZTU3NWVkM2ViMzRjMThhODZlOTNiIn19fQ=="
-            }
-          ]
-        }
+        ]
       }
     },
     "name": "Windmill Operator",

@@ -181943,7 +181943,7 @@
         "id": "INFINITE_SPIRIT_LEAP"
       },
       "minecraft:custom_name": {
-        "text": "§5Infinileap"
+        "text": "§5InfiniLeap™"
       },
       "minecraft:lore": [
         {
@@ -182002,24 +182002,24 @@
     }
   },
   {
-    "id": "minecraft:tnt",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "INFINITE_SUPERBOOM_TNT"
       },
       "minecraft:enchantment_glint_override": true,
       "minecraft:custom_name": {
-        "text": "§5Infinityboom TNT"
+        "text": "§5InfiniBoom™ TNT"
       },
       "minecraft:lore": [
         {
-          "text": "§7Instantly breaks weak walls. Can be"
+          "text": "§7Blows up cracked brick walls and"
         },
         {
-          "text": "§7used to blow up Crypts in §cThe"
+          "text": "§7crypts, which are typically found in"
         },
         {
-          "text": "§cCatacombs §7and §5Crystal Hollows§7."
+          "text": "§cDungeons §7and the  §5Crystal Hollows§7."
         },
         {
           "text": ""
@@ -182034,11 +182034,12 @@
           "text": "§5§lEPIC"
         }
       ],
+      "minecraft:item_model": "minecraft:tnt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -322221,7 +322222,7 @@
           "text": "§7is."
         },
         {
-          "text": "§8Mana Cost: §b9"
+          "text": "§8Mana Cost: §b10"
         },
         {
           "text": "§8Cooldown: §a5s"
@@ -322243,7 +322244,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",

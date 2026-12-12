@@ -61527,13 +61527,6 @@
   },
   {
     "type": "mob",
-    "id": "BESTIARY_NPC",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bestiary"
-    }
-  },
-  {
-    "type": "mob",
     "id": "BETH_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Beth"
@@ -65080,7 +65073,7 @@
   },
   {
     "type": "mob",
-    "id": "MINE_MERCHANT_NPC",
+    "id": "MINING_MERCHANT_NPC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mine_Merchant"
     }
@@ -67434,6 +67427,13 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tom"
     }
+  },
+  {
+    "type": "mob",
+    "id": "TONY_NPC",
+    "abiphone_callnames": [
+      "tony"
+    ]
   },
   {
     "type": "mob",
