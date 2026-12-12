@@ -38310,7 +38310,7 @@
     "result": {
       "type": "pet",
       "pet": "GOLD_GOLEM",
-      "tier": "ULTIMATE",
+      "tier": "SPECIAL",
       "count": 1
     }
   },
@@ -66389,13 +66389,13 @@
     "input": {
       "type": "pet",
       "pet": "PHOENIX",
-      "tier": "ULTIMATE",
+      "tier": "SPECIAL",
       "count": 1
     },
     "output": {
       "type": "pet",
       "pet": "PHOENIX",
-      "tier": "SPECIAL",
+      "tier": "VERY_SPECIAL",
       "count": 1
     },
     "items": [

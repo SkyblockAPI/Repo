@@ -69,10 +69,10 @@ const rarityMap = {
     4: "LEGENDARY",
     5: "MYTHIC",
     6: "DIVINE",
-    7: "ULTIMATE",
-    8: "SPECIAL",
-    9: "VERY_SPECIAL",
-    10: "ADMIN",
+    //7: "ULTIMATE", NEU skips out Ultimate for rarity identifiers
+    7: "SPECIAL",
+    8: "VERY_SPECIAL",
+    9: "ADMIN",
 }
 
 /**
