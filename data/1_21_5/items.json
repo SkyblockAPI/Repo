@@ -140553,10 +140553,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -140612,10 +140618,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -140671,7 +140683,7 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §eLukas the Aquarist"
+          "text": "§7Purchased from §bLukas the Aquarist"
         },
         {
           "text": "§7during §9Year of the Seal§7."
@@ -140699,7 +140711,18 @@
       },
       "minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:dyed_color"
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:legendary"
@@ -140725,10 +140748,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -140849,10 +140878,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -140911,7 +140946,7 @@
           "text": "§7Purchased from §2The Lotus Eater §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -140938,7 +140973,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -140973,10 +141008,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -141059,7 +141100,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -141094,10 +141135,16 @@
           "text": ""
         },
         {
-          "text": "§7Purchased from §2Ant §7in §bTorrhus"
+          "text": "§7Purchased from §2Ant §7in  §bTorrhus"
         },
         {
           "text": "§bSprings§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click to view recipes!"
         },
         {
           "text": ""
@@ -141242,7 +141289,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
