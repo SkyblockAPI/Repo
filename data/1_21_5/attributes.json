@@ -22917,7 +22917,7 @@
     "attribute_id": "R43",
     "shard_name": "Ladybug Shard",
     "shard_id": "SHARD_LADYBUG",
-    "name": "Visitor Copper",
+    "name": "Visitor Brass",
     "item": "minecraft:player_head",
     "texture": "ewogICJ0aW1lc3RhbXAiIDogMTczMDMyMTkyMTIyMSwKICAicHJvZmlsZUlkIiA6ICIzY2I3YTA3YWY3ZjM0ZWZiYTlkNGI4ODQ3NDM4Mzc0ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaGVMZXlmaV8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZjNmZjMmFmMmM0MTFmYTY5ODg0MGRjNDYzMTFmZjI2ZTkyMTUzYWUyZjRmNjE4N2I3NjVkZTIzMjNiZTJjOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9",
     "rarity": "RARE",
@@ -22936,7 +22936,7 @@
         },
         "minecraft:lore": [
           {
-            "text": "§6Visitor Copper I"
+            "text": "§6Visitor Brass I"
           },
           {
             "text": "§7Gain §a+1%§7 more §cBrass §7from §aGarden"

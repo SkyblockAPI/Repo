@@ -81831,11 +81831,11 @@
     "inputs": [
       {
         "id": "TRADE_TOKEN",
-        "count": 16
+        "count": 1
       }
     ],
     "result": {
-      "id": "TOIL_LOG",
+      "id": "REFINED_AMBER",
       "count": 1
     }
   },
@@ -81849,7 +81849,7 @@
       }
     ],
     "result": {
-      "id": "REFINED_AMBER",
+      "id": "TOIL_LOG",
       "count": 1
     }
   },

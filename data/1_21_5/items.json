@@ -88125,7 +88125,7 @@
         "id": "DYE_COPPER"
       },
       "minecraft:custom_name": {
-        "text": "§8Copper Dye"
+        "text": "§8Brass Dye"
       },
       "minecraft:lore": [
         {
@@ -88159,7 +88159,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
