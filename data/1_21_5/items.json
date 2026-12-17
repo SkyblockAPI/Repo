@@ -193342,7 +193342,7 @@
         "id": "LAPIS_BLOCK"
       },
       "minecraft:custom_name": {
-        "text": "§fLapis Lazuli Block"
+        "text": "§fBlock of Lapis Lazuli"
       },
       "minecraft:lore": [
         {
@@ -193353,7 +193353,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
