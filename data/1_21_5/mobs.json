@@ -23648,13 +23648,13 @@
             "maxAmount": 1
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
@@ -68545,13 +68545,13 @@
             "maxAmount": 1
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
@@ -68732,13 +68732,13 @@
             "maxAmount": 1
           },
           {
-            "id": "CARROT",
+            "id": "CARROT_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
           },
           {
-            "id": "POTATO",
+            "id": "POTATO_ITEM",
             "chance": 0.025,
             "minAmount": 1,
             "maxAmount": 1
