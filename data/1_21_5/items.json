@@ -209660,7 +209660,10 @@
           "text": "§7This skin can be applied to §5Mastiff"
         },
         {
-          "text": "§5Crown§7."
+          "text": "§5Crown§7, §6Wolfhound Helmet§7, and §6"
+        },
+        {
+          "text": "§6Wolfhound Helmet§7."
         },
         {
           "text": ""
@@ -209681,7 +209684,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -300145,7 +300148,7 @@
           "text": "§7This skin can be applied to §6Reaper"
         },
         {
-          "text": "§6Mask§7."
+          "text": "§6Mask§7 and §6 Reaper Mask§7."
         },
         {
           "text": ""
@@ -300166,7 +300169,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -407368,13 +407371,7 @@
           "text": ""
         },
         {
-          "text": "§7Duration: §a38h 9m"
-        },
-        {
-          "text": "  §a+36h §7Default"
-        },
-        {
-          "text": "  §a+2h §bAlchemy Level"
+          "text": "§7Duration: §a36h 0m"
         },
         {
           "text": ""
