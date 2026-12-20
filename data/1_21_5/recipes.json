@@ -10256,6 +10256,7 @@
       0,
       1
     ],
+    "viewRecipeId": "BUG_BLENDER",
     "result": {
       "type": "enchantment",
       "id": "BUG_BLENDER",
@@ -57887,6 +57888,7 @@
       0,
       0
     ],
+    "viewRecipeId": "MUSHROOM_COW",
     "result": {
       "type": "pet",
       "pet": "MOOSHROOM_COW",
@@ -89227,6 +89229,7 @@
       0,
       1
     ],
+    "viewRecipeId": "ENCHANTED_BOOK_STEALTH",
     "result": {
       "type": "enchantment",
       "id": "STEALTH",

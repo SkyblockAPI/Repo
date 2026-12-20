@@ -28,6 +28,7 @@ const parseCraftingRecipe = (item, recipe) => {
                 if (index === -1) throw new Error(`Unknown key: ${key}`);
                 return index;
             }),
+        viewRecipeId: recipe.overrideRecipeId,
         result: getResult(item, recipe.count || 1),
     };
 }
