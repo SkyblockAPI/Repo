@@ -58772,6 +58772,14 @@
   {
     "type": "pet",
     "id": "GHOUL",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GHOUL",
     "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
@@ -60081,6 +60089,14 @@
   {
     "type": "pet",
     "id": "SCATHA",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "SCATHA",
     "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Scatha_Pet"
@@ -60582,6 +60598,14 @@
     "type": "pet",
     "id": "TARANTULA",
     "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "TARANTULA",
+    "tier": "UNCOMMON",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
     }
