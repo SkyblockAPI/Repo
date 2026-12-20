@@ -20956,9 +20956,14 @@
       "tier": "UNCOMMON",
       "count": 1
     },
-    "items": [],
-    "time": 86400,
-    "coins": 100000
+    "items": [
+      {
+        "id": "SMALL_DOLPHIN_CHARM",
+        "count": 1
+      }
+    ],
+    "time": 30,
+    "coins": 100
   },
   {
     "type": "kat",
@@ -20974,9 +20979,14 @@
       "tier": "RARE",
       "count": 1
     },
-    "items": [],
-    "time": 172800,
-    "coins": 1000000
+    "items": [
+      {
+        "id": "MEDIUM_DOLPHIN_CHARM",
+        "count": 1
+      }
+    ],
+    "time": 60,
+    "coins": 1000
   },
   {
     "type": "kat",
@@ -20992,9 +21002,14 @@
       "tier": "EPIC",
       "count": 1
     },
-    "items": [],
-    "time": 604800,
-    "coins": 10000000
+    "items": [
+      {
+        "id": "LARGE_DOLPHIN_CHARM",
+        "count": 1
+      }
+    ],
+    "time": 150,
+    "coins": 10000
   },
   {
     "type": "kat",
@@ -21012,12 +21027,35 @@
     },
     "items": [
       {
-        "id": "ENCHANTED_RAW_FISH",
-        "count": 16
+        "id": "GIANT_DOLPHIN_CHARM",
+        "count": 1
       }
     ],
-    "time": 1209600,
-    "coins": 50000000
+    "time": 300,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "DOLPHIN",
+      "tier": "LEGENDARY",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "DOLPHIN",
+      "tier": "MYTHIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "MASSIVE_DOLPHIN_CHARM",
+        "count": 1
+      }
+    ],
+    "time": 600,
+    "coins": 100000
   },
   {
     "type": "shop",
@@ -35696,6 +35734,75 @@
     "input": {
       "type": "pet",
       "pet": "GHOUL",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GHOUL",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GOLDEN_POWDER",
+        "count": 1
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GHOUL",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GHOUL",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GOLDEN_POWDER",
+        "count": 2
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GHOUL",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "GHOUL",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GOLDEN_POWDER",
+        "count": 4
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "GHOUL",
       "tier": "EPIC",
       "count": 1
     },
@@ -42436,8 +42543,31 @@
         "count": 1
       }
     ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "HOUND",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "WEAK_WOLF_CATALYST",
+        "count": 2
+      }
+    ],
     "time": 21600,
-    "coins": 3600
+    "coins": 100000
   },
   {
     "type": "kat",
@@ -76510,6 +76640,52 @@
     "input": {
       "type": "pet",
       "pet": "SCATHA",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "SCATHA",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GEMSTONE_MIXTURE",
+        "count": 4
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "SCATHA",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "SCATHA",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "GEMSTONE_MIXTURE",
+        "count": 8
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "SCATHA",
       "tier": "RARE",
       "count": 1
     },
@@ -79933,6 +80109,21 @@
       {
         "type": "currency",
         "currency": "COPPER",
+        "count": 100
+      }
+    ],
+    "result": {
+      "id": "PET_ITEM_FARMING_SKILL_BOOST_RARE",
+      "count": 1
+    }
+  },
+  {
+    "type": "shop",
+    "npc": "SKYMART_NPC",
+    "inputs": [
+      {
+        "type": "currency",
+        "currency": "COPPER",
         "count": 200
       }
     ],
@@ -81289,6 +81480,29 @@
     "input": {
       "type": "pet",
       "pet": "SLUG",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "SLUG",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "COMPOST",
+        "count": 8
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "SLUG",
       "tier": "UNCOMMON",
       "count": 1
     },
@@ -81305,7 +81519,7 @@
       }
     ],
     "time": 21600,
-    "coins": 10000
+    "coins": 100000
   },
   {
     "type": "kat",
@@ -88994,6 +89208,36 @@
     "type": "crafting",
     "keys": [
       {
+        "id": "PAPER",
+        "count": 1
+      },
+      {
+        "id": "MANGCORE",
+        "count": 1
+      }
+    ],
+    "pattern": [
+      -1,
+      -1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      1
+    ],
+    "result": {
+      "type": "enchantment",
+      "id": "STEALTH",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "crafting",
+    "keys": [
+      {
         "id": "SANDSTONE",
         "count": 1
       }
@@ -91893,6 +92137,75 @@
       "id": "TANK_WITHER_LEGGINGS",
       "count": 1
     }
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "COMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "DARK_QUEENS_SOUL_DROP",
+        "count": 1
+      }
+    ],
+    "time": 3600,
+    "coins": 50000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "UNCOMMON",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "RARE",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "DARK_QUEENS_SOUL_DROP",
+        "count": 2
+      }
+    ],
+    "time": 21600,
+    "coins": 100000
+  },
+  {
+    "type": "kat",
+    "input": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "RARE",
+      "count": 1
+    },
+    "output": {
+      "type": "pet",
+      "pet": "TARANTULA",
+      "tier": "EPIC",
+      "count": 1
+    },
+    "items": [
+      {
+        "id": "DARK_QUEENS_SOUL_DROP",
+        "count": 4
+      }
+    ],
+    "time": 86400,
+    "coins": 250000
   },
   {
     "type": "kat",

@@ -193129,6 +193129,9 @@
           "text": "§8This item can be reforged!"
         },
         {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
+        },
+        {
           "text": "§a§lUNCOMMON BOOTS"
         }
       ],
@@ -193139,13 +193142,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -193190,6 +193191,9 @@
           "text": "§8This item can be reforged!"
         },
         {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
+        },
+        {
           "text": "§a§lUNCOMMON CHESTPLATE"
         }
       ],
@@ -193200,13 +193204,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -193250,6 +193252,9 @@
           "text": "§8This item can be reforged!"
         },
         {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
+        },
+        {
           "text": "§a§lUNCOMMON HELMET"
         }
       ],
@@ -193259,13 +193264,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -193310,6 +193313,9 @@
           "text": "§8This item can be reforged!"
         },
         {
+          "text": "§4❣ §cRequires §aMining Skill 5§c."
+        },
+        {
           "text": "§a§lUNCOMMON LEGGINGS"
         }
       ],
@@ -193320,13 +193326,11 @@
           "minecraft:banner_patterns",
           "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:enchantments",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
           "minecraft:map_id",
           "minecraft:painting/variant",
           "minecraft:potion_contents",
-          "minecraft:stored_enchantments",
           "minecraft:trim",
           "minecraft:unbreakable",
           "minecraft:written_book_content"
@@ -204900,6 +204904,9 @@
         },
         {
           "text": ""
+        },
+        {
+          "text": "§4❣ §cRequires §aCombat Skill 25§c."
         },
         {
           "text": "§8Stats added when shot!"
@@ -383112,6 +383119,9 @@
         },
         {
           "text": ""
+        },
+        {
+          "text": "§4❣ §cRequires §aFishing Skill 30§c."
         },
         {
           "text": "§6§lLEGENDARY ROD PART"

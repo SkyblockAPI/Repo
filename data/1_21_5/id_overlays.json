@@ -58772,6 +58772,14 @@
   {
     "type": "pet",
     "id": "GHOUL",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "GHOUL",
     "tier": "EPIC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Pet"
@@ -60574,6 +60582,14 @@
     "type": "pet",
     "id": "TARANTULA",
     "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "TARANTULA",
+    "tier": "RARE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Tarantula_Pet"
     }
