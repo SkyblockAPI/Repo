@@ -14521,10 +14521,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -69170,10 +69170,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -81736,6 +81736,83 @@
     }
   },
   {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "DIVAN_CURSED_SKULL"
+      },
+      "minecraft:custom_name": {
+        "text": "§dCursed Skull Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Combinable in Anvil"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Item skins give your gear a fresh"
+        },
+        {
+          "text": "§7new look! Apply them just like an"
+        },
+        {
+          "text": "§7enchant book using the anvil."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can be applied to §6Helmet of"
+        },
+        {
+          "text": "§6Divan§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aThis skin is swappable between 18"
+        },
+        {
+          "text": "§acursed skull variants!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§d§lMYTHIC COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjEyNzg0MDkyMSwKICAicHJvZmlsZUlkIiA6ICJhYzAwNzU2Mjg3YzA0MDE5YTAwN2U5NTc4MTBiZmUyYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJFWjJPTl9SRUJPT1RfUiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xYjcwM2I4ZjhhYWIxZTc4ZGVmNzQ1OTIxYTVkM2QxYjkzODM1ZjZiYjIyMTI4ZWY4MGI1MzM4OTZlODgzNGQ3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:mythic"
+    }
+  },
+  {
     "id": "minecraft:diamond_pickaxe",
     "components": {
       "minecraft:custom_data": {
@@ -91029,6 +91106,71 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "DYE_TWILIGHT"
+      },
+      "minecraft:custom_name": {
+        "text": "§5Twilight Dye"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Combinable in Anvil"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Animates the color of an armor piece"
+        },
+        {
+          "text": "§7between §5#1B1F6C§7 and §5#1D216F§7!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This dye also displays a §6special"
+        },
+        {
+          "text": "§6particle effect §7when equipped!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§d§lMYTHIC DYE"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjE4NzkzNTM4MiwKICAicHJvZmlsZUlkIiA6ICIxODE0MDdlM2VkYmE0ZTU4YmFiYTE1ZDJhNWQ4YzU2YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJBdGxhc19zXyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hNTY2ODYyMzU0MzIzY2RlNDdjMDZmMTE2YTI0ZTYzZDYwZmUxYmE4ODc5ZmQ4MDAzODZiNGM3MWI2ZjYwYThlIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:mythic"
     }
   },
   {
@@ -128794,10 +128936,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -174996,10 +175138,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -200713,10 +200855,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -203861,10 +204003,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -206871,6 +207013,83 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "id": "MAGMA_LORD_POLAR_LORD"
+      },
+      "minecraft:custom_name": {
+        "text": "§dPolar Bear Lord Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Combinable in Anvil"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Item skins give your gear a fresh"
+        },
+        {
+          "text": "§7new look! Apply them just like an"
+        },
+        {
+          "text": "§7enchant book using the anvil."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can be applied to §6Magma"
+        },
+        {
+          "text": "§6Lord Helmet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aThis skin is swappable between 19"
+        },
+        {
+          "text": "§apolar bear variants!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§d§lMYTHIC COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjEyOTYzMTgzOCwKICAicHJvZmlsZUlkIiA6ICI1MTAwZGZmZDI0NDI0M2I0OGQxMmVkZTVkMjgxMzk2ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJFbGVjdHJvbmljU2V4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdkYjYxOWU5YWQzYjYyZjNkYjIwYjEwOGY5N2JjNDJhZTg0ZDk3YzQzOTQxZjI3ZDYzYzA0YzZkMzFkNzk0MDciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:mythic"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
         "id": "MAGMA_LORD_RAGNAROK"
       },
       "minecraft:custom_name": {
@@ -208673,10 +208892,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -235312,10 +235531,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -251358,6 +251577,92 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "id": "PET_SKIN_BABY_YETI_MASKED"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Masked Baby Yeti Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Consumed on use"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Pet skins change the look and"
+        },
+        {
+          "text": "§7particle trail of your pet but only"
+        },
+        {
+          "text": "§7one skin can be active at a time!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can only be applied to §aBaby"
+        },
+        {
+          "text": "§aYeti§7 pets."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aThis skin will allow you to swap"
+        },
+        {
+          "text": "§abetween 21 masked yetis!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click on your summoned pet to"
+        },
+        {
+          "text": "§eapply this skin!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwOTA5MjEyMywKICAicHJvZmlsZUlkIiA6ICI2OTU3YjQyOTZiOTI0NGJkOGQzNWJiZGU4M2JiZDI3OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJjb2xpblBBUEEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBiNzhiNTlkMzg4MWMxMWJmZWU5NGRhYTI3NmE2ODIxMTcwNzIyOWQ1OTg1NTE0YmMwNmM4YWY4MWJjOGIwMiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
         "id": "PET_SKIN_BABY_YETI_MIDNIGHT"
       },
       "minecraft:custom_name": {
@@ -261141,6 +261446,101 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "id": "PET_SKIN_GOLDEN_DRAGON_BABY"
+      },
+      "minecraft:custom_name": {
+        "text": "§4Baby Golden Dragon Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Consumed on use"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Pet skins change the look and"
+        },
+        {
+          "text": "§7particle trail of your pet but only"
+        },
+        {
+          "text": "§7one skin can be active at a time!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can only be applied to"
+        },
+        {
+          "text": "§aGolden Dragon§7 pets."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aFeatures!"
+        },
+        {
+          "text": "§8▶ §7This skin is swappable between §a19"
+        },
+        {
+          "text": "§7animated baby dragons!"
+        },
+        {
+          "text": "§8▶ §7Displays your cosmetic §aPet Level"
+        },
+        {
+          "text": "§7above your pet!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click on your summoned pet to"
+        },
+        {
+          "text": "§eapply this skin!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§4§lULTIMATE COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwMzYyOTU3NSwKICAicHJvZmlsZUlkIiA6ICIxMDJiMWQxOGFhZTg0ZjQzYWMyYTY1MjQyNzdjMDU0NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNeXRob2xvdGwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQyMDg3NTljNTgxZGVmZmU2OWYxMzdmMWMwOTlhYWFiYTdkNGE0YWRkOGQ3YjIyNWZlYThhNTQ4Y2IyZGVlOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:very_special"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
         "id": "PET_SKIN_GOLDEN_DRAGON_SWAP_PLUSHIE"
       },
       "minecraft:custom_name": {
@@ -267947,6 +268347,83 @@
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
           "minecraft:block_entity_data",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "PET_SKIN_PENGUIN_KING"
+      },
+      "minecraft:custom_name": {
+        "text": "§5King Penguin Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Consumed on use"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Pet skins change the look and"
+        },
+        {
+          "text": "§7particle trail of your pet but only"
+        },
+        {
+          "text": "§7one skin can be active at a time!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can only be applied to"
+        },
+        {
+          "text": "§aPenguin§7 pets."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click on your summoned pet to"
+        },
+        {
+          "text": "§eapply this skin!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§5§lEPIC COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NjEwODU5Nzk4OCwKICAicHJvZmlsZUlkIiA6ICI0MmU4MDAxM2I3ZWE0Y2FkYmE1NDJhZWJmNDVhNjBkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUYW1hcmlpaWlpaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hZmYxYzMyYzllZmIyOTljYTcyMzk2Nzg5YmYxZWYxMTNjYmE5ZDA4MjAyZmYwMmQxNDNkMWQwZTJiYzdkY2E3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -294072,10 +294549,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -326763,7 +327240,7 @@
           "text": "§8§oThrowing coins into fountains and"
         },
         {
-          "text": "§8§oother bodies of water it said to"
+          "text": "§8§oother bodies of water is said to"
         },
         {
           "text": "§8§obring good luck in some cultures."
@@ -326775,10 +327252,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -340917,10 +341394,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -361986,6 +362463,121 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "STATION_BARN_SKIN"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Station Barn Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Consume this item to unlock the"
+        },
+        {
+          "text": "§6Station Barn Skin §7on §aThe Garden§7!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eClick to consume!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ1MDU0ODQyMSwKICAicHJvZmlsZUlkIiA6ICJiMWQ4MTJlYzI4YTU0NDNhOTUxODhmNDkyZjVjYzIyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhMyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MTUzZmJlOWNlN2UxM2QzNTFkZmJkMWUyNzE1YTdmOTE1ZGFkYmIyMDBjODg4NzEzYjRhYjlkOTJmNzkwMzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "STATION_GREENHOUSE_SKIN"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Station Greenhouse Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§7Consume this item to unlock the"
+        },
+        {
+          "text": "§6Station Greenhouse Skin §7on §aThe"
+        },
+        {
+          "text": "§aGarden§7!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eClick to consume!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ1MDU0OTgzMSwKICAicHJvZmlsZUlkIiA6ICI0MmU4MDAxM2I3ZWE0Y2FkYmE1NDJhZWJmNDVhNjBkMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJUYW1hcmlpaWlpaSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83Y2ZhODMyY2IzMTVhNmQ2ZDY4ODU2ZGU1YmUwMWZhMGRlOGU1Y2JkYWNmZjJiZTVmODJmODdlNmEwYWE0MWYyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
     }
   },
   {
@@ -402296,10 +402888,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -409612,10 +410204,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
@@ -410632,10 +411224,10 @@
           "text": "§6This item will vanish from your"
         },
         {
-          "text": "§6inventory after leaving the §2Critter"
+          "text": "§6inventory after leaving the §7"
         },
         {
-          "text": "§2Safari§6!"
+          "text": "§2Critter Safari§6!"
         },
         {
           "text": ""
