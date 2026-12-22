@@ -11946,6 +11946,13 @@
   },
   {
     "type": "item",
+    "id": "DIVAN_CURSED_SKULL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Cursed_Skull_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "DIVAN_DRILL",
     "requirements": [
       {
@@ -13091,6 +13098,13 @@
     "id": "DYE_TREASURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Treasure_Dye"
+    }
+  },
+  {
+    "type": "item",
+    "id": "DYE_TWILIGHT",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Twilight_Dye"
     }
   },
   {
@@ -31258,6 +31272,13 @@
   },
   {
     "type": "item",
+    "id": "MAGMA_LORD_POLAR_LORD",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Polar_Bear_Lord_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "MAGMA_LORD_RAGNAROK",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Ragnarok%27s_Bane_Magma_Lord_Skin"
@@ -37482,6 +37503,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_BABY_YETI_MASKED",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Masked_Baby_Yeti_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_BABY_YETI_MIDNIGHT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Midnight_Baby_Yeti_Skin"
@@ -38343,6 +38371,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_GOLDEN_DRAGON_BABY",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Baby_Golden_Dragon_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_GOLDEN_DRAGON_SWAP_PLUSHIE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Super_Plushie_Golden_Dragon_Skin"
@@ -38941,6 +38976,13 @@
     "id": "PET_SKIN_PENGUIN_BABY_EMPEROR",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Baby_Emperor_Penguin_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "PET_SKIN_PENGUIN_KING",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/King_Penguin_Skin"
     }
   },
   {
@@ -50759,6 +50801,20 @@
     "id": "STATIONARY_WATER",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Water"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STATION_BARN_SKIN",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Station_Barn_Skin"
+    }
+  },
+  {
+    "type": "item",
+    "id": "STATION_GREENHOUSE_SKIN",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Station_Greenhouse_Skin"
     }
   },
   {

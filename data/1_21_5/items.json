@@ -8683,7 +8683,6 @@
           "text": "§5§lEPIC WATERING CAN"
         }
       ],
-      "minecraft:damage": 25,
       "minecraft:item_model": "hypixel_skyblock:item/island_relevant/garden/tools/aquamaster_x",
       "minecraft:tooltip_display": {
         "hidden_components": [
@@ -174312,7 +174311,6 @@
           "text": "§f§lCOMMON WATERING CAN"
         }
       ],
-      "minecraft:damage": 25,
       "minecraft:item_model": "hypixel_skyblock:item/island_relevant/garden/tools/hydro_can_1000",
       "minecraft:tooltip_display": {
         "hidden_components": [
@@ -174389,7 +174387,6 @@
           "text": "§a§lUNCOMMON WATERING CAN"
         }
       ],
-      "minecraft:damage": 25,
       "minecraft:item_model": "hypixel_skyblock:item/island_relevant/garden/tools/hydro_can_turbo_2000",
       "minecraft:tooltip_display": {
         "hidden_components": [
@@ -174478,7 +174475,6 @@
           "text": "§9§lRARE WATERING CAN"
         }
       ],
-      "minecraft:damage": 25,
       "minecraft:item_model": "hypixel_skyblock:item/island_relevant/garden/tools/hydro_can_ultra_3000",
       "minecraft:tooltip_display": {
         "hidden_components": [
@@ -175153,7 +175149,6 @@
           "text": "§c§lSPECIAL PICKAXE"
         }
       ],
-      "minecraft:damage": 1560,
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
