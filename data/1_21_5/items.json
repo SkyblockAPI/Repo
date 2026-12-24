@@ -35090,7 +35090,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "BRONZE_SHIP_ENGINE"
@@ -35127,14 +35127,7 @@
           "text": "§a§lUNCOMMON"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTczOTY2NjM1NDMxMSwKICAicHJvZmlsZUlkIiA6ICIxNzRjZmRiNGEzY2I0M2I1YmZjZGU0MjRjM2JiMmM2ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJtYXJhZWwxOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85MTcyYzFlNzI5ZTBjYTAwMTkzYWI1ZDQzZTg5M2ZhYmVkZjVhODBmYzY0NzI1ODE3NmU4NTAyNDMyODg1OTI1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/fishing/ship/bronze_ship_engine",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -47267,6 +47260,7 @@
           "text": "§a§lUNCOMMON FISHING ROD"
         }
       ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/carnival_rod",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -47405,6 +47399,7 @@
           "text": "§a§lUNCOMMON SHOVEL"
         }
       ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/carnival_shovel_iron",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -82956,7 +82951,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "DOJO_BLUE_BELT"
@@ -82996,14 +82991,7 @@
           "text": "§9§lRARE BELT"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzU5OTY3OTc4MywKICAicHJvZmlsZUlkIiA6ICJiNzVjZDRmMThkZjg0MmNlYjJhY2MxNTU5MTNiMjA0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJLcmlzdGlqb25hczEzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzVhNGY3ZTU3YTQzNTk0NTdjZTBlN2RhMjdlODUxM2E4YjYxOTdmMWNhNjhkMDcxNTQyYzY2ZjhhNDFiYWY0ZWQiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/dojo_blue_belt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -83026,7 +83014,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "DOJO_BROWN_BELT"
@@ -83066,14 +83054,7 @@
           "text": "§5§lEPIC BELT"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzU5OTc5NzYyMiwKICAicHJvZmlsZUlkIiA6ICJiNzQ3OWJhZTI5YzQ0YjIzYmE1NjI4MzM3OGYwZTNjNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTeWxlZXgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDNhMjE0N2M3ZWY3NzJmOWNjNDBiMzAxNTEyY2JkNGZiMzdiNWE2ODg1ZGQ1ZmUyNDU0OTM2MjU4NGRkYTQ2NyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/dojo_brown_belt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -83096,7 +83077,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "DOJO_GREEN_BELT"
@@ -83136,14 +83117,7 @@
           "text": "§a§lUNCOMMON BELT"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzU5OTkwNjU5MiwKICAicHJvZmlsZUlkIiA6ICI5MThhMDI5NTU5ZGQ0Y2U2YjE2ZjdhNWQ1M2VmYjQxMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCZWV2ZWxvcGVyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Y3MjAzZDJmMDhhN2QyYjdjOTU1MzI4NjVlYjJiNTkzZTUyNmRkYjkyZmQ1Y2NhOWU3ZDdiNjIyYmM1Mzk5MDYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/dojo_green_belt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -83206,14 +83180,7 @@
           "text": "§f§lCOMMON BELT"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzYwMDAzNDYwMiwKICAicHJvZmlsZUlkIiA6ICJiYzRlZGZiNWYzNmM0OGE3YWM5ZjFhMzlkYzIzZjRmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICI4YWNhNjgwYjIyNDYxMzQwIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMyZDJlM2ZjZjBlMzkwMzdlYWYyMjM4NGRhYjNmMDg1MjJhNmI4OTFkMjdhNDdiNzUyNzkxNmVhODFhZGQzYzUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/dojo_white_belt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -83236,7 +83203,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "DOJO_YELLOW_BELT"
@@ -83276,14 +83243,7 @@
           "text": "§a§lUNCOMMON BELT"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY0MzYwMDEzOTEwOCwKICAicHJvZmlsZUlkIiA6ICJmODJmNTQ1MDIzZDA0MTFkYmVlYzU4YWI4Y2JlMTNjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZXNwb25kZW50cyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS80MzZkNjZjZTMzMDA1YWY0ZWU0ZTk2MzczODYzNDk5NTc5MDJmMjViN2VhNjI5NTc3MTY2ZjgzMGZlMGM1NGY2IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/dojo_yellow_belt",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -94057,7 +94017,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "EMERALD_ARTIFACT"
@@ -94085,14 +94045,7 @@
           "text": "§9§lRARE ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyNTc4MzAxNjYzMCwKICAicHJvZmlsZUlkIiA6ICI1N2IzZGZiNWY4YTY0OWUyOGI1NDRlNGZmYzYzMjU2ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJYaWthcm8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmQ4ODE2MWE3ZGExMjQ2MWUyNjBkYzc2NzhiOTRiOWM1ZTYyZmNkMzgyMTNkMWY4MDhlMzZiNDMzNTgwODA5NCIKICAgIH0KICB9Cn0="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/emerald_artifact",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -95170,7 +95123,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "EMERALD_RING"
@@ -95204,14 +95157,7 @@
           "text": "§a§lUNCOMMON ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA1MjkxNDY2NywKICAicHJvZmlsZUlkIiA6ICIxZDlkYmE3NzdlMWE0NzVkOTQ1ZDYxNmZlYzNiNjhlMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGcmFzeWRpIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2E4ZTUwZDAyN2RhOTBkYmVhOGE2NjA4OGFiYTZmOTc4ZWFjOGE3YmViNjU2MTAyMGYwMjg5ZmNkNDNkODljNjgiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/emerald_ring",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -110507,7 +110453,7 @@
     }
   },
   {
-    "id": "minecraft:enchanted_book",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "EXPERIENCE_ARTIFACT"
@@ -110535,6 +110481,7 @@
           "text": "§5§lEPIC ACCESSORY"
         }
       ],
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/experience_artifact",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -162425,7 +162372,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "HASTE_ARTIFACT"
@@ -162456,14 +162403,7 @@
           "text": "§5§lEPIC ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTY3NzExMDk2MzI5MSwKICAicHJvZmlsZUlkIiA6ICI5MWYwNGZlOTBmMzY0M2I1OGYyMGUzMzc1Zjg2ZDM5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9ybVN0b3JteSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZmU3YTg4MmZmZTBkMGRkMjQ1ZDkxYmQ4ZTZkY2MxZWQ0NTBhZTEzODgwYjEyMjc2ZmJhZjY2ZDRhNDE2NGM5IgogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/haste_artifact",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -162529,7 +162469,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "HASTE_RING"
@@ -162566,14 +162506,7 @@
           "text": "§9§lRARE ACCESSORY"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTYwMjAzODIwNTY4OSwKICAicHJvZmlsZUlkIiA6ICJjZGM5MzQ0NDAzODM0ZDdkYmRmOWUyMmVjZmM5MzBiZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSYXdMb2JzdGVycyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xNzRiMGMzNTQ5MWI2NjBmYzkxMzg4NjhiYmNiNWYwMmI1MzljYjU2YjdhYjYzZDZjNTNhOWFmMmY2M2QwNjFhIgogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/uncategorized/haste_ring",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -220156,7 +220089,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -261625,7 +261558,7 @@
         "id": "PET_SKIN_GOLEM_END"
       },
       "minecraft:custom_name": {
-        "text": "§5End Golem Skin"
+        "text": "§5End Iron Golem Skin"
       },
       "minecraft:lore": [
         {
@@ -261647,7 +261580,7 @@
           "text": ""
         },
         {
-          "text": "§7This skin can only be applied to"
+          "text": "§7This skin can only be applied to §aIron"
         },
         {
           "text": "§aGolem§7 pets."
@@ -279796,6 +279729,95 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "id": "PET_SKIN_WOLF_TACTICAL_CANINE"
+      },
+      "minecraft:custom_name": {
+        "text": "§6Tactical Canine Wolf Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Consumed on use"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Pet skins change the look and"
+        },
+        {
+          "text": "§7particle trail of your pet but only"
+        },
+        {
+          "text": "§7one skin can be active at a time!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can only be applied to §aWolf"
+        },
+        {
+          "text": "§7pets."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aThis skin is swappable between 12"
+        },
+        {
+          "text": "§atactical variants that change"
+        },
+        {
+          "text": "§adepending on the time of day!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§eRight-click on your summoned pet to"
+        },
+        {
+          "text": "§eapply this skin!"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§6§lLEGENDARY COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5Nzc2NjkyNDE4OSwKICAicHJvZmlsZUlkIiA6ICJlMzk2ODc4MjUwZWM0MmFkOWFmZTJjNDExYjM4NjFiYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJlY2xpcHNlaXNvZmZsaW5lIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2YxYWRlYWUxNWUzNzkyMjRjYWMzODljNjNjNTIxNjVkYmMwNzU3OWU1OTkxMDU1ODM5ZTk3MTM1MDIyNjc4NGYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
         "id": "PET_SKIN_WOLF_ZODIAC"
       },
       "minecraft:custom_name": {
@@ -289685,6 +289707,7 @@
           "text": "§f§lCOMMON FISHING ROD"
         }
       ],
+      "minecraft:item_model": "hypixel_skyblock:item/fishing/rod/broken_rod",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:dyed_color",
@@ -299205,6 +299228,74 @@
           "text": "§f§lCOMMON"
         }
       ],
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "RAW_GOLD"
+      },
+      "minecraft:custom_name": {
+        "text": "§fRaw Gold"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§f§lCOMMON ORE"
+        }
+      ],
+      "minecraft:item_model": "minecraft:raw_gold",
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+  },
+  {
+    "id": "minecraft:paper",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "RAW_IRON"
+      },
+      "minecraft:custom_name": {
+        "text": "§fRaw Iron"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§f§lCOMMON ORE"
+        }
+      ],
+      "minecraft:item_model": "minecraft:raw_iron",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -314895,7 +314986,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "RUSTY_SHIP_ENGINE"
@@ -314926,14 +315017,7 @@
           "text": "§c§lSPECIAL"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MDMyMTg4MDgzNywKICAicHJvZmlsZUlkIiA6ICIyZmI1ZGJhYTY2NTA0OGEyYjZhYzU5YWE2Nzk5MDYzNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJkcmFnbG9uZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTNlODQ3OTM5MTdjODkwZjdmOGEyYzQwNzhhMjllOGJhOTM5NzkwNDk4NzI3YWY5MzQyYzJiNmY2YWM0M2M5YyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/fishing/ship/rusty_ship_engine",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -323781,7 +323865,10 @@
           "text": "§7This skin can be applied to §5Shadow"
         },
         {
-          "text": "§5Assassin Helmet§7."
+          "text": "§5Assassin Helmet§7 and §6 Shadow"
+        },
+        {
+          "text": "§6Assassin Helmet§7."
         },
         {
           "text": ""
@@ -364874,6 +364961,7 @@
           "text": "§5§lEPIC AXE"
         }
       ],
+      "minecraft:item_model": "hypixel_skyblock:item/stranded_only/stranded_treecapitator",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -388486,7 +388574,7 @@
     }
   },
   {
-    "id": "minecraft:player_head",
+    "id": "minecraft:paper",
     "components": {
       "minecraft:custom_data": {
         "id": "TUTORIAL_GARDEN_CHIP"
@@ -388535,14 +388623,7 @@
           "text": "§9§lRARE GARDEN CHIP"
         }
       ],
-      "minecraft:profile": {
-        "properties": [
-          {
-            "name": "textures",
-            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc1NjM5NDA2NjczOCwKICAicHJvZmlsZUlkIiA6ICI2YTQ3NjRhZWEwNWY0MTE1OTc0NzFlZjNjYWU4ZTdmZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJiYWRlZW5kamVoIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2U4NWI2ZjkyZjAzODY3ZjgzNWQzMTc5YTQyNTU3YjRjNGJkZDM1NDVjOWE4ZTkyODViZGQzMmRhYjQ2NGQwOGYiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
-          }
-        ]
-      },
+      "minecraft:item_model": "hypixel_skyblock:item/island_relevant/garden/chips/cropshot_chip",
       "minecraft:tooltip_display": {
         "hidden_components": [
           "minecraft:attribute_modifiers",
@@ -407876,6 +407957,92 @@
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:legendary"
+    }
+  },
+  {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_data": {
+        "id": "WOLFHOUND_TACTICAL"
+      },
+      "minecraft:custom_name": {
+        "text": "§4Tactical Wolfhound Helmet Skin"
+      },
+      "minecraft:lore": [
+        {
+          "text": "§8Combinable in Anvil"
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7Item skins give your gear a fresh"
+        },
+        {
+          "text": "§7new look! Apply them just like an"
+        },
+        {
+          "text": "§7enchant book using the anvil."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§7This skin can be applied to §6Wolfhound"
+        },
+        {
+          "text": "§6Helmet§7 and §6 Wolfhound Helmet§7."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§aFeatures!"
+        },
+        {
+          "text": "§8▶ §7This skin is swappable between"
+        },
+        {
+          "text": "§a216 §7tactical variants."
+        },
+        {
+          "text": "§8▶ §7Keeps track of §fSven Packmaster"
+        },
+        {
+          "text": "§7kills while wearing this skin."
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": "§4§lULTIMATE COSMETIC"
+        }
+      ],
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzYyMDg4MzI1NSwKICAicHJvZmlsZUlkIiA6ICI3NjFjOTZhOTgzNzc0ODUwODc4ZjgwYWY4MzIyMzgxZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJzcGlmZnRvcGlhOCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jOTgzMmY3NzVlNGE2OGYyNTA5NDM0YmUzOTA1NzM3YmRlYTZkNjQzOGUwMjM0ZmQ5YTcxMjMxZGViYWNhNmQ3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
+        ]
+      },
+      "minecraft:tooltip_style": "hypixel_skyblock:very_special"
     }
   },
   {
