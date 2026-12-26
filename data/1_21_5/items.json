@@ -33855,10 +33855,10 @@
           "text": "§7• §aRusty Coin"
         },
         {
-          "text": "§7• §5Old Leather Boot"
+          "text": "§7• §9Busted Belt Buckle"
         },
         {
-          "text": "§7• §9Busted Belt Buckle"
+          "text": "§7• §5Old Leather Boot"
         },
         {
           "text": ""
@@ -63063,7 +63063,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -63167,7 +63167,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -63219,7 +63219,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -75500,7 +75500,7 @@
           "text": "§7A soggy journal that you retrieved"
         },
         {
-          "text": "§7from the §bGreat Glacite Lake§7."
+          "text": "§7from the  §bGreat Glacite Lake§7."
         },
         {
           "text": ""
@@ -96576,6 +96576,9 @@
     "id": "minecraft:player_head",
     "components": {
       "minecraft:custom_data": {
+        "enchantments": {
+          "rainbow": 3
+        },
         "id": "ENCHANTED_BOOK_BUNDLE_RAINBOW"
       },
       "minecraft:custom_name": {
@@ -166659,22 +166662,19 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Sometimes patience is the key"
+          "text": "§7Sometimes patience is the key to"
         },
         {
-          "text": "§7to victory. Sometimes it leads"
+          "text": "§7victory. Sometimes it leads to very"
         },
         {
-          "text": "§7to very little and it seems like"
+          "text": "§7little and it seems like it's not worth"
         },
         {
-          "text": "§7it's not worth it. And you"
+          "text": "§7it. And you wonder why you waited so"
         },
         {
-          "text": "§7wonder why you waited so long"
-        },
-        {
-          "text": "§7for something so disappointing."
+          "text": "§7long for something so disappointing."
         },
         {
           "text": ""
@@ -166688,7 +166688,18 @@
       ],
       "minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:dyed_color"
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:special"
@@ -198276,7 +198287,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -198380,7 +198391,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -198432,7 +198443,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -225319,7 +225330,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Quest item"
+          "text": "§8Quest Item"
         },
         {
           "text": ""
@@ -225330,7 +225341,18 @@
       ],
       "minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:dyed_color"
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:common"
@@ -299537,7 +299559,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Caught in §dWormholes §7on the §3Lotus"
+          "text": "§7Caught in §dWormholes §7on the  §3Lotus"
         },
         {
           "text": "§3Atoll§7."
@@ -299549,7 +299571,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -299647,7 +299669,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Caught in §dWormholes §7on the §3Lotus"
+          "text": "§7Caught in §dWormholes §7on the  §3Lotus"
         },
         {
           "text": "§3Atoll§7."
@@ -299659,7 +299681,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -299702,7 +299724,7 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7Caught in §dWormholes §7on the §3Lotus"
+          "text": "§7Caught in §dWormholes §7on the  §3Lotus"
         },
         {
           "text": "§3Atoll§7."
@@ -299714,7 +299736,7 @@
           "text": "§7Bring this to §2Researcher Ribery §7on"
         },
         {
-          "text": "§7the §3Lotus Atoll§7."
+          "text": "§7the  §3Lotus Atoll§7."
         },
         {
           "text": ""
@@ -321692,7 +321714,7 @@
         "hidden_components": [
           "minecraft:attribute_modifiers",
           "minecraft:banner_patterns",
-          "minecraft:block_entity_data",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
           "minecraft:fireworks",
           "minecraft:jukebox_playable",
@@ -345408,7 +345430,7 @@
           "text": "§6§lSPARKLING §a Critters§7 by §a2x§7."
         },
         {
-          "text": "§bSparkling Amulet §8bonuses do not stack."
+          "text": "§8Sparkling Amulet bonuses do not stack."
         },
         {
           "text": ""
@@ -345704,16 +345726,16 @@
           "text": "§7A garish ornament that is oddly"
         },
         {
-          "text": "§7beloved by §6Brynmor§7, owner of the"
+          "text": "§7beloved by §6Brynmor§7, owner of the "
         },
         {
           "text": "§2Dwarven Tavern§7. If you return it to"
         },
         {
-          "text": "§7him, he will give you his §9Abiphone"
+          "text": "§7him, he will give you his §3Abiphone"
         },
         {
-          "text": "§9Contact§7."
+          "text": "§3Contact§7."
         },
         {
           "text": ""
@@ -345735,7 +345757,18 @@
       },
       "minecraft:tooltip_display": {
         "hidden_components": [
-          "minecraft:dyed_color"
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
+          "minecraft:dyed_color",
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:special"
@@ -401499,16 +401532,16 @@
       },
       "minecraft:lore": [
         {
-          "text": "§7An old wet napkin that appears"
+          "text": "§7An old wet napkin that appears to"
         },
         {
-          "text": "§7to have some scribbling on the"
+          "text": "§7have some scribbling on the back,"
         },
         {
-          "text": "§7back, but part of it is too"
+          "text": "§7but part of it is too blurry to make"
         },
         {
-          "text": "§7blurry to make out:"
+          "text": "§7out:"
         },
         {
           "text": ""
@@ -401540,8 +401573,18 @@
       ],
       "minecraft:tooltip_display": {
         "hidden_components": [
+          "minecraft:attribute_modifiers",
+          "minecraft:banner_patterns",
+          "minecraft:charged_projectiles",
           "minecraft:dyed_color",
-          "minecraft:map_id"
+          "minecraft:fireworks",
+          "minecraft:jukebox_playable",
+          "minecraft:map_id",
+          "minecraft:painting/variant",
+          "minecraft:potion_contents",
+          "minecraft:trim",
+          "minecraft:unbreakable",
+          "minecraft:written_book_content"
         ]
       },
       "minecraft:tooltip_style": "hypixel_skyblock:special"

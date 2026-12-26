@@ -39995,6 +39995,13 @@
   },
   {
     "type": "item",
+    "id": "PET_SKIN_WOLF_TACTICAL_CANINE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tactical_Canine_Wolf_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "PET_SKIN_WOLF_ZODIAC",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Zodiac_Wolf_Skin"
@@ -42634,6 +42641,20 @@
     "vanilla": true,
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Raw_Cod"
+    }
+  },
+  {
+    "type": "item",
+    "id": "RAW_GOLD",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Raw_Gold"
+    }
+  },
+  {
+    "type": "item",
+    "id": "RAW_IRON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Raw_Iron"
     }
   },
   {
@@ -56860,6 +56881,13 @@
   },
   {
     "type": "item",
+    "id": "WOLFHOUND_TACTICAL",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Tactical_Wolfhound_Helmet_Skin"
+    }
+  },
+  {
+    "type": "item",
     "id": "WOLF_ARTIFACT",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Wolf_Artifact"
@@ -59511,6 +59539,30 @@
     ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Mammoth_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "MEGALODON",
+    "tier": "COMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Megalodon_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "MEGALODON",
+    "tier": "UNCOMMON",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Megalodon_Pet"
+    }
+  },
+  {
+    "type": "pet",
+    "id": "MEGALODON",
+    "tier": "RARE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Megalodon_Pet"
     }
   },
   {
