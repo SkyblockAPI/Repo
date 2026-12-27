@@ -6730,7 +6730,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "RAW_FISH:3",
+        "id": "RAW_FISH",
         "count": 1
       },
       {
@@ -49024,24 +49024,20 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_PUFFERFISH",
+        "id": "ENCHANTED_WATER_LILY",
         "count": 16
       },
       {
-        "id": "ENCHANTED_STRING",
-        "count": 16
-      },
-      {
-        "id": "ENCHANTED_LEATHER",
-        "count": 12
+        "id": "LARGE_FISHING_SACK",
+        "count": 1
       }
     ],
     "pattern": [
       0,
+      0,
+      0,
+      0,
       1,
-      0,
-      0,
-      2,
       0,
       0,
       0,
@@ -49184,7 +49180,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_PUFFERFISH",
+        "id": "ENCHANTED_WATER_LILY",
         "count": 8
       },
       {
@@ -54978,8 +54974,8 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_PUFFERFISH",
-        "count": 4
+        "id": "ENCHANTED_WATER_LILY",
+        "count": 1
       },
       {
         "id": "SMALL_FISHING_SACK",
@@ -81749,7 +81745,7 @@
     "type": "crafting",
     "keys": [
       {
-        "id": "ENCHANTED_PUFFERFISH",
+        "id": "WATER_LILY",
         "count": 1
       },
       {
