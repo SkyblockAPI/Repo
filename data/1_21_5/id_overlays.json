@@ -3294,7 +3294,7 @@
     "type": "item",
     "id": "BINGO_CARD",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Card"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bingo_Card_(Item)"
     }
   },
   {
@@ -11210,7 +11210,7 @@
     "type": "item",
     "id": "DESK",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Desk"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Desk_(furniture)"
     }
   },
   {
@@ -19383,189 +19383,6 @@
     "id": "FISHING_CRYSTAL",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Crystal"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_1",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_10",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_11",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_12",
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_2",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_3",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_4",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_5",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_6",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_7",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_8",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
-    }
-  },
-  {
-    "type": "item",
-    "id": "FISHING_GENERATOR_9",
-    "requirements": [
-      {
-        "level": 2,
-        "rawString": "Raw Cod II",
-        "type": "collection",
-        "name": "Raw Cod",
-        "id": "RAW_FISH"
-      }
-    ],
-    "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion"
     }
   },
   {
@@ -61659,14 +61476,14 @@
     "type": "mob",
     "id": "BAT_CATACOMBS_CREATURE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bat"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bat_(Catacombs)"
     }
   },
   {
     "type": "mob",
     "id": "BAT_CREATURE",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bat"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bat_(Private_Island)"
     }
   },
   {
@@ -63317,7 +63134,7 @@
     "type": "mob",
     "id": "FOLLOWER_SOUL_MINIBOSS",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Follower_Soul"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Packmaster#Minibosses"
     }
   },
   {
@@ -65379,7 +65196,7 @@
     "type": "mob",
     "id": "MOLE_RIFT_NPC",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mole"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Mole_(NPC)"
     }
   },
   {
@@ -65962,7 +65779,7 @@
     "type": "mob",
     "id": "PRIMAL_SOUL_MINIBOSS",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Primal_Soul"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Sven_Packmaster#Minibosses"
     }
   },
   {
@@ -66977,7 +66794,7 @@
     "type": "mob",
     "id": "SLIME_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slime"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Slime_(Private_Island)"
     }
   },
   {
@@ -67819,7 +67636,7 @@
     "type": "mob",
     "id": "UNDEAD_MONSTER",
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Undead"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Undead_(Watcher)"
     }
   },
   {
@@ -69820,7 +69637,7 @@
     "id": "BLESSING",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -69828,7 +69645,7 @@
     "id": "BLESSING",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -69836,7 +69653,7 @@
     "id": "BLESSING",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -69844,7 +69661,7 @@
     "id": "BLESSING",
     "level": 4,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -69852,7 +69669,7 @@
     "id": "BLESSING",
     "level": 5,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -69860,7 +69677,7 @@
     "id": "BLESSING",
     "level": 6,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Blessing_(Enchantment)"
     }
   },
   {
@@ -70413,7 +70230,7 @@
     "id": "DIVINE_GIFT",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift_(Enchantment)"
     }
   },
   {
@@ -70421,7 +70238,7 @@
     "id": "DIVINE_GIFT",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift_(Enchantment)"
     }
   },
   {
@@ -70429,7 +70246,7 @@
     "id": "DIVINE_GIFT",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Divine_Gift_(Enchantment)"
     }
   },
   {
@@ -70629,7 +70446,7 @@
     "id": "EXPERIENCE",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_(Enchantment)"
     }
   },
   {
@@ -70637,7 +70454,7 @@
     "id": "EXPERIENCE",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_(Enchantment)"
     }
   },
   {
@@ -70645,7 +70462,7 @@
     "id": "EXPERIENCE",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_(Enchantment)"
     }
   },
   {
@@ -70653,7 +70470,7 @@
     "id": "EXPERIENCE",
     "level": 4,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_(Enchantment)"
     }
   },
   {
@@ -70661,7 +70478,7 @@
     "id": "EXPERIENCE",
     "level": 5,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Experience_(Enchantment)"
     }
   },
   {
@@ -71223,7 +71040,7 @@
     "id": "GREAT_SPOOK",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Great_Spook_(Enchantment)"
     }
   },
   {
@@ -71231,7 +71048,7 @@
     "id": "GREEN_THUMB",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb_(Enchantment)"
     }
   },
   {
@@ -71239,7 +71056,7 @@
     "id": "GREEN_THUMB",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb_(Enchantment)"
     }
   },
   {
@@ -71247,7 +71064,7 @@
     "id": "GREEN_THUMB",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb_(Enchantment)"
     }
   },
   {
@@ -71255,7 +71072,7 @@
     "id": "GREEN_THUMB",
     "level": 4,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb_(Enchantment)"
     }
   },
   {
@@ -71263,7 +71080,7 @@
     "id": "GREEN_THUMB",
     "level": 5,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb_(Enchantment)"
     }
   },
   {
@@ -71663,7 +71480,7 @@
     "id": "KNOCKBACK",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Knockback"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Knockback_(Enchantment)"
     }
   },
   {
@@ -71671,7 +71488,7 @@
     "id": "KNOCKBACK",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Knockback"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Knockback_(Enchantment)"
     }
   },
   {
@@ -72970,7 +72787,7 @@
     "id": "RESPIRATION",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_(Enchantment)"
     }
   },
   {
@@ -72978,7 +72795,7 @@
     "id": "RESPIRATION",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_(Enchantment)"
     }
   },
   {
@@ -72986,7 +72803,7 @@
     "id": "RESPIRATION",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_(Enchantment)"
     }
   },
   {
@@ -72994,7 +72811,7 @@
     "id": "RESPIRATION",
     "level": 4,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Respiration_(Enchantment)"
     }
   },
   {
@@ -73676,7 +73493,7 @@
     "id": "TELEKINESIS",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Telekinesis"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Telekinesis_(Enchantment)"
     }
   },
   {
@@ -73908,7 +73725,7 @@
     "id": "TOXOPHILITE",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Toxophilite"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Toxophilite_(Enchantment)"
     }
   },
   {
@@ -74717,7 +74534,7 @@
     "id": "ULTIMATE_BANK",
     "level": 1,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank_(Enchantment)"
     }
   },
   {
@@ -74725,7 +74542,7 @@
     "id": "ULTIMATE_BANK",
     "level": 2,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank_(Enchantment)"
     }
   },
   {
@@ -74733,7 +74550,7 @@
     "id": "ULTIMATE_BANK",
     "level": 3,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank_(Enchantment)"
     }
   },
   {
@@ -74741,7 +74558,7 @@
     "id": "ULTIMATE_BANK",
     "level": 4,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank_(Enchantment)"
     }
   },
   {
@@ -74749,7 +74566,7 @@
     "id": "ULTIMATE_BANK",
     "level": 5,
     "wiki": {
-      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank"
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Bank_(Enchantment)"
     }
   },
   {
