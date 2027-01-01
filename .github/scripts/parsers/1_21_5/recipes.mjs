@@ -78,6 +78,15 @@ const parseKatRecipe = (recipe) => {
     }
 }
 
+const parseAnvilRecipe = (recipe) => {
+    return {
+        type: "anvil",
+        base: getInputs(recipe.base, 1),
+        addition: getInputs(recipe.input, 1),
+        output: getInputs(recipe.output, 1)
+    }
+}
+
 export const Recipes = {
     /** @param item {Item} */
     parse: (item) => {
@@ -97,6 +106,8 @@ export const Recipes = {
                     recipesFile.push(parseNpcRecipe(item, recipe));
                 } else if (recipe.type === "katgrade") {
                     recipesFile.push(parseKatRecipe(recipe))
+                } else if (recipe.type === "anvil") {
+                    recipesFile.push(parseAnvilRecipe(recipe))
                 } else if (!recipe.type && craftingRecipesKeys.filter(it => Object.hasOwn(recipe, it)).length === 9) {
                     recipesFile.push(parseCraftingRecipe(item, recipe));
                 } else {

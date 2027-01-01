@@ -63959,6 +63959,21 @@
     }
   },
   {
+    "type": "anvil",
+    "base": {
+      "id": "PERFECT_BOOTS_12",
+      "count": 1
+    },
+    "addition": {
+      "id": "PERFECTLY_CUT_DIAMOND",
+      "count": 1
+    },
+    "output": {
+      "id": "PERFECT_BOOTS_13",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -64287,6 +64302,21 @@
     ],
     "result": {
       "id": "PERFECT_CHESTPLATE_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "anvil",
+    "base": {
+      "id": "PERFECT_CHESTPLATE_12",
+      "count": 1
+    },
+    "addition": {
+      "id": "PERFECTLY_CUT_DIAMOND",
+      "count": 1
+    },
+    "output": {
+      "id": "PERFECT_CHESTPLATE_13",
       "count": 1
     }
   },
@@ -64665,6 +64695,21 @@
     }
   },
   {
+    "type": "anvil",
+    "base": {
+      "id": "PERFECT_HELMET_12",
+      "count": 1
+    },
+    "addition": {
+      "id": "PERFECTLY_CUT_DIAMOND",
+      "count": 1
+    },
+    "output": {
+      "id": "PERFECT_HELMET_13",
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -65031,6 +65076,21 @@
     ],
     "result": {
       "id": "PERFECT_LEGGINGS_12",
+      "count": 1
+    }
+  },
+  {
+    "type": "anvil",
+    "base": {
+      "id": "PERFECT_LEGGINGS_12",
+      "count": 1
+    },
+    "addition": {
+      "id": "PERFECTLY_CUT_DIAMOND",
+      "count": 1
+    },
+    "output": {
+      "id": "PERFECT_LEGGINGS_13",
       "count": 1
     }
   },
@@ -68008,6 +68068,21 @@
     "time": 21600,
     "result": {
       "id": "POWDER_OF_THE_MANY",
+      "count": 1
+    }
+  },
+  {
+    "type": "anvil",
+    "base": {
+      "id": "POWDER_OF_THE_MANY",
+      "count": 1
+    },
+    "addition": {
+      "id": "DIVAN_POWDER_COATING",
+      "count": 1
+    },
+    "output": {
+      "id": "POWDER_OF_THE_PEOPLE",
       "count": 1
     }
   },
