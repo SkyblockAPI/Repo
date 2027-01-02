@@ -67947,6 +67947,363 @@
     }
   },
   {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GOLD_INGOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DR_PAPER",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GOLD_INGOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GOLD_INGOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DR_PAPER",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD_BLOCK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DR_PAPER",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD_BLOCK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GOLD_BLOCK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ABSORPTION",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:3",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:3",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:3",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:3",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COCOA",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COCOA",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COCOA",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COCOA",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKIE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKIE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKIE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKIE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ADRENALINE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
     "type": "crafting",
     "keys": [
       {
@@ -67967,6 +68324,1874 @@
     ],
     "result": {
       "id": "POTION_AFFINITY_TALISMAN",
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CAKE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_AGILITY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CAKE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_AGILITY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CAKE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_AGILITY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CAKE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_AGILITY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FEATHER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ARCHERY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "TUTTI_FRUTTI_POISON",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FEATHER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_ARCHERY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "WATER_BOTTLE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "NETHER_STALK",
+      "count": 1
+    },
+    "output": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_BLINDNESS",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_INK_SACK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_BLINDNESS",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SAND:1",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_BURNING",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GLACITE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_COLD_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FLINT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_CRITICAL",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 1,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 2,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 2,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 3,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 4,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 4,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 5,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 6,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 6,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 7,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 7,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 8,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DAMAGE",
+      "level": 8,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RAW_FISH:1",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_DODGE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:4",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_EXPERIENCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BITTER_ICE_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:4",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_EXPERIENCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "VIKING_TEAR",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "INK_SACK:4",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_EXPERIENCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "MAGMA_CREAM",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_FIRE_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "COAL",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HASTE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SPECKLED_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SPECKLED_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GLISTERING_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GLISTERING_MELON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_HEALING",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_NIGHT_VISION",
+      "level": 1,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_INVISIBILITY",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RABBIT_FOOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_JUMP_BOOST",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SLIME_BALL",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_KNOCKBACK",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BITTER_ICE_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BITTER_ICE_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKED_MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BITTER_ICE_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_COOKED_MUTTON",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_MANA",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GOLDEN_CARROT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_NIGHT_VISION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_RABBIT_HIDE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_PET_LUCK",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_POISON",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RABBIT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RABBIT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RABBIT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RABBIT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_RABBIT_FOOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_RABBIT_FOOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_RABBIT_FOOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_RABBIT_FOOT",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RABBIT",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GHAST_TEAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_REGENERATION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "GHAST_TEAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_REGENERATION",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GHAST_TEAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_REGENERATION",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_GHAST_TEAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_REGENERATION",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "TEPID_GREEN_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "RED_THORNLEAF_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "SLAYER_ENERGY_DRINK",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS_GREEN",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "TEPID_GREEN_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS_GREEN",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "RED_THORNLEAF_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS_GREEN",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "SLAYER_ENERGY_DRINK",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS_GREEN",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "TEPID_GREEN_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "RED_THORNLEAF_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "SLAYER_ENERGY_DRINK",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_CACTUS",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_RESISTANCE",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 1,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 2,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 2,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 3,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 4,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 4,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 5,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 6,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 6,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 7,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 7,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 8,
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SLOWNESS",
+      "level": 8,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR_CANE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "CHEAP_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR_CANE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "DECENT_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR_CANE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BLACK_COFFEE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SUGAR_CANE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPEED",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "MITHRIL_ORE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_SPELUNKER",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FOUL_FLESH",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STAMINA",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "PULPOUS_ORANGE_JUICE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FOUL_FLESH",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STAMINA",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "BITTER_ICE_TEA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FOUL_FLESH",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STAMINA",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "BLAZE_POWDER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "KNOCKOFF_COLA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "BLAZE_POWDER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_BLAZE_POWDER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "KNOCKOFF_COLA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_BLAZE_POWDER",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_BLAZE_ROD",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "KNOCKOFF_COLA",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_BLAZE_ROD",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STRENGTH",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "OBSIDIAN",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_STUN",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "TRUE_ESSENCE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_TRUE_DEFENSE",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "POISONOUS_POTATO",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_VENOMOUS",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "RAW_FISH:3",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WATER_BREATHING",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_PUFFERFISH",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WATER_BREATHING",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "WATER_BOTTLE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WEAKNESS",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "WATER_BOTTLE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WEAKNESS",
+      "level": 3,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "WATER_BOTTLE",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "ENCHANTED_FERMENTED_SPIDER_EYE",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WEAKNESS",
+      "level": 5,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "POTION_AWKWARD",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "NETHERRACK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WOUNDED",
+      "level": 1,
+      "count": 1
+    }
+  },
+  {
+    "type": "brewing",
+    "base": {
+      "id": "SCARLETON_PREMIUM",
+      "count": 1
+    },
+    "ingredient": {
+      "id": "NETHERRACK",
+      "count": 1
+    },
+    "output": {
+      "type": "potion",
+      "id": "POTION_WOUNDED",
+      "level": 1,
       "count": 1
     }
   },
