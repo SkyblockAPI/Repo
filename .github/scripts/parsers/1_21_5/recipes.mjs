@@ -81,7 +81,7 @@ const parseKatRecipe = (recipe) => {
 const parseBrewingRecipe = (recipe) => {
     return {
         type: "brewing",
-        base: getInputs(recipe.input, 1),
+        base: getInputs(recipe.base, 1),
         ingredient: getInputs(recipe.ingredient, 1),
         output: getInputs(recipe.output, 1),
     }
