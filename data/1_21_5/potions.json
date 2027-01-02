@@ -10219,6 +10219,9 @@
             },
             "minecraft:lore": [
               {
+                "text": ""
+              },
+              {
                 "text": "§bPet Growth I §f(3:00)"
               },
               {
@@ -10244,13 +10247,15 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
+                "minecraft:enchantments",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
                 "minecraft:map_id",
                 "minecraft:painting/variant",
                 "minecraft:potion_contents",
+                "minecraft:stored_enchantments",
                 "minecraft:trim",
                 "minecraft:unbreakable",
                 "minecraft:written_book_content"
@@ -10290,6 +10295,9 @@
             },
             "minecraft:lore": [
               {
+                "text": ""
+              },
+              {
                 "text": "§bPet Growth II §f(3:00)"
               },
               {
@@ -10316,13 +10324,15 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
+                "minecraft:enchantments",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
                 "minecraft:map_id",
                 "minecraft:painting/variant",
                 "minecraft:potion_contents",
+                "minecraft:stored_enchantments",
                 "minecraft:trim",
                 "minecraft:unbreakable",
                 "minecraft:written_book_content"
@@ -10362,6 +10372,9 @@
             },
             "minecraft:lore": [
               {
+                "text": ""
+              },
+              {
                 "text": "§bPet Growth III §f(3:00)"
               },
               {
@@ -10388,13 +10401,15 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
+                "minecraft:enchantments",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
                 "minecraft:map_id",
                 "minecraft:painting/variant",
                 "minecraft:potion_contents",
+                "minecraft:stored_enchantments",
                 "minecraft:trim",
                 "minecraft:unbreakable",
                 "minecraft:written_book_content"
@@ -10434,6 +10449,9 @@
             },
             "minecraft:lore": [
               {
+                "text": ""
+              },
+              {
                 "text": "§bPet Growth IV §f(3:00)"
               },
               {
@@ -10460,13 +10478,15 @@
               "hidden_components": [
                 "minecraft:attribute_modifiers",
                 "minecraft:banner_patterns",
-                "minecraft:block_entity_data",
+                "minecraft:charged_projectiles",
                 "minecraft:dyed_color",
+                "minecraft:enchantments",
                 "minecraft:fireworks",
                 "minecraft:jukebox_playable",
                 "minecraft:map_id",
                 "minecraft:painting/variant",
                 "minecraft:potion_contents",
+                "minecraft:stored_enchantments",
                 "minecraft:trim",
                 "minecraft:unbreakable",
                 "minecraft:written_book_content"
@@ -14795,7 +14815,7 @@
         "lore": [
           "§aStamina I",
           "§7Instantly heals for §a+150§7 and a",
-          "§7grants a §b50 ✎ Mana §7boost.",
+          "§7grants a §b50  Mana §7boost.",
           "",
           "§f§lCOMMON"
         ],
@@ -14829,7 +14849,7 @@
                 "text": "§7Instantly heals for §a+150§7 and a"
               },
               {
-                "text": "§7grants a §b50 ✎ Mana §7boost."
+                "text": "§7grants a §b50  Mana §7boost."
               },
               {
                 "text": ""
@@ -14874,7 +14894,7 @@
         "lore": [
           "§aStamina II",
           "§7Instantly heals for §a+215§7 and a",
-          "§7grants a §b100 ✎ Mana §7boost.",
+          "§7grants a §b100  Mana §7boost.",
           "",
           "§f§lCOMMON"
         ],
@@ -14908,7 +14928,7 @@
                 "text": "§7Instantly heals for §a+215§7 and a"
               },
               {
-                "text": "§7grants a §b100 ✎ Mana §7boost."
+                "text": "§7grants a §b100  Mana §7boost."
               },
               {
                 "text": ""
@@ -14954,7 +14974,7 @@
         "lore": [
           "§aStamina III",
           "§7Instantly heals for §a+315§7 and a",
-          "§7grants a §b150 ✎ Mana §7boost.",
+          "§7grants a §b150  Mana §7boost.",
           "",
           "§a§lUNCOMMON"
         ],
@@ -14988,7 +15008,7 @@
                 "text": "§7Instantly heals for §a+315§7 and a"
               },
               {
-                "text": "§7grants a §b150 ✎ Mana §7boost."
+                "text": "§7grants a §b150  Mana §7boost."
               },
               {
                 "text": ""
@@ -15034,7 +15054,7 @@
         "lore": [
           "§aStamina IV",
           "§7Instantly heals for §a+515§7 and a",
-          "§7grants a §b200 ✎ Mana §7boost.",
+          "§7grants a §b200  Mana §7boost.",
           "",
           "§a§lUNCOMMON"
         ],
@@ -15068,7 +15088,7 @@
                 "text": "§7Instantly heals for §a+515§7 and a"
               },
               {
-                "text": "§7grants a §b200 ✎ Mana §7boost."
+                "text": "§7grants a §b200  Mana §7boost."
               },
               {
                 "text": ""

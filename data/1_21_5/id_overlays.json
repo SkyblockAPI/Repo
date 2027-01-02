@@ -30,11 +30,6 @@
         "rawString": "Zombie Slayer 3",
         "type": "slayer",
         "name": "Zombie"
-      },
-      {
-        "type": "slayer",
-        "name": "Wolf",
-        "level": 3
       }
     ],
     "wiki": {
@@ -1712,6 +1707,14 @@
   {
     "type": "item",
     "id": "ASPECT_OF_THE_VOID",
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Enderman Slayer 6",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Aspect_of_the_Void"
     }
@@ -4601,9 +4604,10 @@
     "id": "BOOTS_OF_THE_PACK",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Wolf Slayer 3",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 6
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -7495,9 +7499,10 @@
     "id": "CHESTPLATE_OF_THE_PACK",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Wolf Slayer 3",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 6
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -13175,9 +13180,10 @@
     "id": "EDIBLE_MACE",
     "requirements": [
       {
+        "level": 2,
+        "rawString": "Wolf Slayer 2",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 5
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -25198,9 +25204,10 @@
     "id": "HELMET_OF_THE_PACK",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Wolf Slayer 3",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 6
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -26194,9 +26201,10 @@
     "id": "HUNTER_TALISMAN",
     "requirements": [
       {
+        "level": 6,
+        "rawString": "Wolf Slayer 6",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 7
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -26948,7 +26956,7 @@
     "requirements": [
       {
         "level": 3,
-        "rawString": "Blaze Slayer III",
+        "rawString": "Blaze Slayer 3",
         "type": "slayer",
         "name": "Blaze"
       }
@@ -29928,9 +29936,10 @@
     "id": "LEGGINGS_OF_THE_PACK",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Wolf Slayer 3",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 6
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -34578,6 +34587,14 @@
   {
     "type": "item",
     "id": "NULL_OVOID",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Enderman Slayer 2",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Null_Ovoid"
     }
@@ -40153,8 +40170,8 @@
     "id": "PLASMAFLUX_POWER_ORB",
     "requirements": [
       {
-        "level": 8,
-        "rawString": "Wolf Slayer 8",
+        "level": 7,
+        "rawString": "Wolf Slayer 7",
         "type": "slayer",
         "name": "Wolf"
       }
@@ -40994,9 +41011,10 @@
     "id": "PRIMORDIAL_BOOTS",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Spider Slayer 7",
         "type": "slayer",
-        "name": "Spider",
-        "level": 7
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -41008,9 +41026,10 @@
     "id": "PRIMORDIAL_CHESTPLATE",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Spider Slayer 7",
         "type": "slayer",
-        "name": "Spider",
-        "level": 7
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -41029,9 +41048,10 @@
     "id": "PRIMORDIAL_HELMET",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Spider Slayer 7",
         "type": "slayer",
-        "name": "Spider",
-        "level": 7
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -41050,9 +41070,10 @@
     "id": "PRIMORDIAL_LEGGINGS",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Spider Slayer 7",
         "type": "slayer",
-        "name": "Spider",
-        "level": 7
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -42710,9 +42731,10 @@
     "id": "RECLUSE_FANG",
     "requirements": [
       {
+        "level": 2,
+        "rawString": "Spider Slayer 2",
         "type": "slayer",
-        "name": "Spider",
-        "level": 3
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -42966,9 +42988,10 @@
     "id": "RED_CLAW_RING",
     "requirements": [
       {
+        "level": 4,
+        "rawString": "Wolf Slayer 4",
         "type": "slayer",
-        "name": "Wolf",
-        "level": 5
+        "name": "Wolf"
       }
     ],
     "wiki": {
@@ -43774,8 +43797,8 @@
     "id": "REVENANT_CHESTPLATE",
     "requirements": [
       {
-        "level": 5,
-        "rawString": "Zombie Slayer 5",
+        "level": 4,
+        "rawString": "Zombie Slayer 4",
         "type": "slayer",
         "name": "Zombie"
       }
@@ -43803,9 +43826,10 @@
     "id": "REVENANT_GENERATOR_1",
     "requirements": [
       {
+        "level": 5,
+        "rawString": "Zombie Slayer 5",
         "type": "slayer",
-        "name": "Zombie",
-        "level": 5
+        "name": "Zombie"
       }
     ],
     "wiki": {
@@ -43917,9 +43941,10 @@
     "id": "REVENANT_SWORD",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Zombie Slayer 3",
         "type": "slayer",
-        "name": "Zombie",
-        "level": 3
+        "name": "Zombie"
       }
     ],
     "wiki": {
@@ -43931,9 +43956,10 @@
     "id": "REVENANT_VISCERA",
     "requirements": [
       {
+        "level": 2,
+        "rawString": "Zombie Slayer 2",
         "type": "slayer",
-        "name": "Zombie",
-        "level": 2
+        "name": "Zombie"
       }
     ],
     "wiki": {
@@ -46364,9 +46390,10 @@
     "id": "SHRIVELED_BRACELET",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Spider Slayer 7",
         "type": "slayer",
-        "name": "Spider",
-        "level": 7
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -48219,6 +48246,14 @@
   {
     "type": "item",
     "id": "SOULFLOW",
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Enderman Slayer 2",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Soulflow"
     }
@@ -48510,6 +48545,14 @@
   {
     "type": "item",
     "id": "SOUL_ESOWARD",
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Enderman Slayer 3",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Soul_Esoward"
     }
@@ -50764,9 +50807,10 @@
     "id": "STING",
     "requirements": [
       {
+        "level": 8,
+        "rawString": "Spider Slayer 8",
         "type": "slayer",
-        "name": "Spider",
-        "level": 8
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52285,9 +52329,10 @@
     "id": "TARANTULA_CHESTPLATE",
     "requirements": [
       {
+        "level": 4,
+        "rawString": "Spider Slayer 4",
         "type": "slayer",
-        "name": "Spider",
-        "level": 5
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52299,9 +52344,10 @@
     "id": "TARANTULA_FANG",
     "requirements": [
       {
+        "level": 4,
+        "rawString": "Spider Slayer 4",
         "type": "slayer",
-        "name": "Spider",
-        "level": 6
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52320,9 +52366,10 @@
     "id": "TARANTULA_GENERATOR_1",
     "requirements": [
       {
+        "level": 5,
+        "rawString": "Spider Slayer 5",
         "type": "slayer",
-        "name": "Spider",
-        "level": 5
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52411,9 +52458,10 @@
     "id": "TARANTULA_HELMET",
     "requirements": [
       {
+        "level": 4,
+        "rawString": "Spider Slayer 4",
         "type": "slayer",
-        "name": "Spider",
-        "level": 5
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52462,9 +52510,10 @@
     "id": "TARANTULA_SILK",
     "requirements": [
       {
+        "level": 2,
+        "rawString": "Spider Slayer 2",
         "type": "slayer",
-        "name": "Spider",
-        "level": 2
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -52842,9 +52891,10 @@
     "id": "THE_PRIMORDIAL",
     "requirements": [
       {
+        "level": 8,
+        "rawString": "Spider Slayer 8",
         "type": "slayer",
-        "name": "Spider",
-        "level": 8
+        "name": "Spider"
       }
     ],
     "wiki": {
@@ -54410,9 +54460,10 @@
     "id": "UPGRADE_STONE_FROST",
     "requirements": [
       {
+        "level": 3,
+        "rawString": "Blaze Slayer 3",
         "type": "slayer",
-        "name": "Blaze",
-        "level": 3
+        "name": "Blaze"
       }
     ],
     "wiki": {
@@ -54424,9 +54475,10 @@
     "id": "UPGRADE_STONE_GLACIAL",
     "requirements": [
       {
+        "level": 5,
+        "rawString": "Blaze Slayer 5",
         "type": "slayer",
-        "name": "Blaze",
-        "level": 5
+        "name": "Blaze"
       }
     ],
     "wiki": {
@@ -54438,9 +54490,10 @@
     "id": "UPGRADE_STONE_SUBZERO",
     "requirements": [
       {
+        "level": 7,
+        "rawString": "Blaze Slayer 7",
         "type": "slayer",
-        "name": "Blaze",
-        "level": 7
+        "name": "Blaze"
       }
     ],
     "wiki": {
@@ -55177,6 +55230,14 @@
   {
     "type": "item",
     "id": "VOIDLING_GENERATOR_1",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Enderman Slayer 4",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidling_Minion"
     }
@@ -55254,6 +55315,14 @@
   {
     "type": "item",
     "id": "VOIDWALKER_KATANA",
+    "requirements": [
+      {
+        "level": 1,
+        "rawString": "Enderman Slayer 1",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Voidwalker_Katana"
     }
@@ -55275,6 +55344,14 @@
   {
     "type": "item",
     "id": "VOID_SEPULTURE_TRAVEL_SCROLL",
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Enderman Slayer 4",
+        "type": "slayer",
+        "name": "Enderman"
+      }
+    ],
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Void_Sepulture"
     }
@@ -64767,6 +64844,13 @@
     "id": "LUMISQUID_CREATURE",
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Lumisquid"
+    }
+  },
+  {
+    "type": "mob",
+    "id": "LUNAR_MOTH_CREATURE",
+    "wiki": {
+      "independent": "https://hypixelskyblock.minecraft.wiki/w/Lunar_Moth"
     }
   },
   {
@@ -75602,6 +75686,412 @@
     "wiki": {
       "independent": "https://hypixelskyblock.minecraft.wiki/w/Vicious"
     }
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ABSORPTION",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Gold Ingot VI",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ABSORPTION",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Gold Ingot VI",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ABSORPTION",
+    "level": 5,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Gold Ingot VI",
+        "type": "collection",
+        "name": "Gold Ingot",
+        "id": "GOLD_INGOT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ADRENALINE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Cocoa Beans VII",
+        "type": "collection",
+        "name": "Cocoa Beans",
+        "id": "INK_SACK:3"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ADRENALINE",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Cocoa Beans VII",
+        "type": "collection",
+        "name": "Cocoa Beans",
+        "id": "INK_SACK:3"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ADRENALINE",
+    "level": 5,
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Cocoa Beans VII",
+        "type": "collection",
+        "name": "Cocoa Beans",
+        "id": "INK_SACK:3"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_AGILITY",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Raw Chicken VIII",
+        "type": "collection",
+        "name": "Raw Chicken",
+        "id": "RAW_CHICKEN"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_ARCHERY",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Feather III",
+        "type": "collection",
+        "name": "Feather",
+        "id": "FEATHER"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_BLINDNESS",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Ink Sac VI",
+        "type": "collection",
+        "name": "Ink Sac",
+        "id": "INK_SACK"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_BLINDNESS",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Ink Sac VI",
+        "type": "collection",
+        "name": "Ink Sac",
+        "id": "INK_SACK"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_COLD_RESISTANCE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Glacite II",
+        "type": "collection",
+        "name": "Glacite",
+        "id": "GLACITE"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_CRITICAL",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 7,
+        "rawString": "Gravel VII",
+        "type": "collection",
+        "name": "Gravel",
+        "id": "GRAVEL"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_DODGE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Raw Salmon II",
+        "type": "collection",
+        "name": "Raw Salmon",
+        "id": "RAW_FISH:1"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_EXPERIENCE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Lapis Lazuli VI",
+        "type": "collection",
+        "name": "Lapis Lazuli",
+        "id": "INK_SACK:4"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_HASTE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Coal III",
+        "type": "collection",
+        "name": "Coal",
+        "id": "COAL"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_KNOCKBACK",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Slimeball IV",
+        "type": "collection",
+        "name": "Slimeball",
+        "id": "SLIME_BALL"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_MANA",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Raw Mutton IV",
+        "type": "collection",
+        "name": "Raw Mutton",
+        "id": "MUTTON"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_MANA",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Raw Mutton IV",
+        "type": "collection",
+        "name": "Raw Mutton",
+        "id": "MUTTON"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_MANA",
+    "level": 5,
+    "requirements": [
+      {
+        "level": 4,
+        "rawString": "Raw Mutton IV",
+        "type": "collection",
+        "name": "Raw Mutton",
+        "id": "MUTTON"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_PET_LUCK",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 8,
+        "rawString": "Raw Rabbit VIII",
+        "type": "collection",
+        "name": "Raw Rabbit",
+        "id": "RABBIT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_RABBIT",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Raw Rabbit III",
+        "type": "collection",
+        "name": "Raw Rabbit",
+        "id": "RABBIT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_RABBIT",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Raw Rabbit III",
+        "type": "collection",
+        "name": "Raw Rabbit",
+        "id": "RABBIT"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_RESISTANCE",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Cactus III",
+        "type": "collection",
+        "name": "Cactus",
+        "id": "CACTUS"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_RESISTANCE",
+    "level": 3,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Cactus III",
+        "type": "collection",
+        "name": "Cactus",
+        "id": "CACTUS"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_RESISTANCE",
+    "level": 5,
+    "requirements": [
+      {
+        "level": 3,
+        "rawString": "Cactus III",
+        "type": "collection",
+        "name": "Cactus",
+        "id": "CACTUS"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_SPELUNKER",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Mithril II",
+        "type": "collection",
+        "name": "Mithril",
+        "id": "MITHRIL_ORE"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_STUN",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 6,
+        "rawString": "Obsidian VI",
+        "type": "collection",
+        "name": "Obsidian",
+        "id": "OBSIDIAN"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_VENOMOUS",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 5,
+        "rawString": "Potato V",
+        "type": "collection",
+        "name": "Potato",
+        "id": "POTATO_ITEM"
+      }
+    ]
+  },
+  {
+    "type": "potion",
+    "id": "POTION_WOUNDED",
+    "level": 1,
+    "requirements": [
+      {
+        "level": 2,
+        "rawString": "Netherrack II",
+        "type": "collection",
+        "name": "Netherrack",
+        "id": "NETHERRACK"
+      }
+    ]
   },
   {
     "type": "attribute",

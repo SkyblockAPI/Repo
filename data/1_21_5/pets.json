@@ -26722,7 +26722,7 @@
               "petInfo": "{\"type\":\"MEGALODON\",\"tier\":\"UNCOMMON\",\"exp\":0.0,\"candyUsed\":0}"
             },
             "minecraft:custom_name": {
-              "text": "§7[Lvl {LVL}] §fMegalodon"
+              "text": "§7[Lvl {LVL}] §aMegalodon"
             },
             "minecraft:lore": [
               {
@@ -26830,7 +26830,7 @@
               "petInfo": "{\"type\":\"MEGALODON\",\"tier\":\"RARE\",\"exp\":0.0,\"candyUsed\":0}"
             },
             "minecraft:custom_name": {
-              "text": "§7[Lvl {LVL}] §fMegalodon"
+              "text": "§7[Lvl {LVL}] §9Megalodon"
             },
             "minecraft:lore": [
               {

@@ -5797,7 +5797,7 @@
           "§6Requirements:",
           " §7- §bEnchanting Level 3",
           "",
-          "§9§lEPIC"
+          "§5§lEPIC"
         ],
         "item": {
           "id": "minecraft:enchanted_book",
@@ -5876,7 +5876,7 @@
                 "text": ""
               },
               {
-                "text": "§9§lEPIC"
+                "text": "§5§lEPIC"
               }
             ]
           }
@@ -52650,7 +52650,7 @@
         "lore": [
           "§8Combinable in Anvil",
           "",
-          "§7Smoldering VI",
+          "§9Smoldering VI",
           "§7Increases damage dealt to §4",
           "§4Infernal§7 mobs by §a40%§7.",
           "",
@@ -52690,7 +52690,7 @@
                 "text": ""
               },
               {
-                "text": "§7Smoldering VI"
+                "text": "§9Smoldering VI"
               },
               {
                 "text": "§7Increases damage dealt to §4"

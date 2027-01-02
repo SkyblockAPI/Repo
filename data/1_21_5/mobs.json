@@ -1203,7 +1203,7 @@
     "name": "§lAngry Archaeologist §7(§c§lMINIBOSS§r§7)",
     "lootTables": [
       {
-        "name": "Angry Archeologist",
+        "name": "Angry Archaeologist",
         "mobLevel": 0,
         "xp": 0,
         "combatXp": 0,
@@ -3589,7 +3589,7 @@
     "name": "Autonull §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "dAutonull",
+        "name": "Autonull",
         "mobLevel": 5,
         "xp": 0,
         "combatXp": 6,
@@ -8041,7 +8041,7 @@
     "name": "Bunbun §7(§eCreature§7)",
     "lootTables": [
       {
-        "name": "BunBun",
+        "name": "Bunbun",
         "mobLevel": 4,
         "xp": 4,
         "combatXp": 0,
@@ -11577,7 +11577,7 @@
     "name": "Crypt Lurker §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "Crypt Dreadlord",
+        "name": "Crypt Lurker",
         "mobLevel": 0,
         "xp": 0,
         "combatXp": 0,
@@ -17891,7 +17891,7 @@
     "name": "Firefox §7(§eCreature§7)",
     "lootTables": [
       {
-        "name": "Fox",
+        "name": "Firefox",
         "mobLevel": 32,
         "xp": 75,
         "combatXp": 0,
@@ -19149,7 +19149,7 @@
           "id": "FOLLOWER_SOUL_MINIBOSS"
         },
         "minecraft:custom_name": {
-          "text": "§4Primal Soul §7(§c§lMINIBOSS§7)"
+          "text": "§4Follower Soul §7(§c§lMINIBOSS§7)"
         },
         "minecraft:lore": [
           {
@@ -19168,7 +19168,7 @@
             "text": ""
           },
           {
-            "text": "§4Primal Souls §7spawn from slain §aWolves §7while,"
+            "text": "§4Follower Souls §7spawn from slain §aWolves §7while,"
           },
           {
             "text": "§7fulfilling a §aSven Packmaster §4Tier V§7 Quest."
@@ -19189,7 +19189,7 @@
         }
       }
     },
-    "name": "Primal Soul §7(§c§lMINIBOSS§7)",
+    "name": "Follower Soul §7(§c§lMINIBOSS§7)",
     "lootTables": [
       {
         "name": "Follower Soul",
@@ -20126,7 +20126,7 @@
     "name": "§lFrozen Adventurer §7(§c§lMINIBOSS§r§7)",
     "lootTables": [
       {
-        "name": "Frozen Lost Adventurer",
+        "name": "Frozen Adventurer",
         "mobLevel": 0,
         "xp": 0,
         "combatXp": 0,
@@ -21582,7 +21582,7 @@
     "name": "Glacite Caver §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "Glacite Mage",
+        "name": "Glacite Caver",
         "mobLevel": 175,
         "xp": 192,
         "combatXp": 262,
@@ -23419,7 +23419,7 @@
     "name": "gorF §7(§3Sea Creature§7)",
     "lootTables": [
       {
-        "name": "Gorf",
+        "name": "gorF",
         "mobLevel": 65,
         "xp": 85,
         "combatXp": 0,
@@ -25974,7 +25974,7 @@
     "name": "Hivethief §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "Hive Thief",
+        "name": "Hivethief",
         "mobLevel": 80,
         "xp": 88,
         "combatXp": 0,
@@ -33986,7 +33986,7 @@
     "name": "§lMagma Boss §r§7(§c§lBOSS§r§7)",
     "lootTables": [
       {
-        "name": "Magma Boss ",
+        "name": "Magma Boss",
         "mobLevel": 523,
         "xp": 1569,
         "combatXp": 3922,
@@ -54510,7 +54510,7 @@
     "name": "Spider Jockey §7(§cMonster§7)",
     "lootTables": [
       {
-        "name": "Spider Jokey",
+        "name": "Spider Jockey",
         "mobLevel": 6,
         "xp": 6,
         "combatXp": 9,
@@ -54549,7 +54549,7 @@
         ]
       },
       {
-        "name": "Spider Jokey",
+        "name": "Spider Jockey",
         "mobLevel": 7,
         "xp": 7,
         "combatXp": 10,
@@ -54588,7 +54588,7 @@
         ]
       },
       {
-        "name": "Spider Jokey",
+        "name": "Spider Jockey",
         "mobLevel": 12,
         "xp": 13,
         "combatXp": 30,
@@ -64157,7 +64157,7 @@
     "name": "Voidling Radical §7(§c§lMINIBOSS§r§7)",
     "lootTables": [
       {
-        "name": "Voidgloom Radical",
+        "name": "Voidling Radical",
         "mobLevel": 448,
         "xp": 1344,
         "combatXp": 3360,
@@ -65487,7 +65487,7 @@
     "name": "Wetwing §7(§3Sea Creature§7)",
     "lootTables": [
       {
-        "name": "Wet Wing",
+        "name": "Wetwing",
         "mobLevel": 46,
         "xp": 55,
         "combatXp": 0,
